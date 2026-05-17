@@ -1,0 +1,6 @@
+variable,observado,expectativa,delta_pb,is_real
+TD_nacional,2.4,2.3,10,1
+TD_desestacionalizada,2.8,2.6,20,1
+Informalidad,54.8,54.3,50,1
+TCCO,39.6,38.7,90,1
+Participacion_economica,58.6,59.1,-50,1

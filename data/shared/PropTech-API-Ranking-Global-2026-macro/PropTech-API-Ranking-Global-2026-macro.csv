@@ -1,0 +1,21 @@
+rank,apiName,abbr,tier,geo,geo_en,founded,price,score,coverage,avm_acc,geo_cov,usability,cost_val,latam_rel,freshness,endpoint,auth,format,sla,is_real,category_enterprise,category_risk,category_avm,category_rental,category_geo,category_global,category_cre,category_stm,category_latam,weighted_score
+1,CoreLogic (Cotality),CL,T1,EE.UU. + Australia,US + AUS,1968,Enterprise,97,99,95,42,72,55,18,92,REST / XML / Cloud,OAuth 2.0,JSON/XML,99.9%,1,1,1,1,0,0,0,0,0,0,70.03999999999999
+2,ATTOM Data,AT,T1,EE.UU.,US,2013,Desde $299/mes,93,96,89,38,80,72,15,88,REST,API Key,JSON,99.5%,1,1,1,0,0,0,0,0,0,88,70.26
+3,HouseCanary,HC,T1,EE.UU.,US,2013,Enterprise / Custom,91,88,97,36,78,60,12,91,REST,API Key + OAuth,JSON,99.9%,1,0,1,1,0,0,0,0,0,85,68.26
+4,Google Maps Platform,GM,T1,Global,GLOBAL,2005,Pay-as-you-go,95,78,0,99,97,82,95,97,REST / gRPC,API Key,JSON,99.95%,1,0,0,0,1,1,0,0,0,88,72.44000000000001
+5,CoStar API,CS,T1,120+ países,GLOBAL,1987,Enterprise $$$,90,88,85,85,70,50,40,89,REST,OAuth 2.0,JSON,99.5%,1,0,0,0,0,1,1,0,0,84,74.01
+6,AirDNA,AD,T2,120+ países,GLOBAL,2015,Desde $99/mes,84,82,78,80,85,78,78,95,REST,API Key,JSON,99%,1,0,0,1,0,1,0,1,0,81,81.42999999999999
+7,Mashvisor API,MV,T2,EE.UU.,US,2015,Desde $149/mes,85,80,83,35,82,80,10,86,REST,API Key,JSON,99%,1,0,1,1,0,0,0,0,0,79,66.23
+8,Zillow API Suite,ZW,T2,EE.UU.,US,2006,Acceso restringido,82,90,80,35,65,60,8,85,REST,OAuth 2.0,JSON,99%,1,0,1,0,0,0,0,0,0,75,62.160000000000004
+9,INFONAVIT / SHF (MX),MX,T2,México,MX,1972,Abierto / Convenio,80,75,72,20,55,95,100,75,REST / SOAP legacy,Token institucional,JSON / XML,Variable,1,0,1,0,0,0,0,0,1,78,68.55
+10,Idealista API,ID,T2,España Italia Portugal,EUR-SUR,2000,Acceso por solicitud,80,78,74,30,76,70,35,82,REST,OAuth 2.0,JSON,99%,1,0,0,0,0,1,0,0,0,74,63.900000000000006
+11,Regrid API,RG,T3,EE.UU.,US,2015,Desde $250/mes,78,82,0,38,80,72,5,80,REST,API Key,GeoJSON,99%,1,0,0,0,1,0,0,0,0,69,48.1
+12,Rightmove API,RM,T3,Reino Unido,UK,2000,Partner (solicitud),77,80,70,25,72,65,10,85,REST,API Key,JSON,99%,1,0,0,0,0,1,0,0,0,67,58.74999999999999
+13,Redfin Data API,RF,T3,EE.UU. + Canadá,US + CAN,2004,Datos abiertos + Partner,76,78,74,36,78,82,8,80,REST + Open Data,API Key,JSON / CSV,98%,1,0,1,0,0,0,0,0,0,70,63.14
+14,REA Group / Domain,REA,T3,Australia + Asia-Pac,APAC,1995,Partner API,75,80,72,28,74,68,5,82,REST,OAuth 2.0,JSON,99%,1,0,0,0,0,1,0,0,0,66,59.42000000000001
+15,RentCast,RC,T4,EE.UU.,US,2019,Gratis (50 calls) / $29+/mes,74,72,70,33,88,90,5,75,REST,API Key,JSON,98%,1,0,0,1,0,0,0,0,0,68,62.51
+16,Vivareal / ZAP (OLX),VZ,T4,Brasil + LATAM parcial,LATAM,2009,Partner / Comercial,72,68,60,35,65,70,80,78,REST,API Key,JSON,98%,1,0,0,0,0,1,0,1,0,68,63.480000000000004
+17,Homesage.AI,HS,T4,EE.UU.,US,2022,Freemium / $49+/mes,73,75,74,34,85,85,8,79,REST,API Key,JSON,98%,1,0,1,0,0,0,0,0,0,67,63.629999999999995
+18,Walk Score API,WS,T4,EE.UU. + Canadá,US + CAN,2007,$0.0025/solicitud,70,65,0,36,90,82,15,72,REST,API Key,JSON,99%,1,0,0,0,1,0,0,0,0,60,47.99999999999999
+19,Properati API,PP,T5,Cono Sur + Colombia,LATAM-SUR,2012,Comercial,68,60,55,30,62,65,72,70,REST,API Key,JSON,97%,1,0,0,0,0,0,0,0,1,61,57.63999999999999
+20,ScrapingBee (Real Estate),SB,T5,Global (cualquier sitio),GLOBAL,2019,Desde $49/mes,69,88,0,99,82,78,85,97,REST,API Key,JSON / HTML,99%,1,0,0,0,0,1,0,0,1,73,70.31

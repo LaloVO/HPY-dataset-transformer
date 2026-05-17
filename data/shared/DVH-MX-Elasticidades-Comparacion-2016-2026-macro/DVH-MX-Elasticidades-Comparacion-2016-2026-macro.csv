@@ -1,0 +1,8 @@
+variable,elasticidad_2016,elasticidad_2026,delta,model_source
+Edad,0.40,0.42,0.02,FE/RE Panel
+TamHogar_abs,0.35,0.31,-0.04,FE/RE Panel
+Empleados_abs,0.41,0.38,-0.03,FE/RE Panel
+IngCorriente,0.98,0.96,-0.02,FE/RE Panel
+IngPermanente,0.08,0.12,0.04,FE/RE/LP Panel
+CUCR,0.09,0.13,0.04,SAR+ML
+ABCR,0.07,0.09,0.02,FE/RE Panel

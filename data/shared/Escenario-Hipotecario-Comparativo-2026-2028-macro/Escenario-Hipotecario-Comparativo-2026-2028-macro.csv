@@ -1,0 +1,9 @@
+year,region,plusvalia_pct,precio_m2_mx,source_detail,is_real
+2020,CDMX,42.9,45000,plusvalia_acumulada_2020_2025,1
+2020,BC,117.2,,plusvalia_acumulada_2020_2025,1
+2020,BCS,106.7,,plusvalia_acumulada_2020_2025,1
+2025,Monterrey,,196,m2_shrink_new_2020,1
+2025,CDMX_Polanco,,248000,ultra_prime_m2,1
+2020,Noroeste,88,,regional_average,1
+2020,Centro,50,,regional_average,1
+2025,Juarez,129,,vivienda_nueva_growth_pct,1

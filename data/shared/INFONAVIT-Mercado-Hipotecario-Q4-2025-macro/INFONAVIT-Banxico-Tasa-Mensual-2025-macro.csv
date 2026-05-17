@@ -1,0 +1,15 @@
+mes,tasa_pct,delta_pb,evento,is_real
+2025-01,10.0,,Inicio ciclo,1
+2025-02,9.75,-25,1er recorte,1
+2025-03,9.5,-25,2do recorte,1
+2025-04,9.25,-25,3er recorte,1
+2025-05,9.0,-25,4to recorte,1
+2025-06,8.75,-25,5to recorte,1
+2025-07,8.5,-25,6to recorte,1
+2025-08,8.25,-25,7mo recorte,1
+2025-09,8.0,-25,8vo recorte,1
+2025-10,7.75,-25,,1
+2025-11,7.5,-25,,1
+2025-12,7.0,-50,Cierre 2025,1
+2026-01,6.75,-25,Proyeccion,0
+2026-EOD,6.25,,INFONAVIT proyeccion cierre 2026,0

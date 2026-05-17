@@ -1,0 +1,57 @@
+city,cityFull,sector,roiPct,is_real
+CDMX,CDMX,Residencial Alto,195,1
+CDMX,CDMX,Residencial Medio,258,1
+CDMX,CDMX,Interes Social,328,1
+CDMX,CDMX,Comercial,155,1
+CDMX,CDMX,Oficinas,108,1
+CDMX,CDMX,Industrial,85,1
+CDMX,CDMX,Turistico,168,1
+GDL,Guadalajara,Residencial Alto,172,1
+GDL,Guadalajara,Residencial Medio,235,1
+GDL,Guadalajara,Interes Social,298,1
+GDL,Guadalajara,Comercial,142,1
+GDL,Guadalajara,Oficinas,95,1
+GDL,Guadalajara,Industrial,78,1
+GDL,Guadalajara,Turistico,145,1
+MTY,Monterrey,Residencial Alto,185,1
+MTY,Monterrey,Residencial Medio,248,1
+MTY,Monterrey,Interes Social,315,1
+MTY,Monterrey,Comercial,162,1
+MTY,Monterrey,Oficinas,112,1
+MTY,Monterrey,Industrial,92,1
+MTY,Monterrey,Turistico,132,1
+PUE,Puebla,Residencial Alto,148,1
+PUE,Puebla,Residencial Medio,218,1
+PUE,Puebla,Interes Social,285,1
+PUE,Puebla,Comercial,128,1
+PUE,Puebla,Oficinas,82,1
+PUE,Puebla,Industrial,68,1
+PUE,Puebla,Turistico,125,1
+QRO,Querétaro,Residencial Alto,165,1
+QRO,Querétaro,Residencial Medio,242,1
+QRO,Querétaro,Interes Social,342,1
+QRO,Querétaro,Comercial,138,1
+QRO,Querétaro,Oficinas,88,1
+QRO,Querétaro,Industrial,75,1
+QRO,Querétaro,Turistico,118,1
+CUN,Cancún,Residencial Alto,178,1
+CUN,Cancún,Residencial Medio,225,1
+CUN,Cancún,Interes Social,275,1
+CUN,Cancún,Comercial,148,1
+CUN,Cancún,Oficinas,102,1
+CUN,Cancún,Industrial,72,1
+CUN,Cancún,Turistico,285,1
+TIJ,Tijuana,Residencial Alto,142,1
+TIJ,Tijuana,Residencial Medio,205,1
+TIJ,Tijuana,Interes Social,268,1
+TIJ,Tijuana,Comercial,118,1
+TIJ,Tijuana,Oficinas,75,1
+TIJ,Tijuana,Industrial,62,1
+TIJ,Tijuana,Turistico,152,1
+MID,Mérida,Residencial Alto,158,1
+MID,Mérida,Residencial Medio,215,1
+MID,Mérida,Interes Social,295,1
+MID,Mérida,Comercial,132,1
+MID,Mérida,Oficinas,85,1
+MID,Mérida,Industrial,70,1
+MID,Mérida,Turistico,225,1

@@ -1,0 +1,26 @@
+seccion,tramo,ocupadosM,pctTotal,tipoVivienda,canalFinanciero,montoMaxCredito,is_real
+hipoteca,Hasta 1 SM,28.3,46.9,Social / Autoconstruccion,Subsidio INFONAVIT monto bajo,~$280K,0
+hipoteca,1-2 SM,18.4,30.5,Economica / Popular,INFONAVIT FOVISSSTE,$280K-$680K,0
+hipoteca,2-3 SM,3.9,6.5,Media / Tradicional,Cofinavit banca,$680K-$1.2M,0
+hipoteca,3-5 SM,1.4,2.4,Media-alta / Residencial,Banca hipotecaria,$1.2M-$2.5M,0
+hipoteca,>5 SM,0.5,0.8,Residencial / Premium,Banca privada,>$2.5M,0
+hipoteca,Sin ingreso,2.6,4.3,No aplica,—,—,0
+hipoteca,No especificado,5.2,8.6,—,—,—,0
+formal_informal,Formal (acceso a credito),27.2,,,,,1
+formal_informal,Informal (sin acceso),33.0,,,,,1
+demanda_viv,Hipotecario bancario,5.8,,,,,0
+demanda_viv,INFONAVIT/FOVISSSTE,15.2,,,,,0
+demanda_viv,Vivienda social/subsidio,6.4,,,,,0
+demanda_viv,Autoconstruccion/informal,27.0,,,,,0
+demanda_viv,Renta/sin acceso,5.9,,,,,0
+poblacion,PEA Ocupada Mujeres,24.5,,,,,1
+poblacion,PEA Desocupada Mujeres,0.69,,,,,1
+poblacion,PNEA Disponible Mujeres,3.28,,,,,1
+poblacion,PNEA No disponible Mujeres,27.13,,,,,1
+poblacion,PEA Ocupada Hombres,35.8,,,,,1
+poblacion,PEA Desocupada Hombres,0.91,,,,,1
+poblacion,PNEA Disponible Hombres,1.76,,,,,1
+poblacion,PNEA No disponible Hombres,10.81,,,,,1
+editorial,Areas +100k hab.,,42.0,,,,1
+editorial,Nacional,,54.8,,,,1
+editorial,Areas -100k hab.,,68.2,,,,1

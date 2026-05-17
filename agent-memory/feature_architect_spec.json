@@ -1,0 +1,110 @@
+{
+  "spec_id": "MEITEF-Estatal-Informalidad-Vivienda-Q3-2025-macro",
+  "generated_at": "2026-05-11",
+  "source_artifact": "MEITEF-Informalidad-Vivienda-Q3-2025-Homepty.html",
+  "source_extraction_report": "data_archaeology_2026-05-11_MEITEF-Informalidad-Q3-2025.json",
+  "domain": "macro",
+  "dataset_type": "multi-model enrichment",
+  "target_models": [
+    "property-valuation",
+    "investment-analysis",
+    "rental-analysis"
+  ],
+  "primary_model": null,
+  "enrichment_mapping": {
+    "macroInflation": "remuneraciones_pct, remuneracionesSI_pct",
+    "macroInterestRate": "riesgoInmobiliario_idx (proxy for risk premium)",
+    "zoneAppreciation": "asequibilidadRelativa_idx",
+    "populationGrowth": "empleoInformal_pct (proxy)"
+  },
+  "datasets": [
+    {
+      "dataset_id": "MEITEF-Estatal-Informalidad-Vivienda-Q3-2025-macro",
+      "filename": "MEITEF-Estatal-Informalidad-Vivienda-Q3-2025-macro.csv",
+      "storage_path": "/data/shared/MEITEF-Estatal-Informalidad-Vivienda-Q3-2025-macro/",
+      "records": 32,
+      "features": 14,
+      "format": "wide cross-sectional",
+      "description": "PRIMARY: 32 Mexican states × 10 MEITEF indicators + 4 derived housing risk features. One row per state, all real data (is_real=1).",
+      "key_derived_features": [
+        "riesgoInmobiliario_idx = -(vab*0.4 + emp*0.3 + (rem-6.9)*0.3)",
+        "asequibilidadRelativa_idx = (rem-6.9)*0.5 + vab*0.3 + emp*0.2",
+        "categoriaRiesgo: >5=Alto Riesgo, 2-5=Riesgo Medio, -1 to 2=Estable, <-1=Favorable"
+      ],
+      "null_handling": "Zero nulls — all 32 states have complete data"
+    },
+    {
+      "dataset_id": "MEITEF-Proyecciones-Informalidad-2025-2028-macro",
+      "filename": "MEITEF-Proyecciones-Informalidad-2025-2028-macro.csv",
+      "storage_path": "/data/shared/MEITEF-Proyecciones-Informalidad-2025-2028-macro/",
+      "records": 49,
+      "features": 6,
+      "format": "long time-series projections",
+      "description": "7 projection variables × 7 periods, all base scenario, with IC 90% confidence intervals. is_real=0 for all.",
+      "key_derived_features": [],
+      "null_handling": "Zero nulls"
+    },
+    {
+      "dataset_id": "MEITEF-Correlacion-PCA-Q3-2025-macro",
+      "filename": "MEITEF-Correlacion-Q3-2025-macro.csv + MEITEF-PCA-Q3-2025-macro.csv",
+      "storage_path": "/data/shared/MEITEF-Correlacion-PCA-Q3-2025-macro/",
+      "records": 42,
+      "features": 3,
+      "format": "correlation matrix + PCA variance",
+      "description": "6×6 Pearson correlation (36 pairs) + 6-component PCA variance decomposition. Statistical reference for feature engineering.",
+      "key_derived_features": [],
+      "null_handling": "Zero nulls"
+    },
+    {
+      "dataset_id": "MEITEF-Series-Proyecciones-2022-2028-macro",
+      "filename": "MEITEF-Series-Proyecciones-2022-2028-macro.csv",
+      "storage_path": "/data/shared/MEITEF-Series-Proyecciones-2022-2028-macro/",
+      "records": 99,
+      "features": 5,
+      "format": "long time-series with scenarios",
+      "description": "3 variables × (15Q historical + 8Q × 3 scenarios). VAB & remuneracion in var%, empleo in millions. Mixed is_real.",
+      "key_derived_features": [],
+      "null_handling": "Zero nulls"
+    },
+    {
+      "dataset_id": "MEITEF-Riesgo-Inmobiliario-Estatal-Q3-2025-macro",
+      "filename": "MEITEF-Riesgo-Inmobiliario-Estatal-Q3-2025-macro.csv",
+      "storage_path": "/data/shared/MEITEF-Riesgo-Inmobiliario-Estatal-Q3-2025-macro/",
+      "records": 32,
+      "features": 10,
+      "format": "wide cross-sectional with risk classification",
+      "description": "32 states with 3 raw indicators, derived risk/affordability indices, risk categories, and housing implications. Ready-to-join enrichment layer.",
+      "key_derived_features": [
+        "riesgoInmobiliario_idx (same formula as Dataset 1)",
+        "asequibilidadRelativa_idx (same formula as Dataset 1)",
+        "categoriaRiesgo (4-class)",
+        "implicacionVivienda (descriptive)"
+      ],
+      "null_handling": "Zero nulls"
+    }
+  ],
+  "risk_formula": {
+    "riesgoInmobiliario_idx": "-(vabEconInformal_pct * 0.4 + empleoInformal_pct * 0.3 + (remuneraciones_pct - 6.9) * 0.3)",
+    "asequibilidadRelativa_idx": "(remuneraciones_pct - 6.9) * 0.5 + vabEconInformal_pct * 0.3 + empleoInformal_pct * 0.2",
+    "categoriaRiesgo_thresholds": {
+      "alto_riesgo": "> 5",
+      "riesgo_medio": "2 to 5",
+      "estable": "-1 to 2",
+      "favorable": "< -1"
+    }
+  },
+  "data_loss_check": {
+    "source_states": 32,
+    "dataset_1_states": 32,
+    "dataset_5_states": 32,
+    "zero_data_loss": true,
+    "numeric_precision": "1 decimal place (matching source HTML)"
+  },
+  "notes": [
+    "Campeche (idx=11.1) and Colima (idx=-7.3) are extreme outliers in risk index",
+    "No state qualifies as 'Favorable' in Q3-2025",
+    "Correlation matrix and PCA are statistical references, not model inputs",
+    "Empleo time series is in millions (level), not percentage — different unit from other series",
+    "All projection IC 90% values extracted from extraction report ic90 fields"
+  ]
+}

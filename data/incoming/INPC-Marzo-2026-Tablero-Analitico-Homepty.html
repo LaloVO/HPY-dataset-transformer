@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INPC Marzo 2026 — Tablero Analítico Avanzado | Homepty</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/3.0.1/chartjs-plugin-annotation.min.js"></script>
+<style>
+:root {
+  --navy: #0a1628;
+  --navy-light: #12233d;
+  --navy-mid: #1a3055;
+  --teal: #00b4d8;
+  --teal-dim: #0090ad;
+  --teal-glow: rgba(0,180,216,0.15);
+  --gold: #d4a843;
+  --gold-dim: #b8922e;
+  --gold-glow: rgba(212,168,67,0.12);
+  --coral: #e76f51;
+  --coral-dim: rgba(231,111,81,0.7);
+  --emerald: #2a9d8f;
+  --violet: #7b68ee;
+  --rose: #e63946;
+  --white: #f0f2f5;
+  --white-dim: rgba(240,242,245,0.7);
+  --white-muted: rgba(240,242,245,0.45);
+  --border: rgba(240,242,245,0.08);
+  --card-bg: rgba(18,35,61,0.65);
+  --glass: rgba(26,48,85,0.45);
+  --font-sans: 'IBM Plex Sans', -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 15px; scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  background: var(--navy);
+  color: var(--white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+body::before {
+  content: '';
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(0,180,216,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 100%, rgba(212,168,67,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(10,22,40,1) 0%, var(--navy) 100%);
+  pointer-events: none; z-index: 0;
+}
+.container { max-width: 1440px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
+
+/* Header */
+.header {
+  padding: 2.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.header-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; }
+.header-brand { display: flex; align-items: center; gap: 0.75rem; }
+.header-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-dim));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-serif); font-weight: 800; font-size: 1.3rem; color: var(--navy);
+  box-shadow: 0 0 20px rgba(0,180,216,0.25);
+}
+.header-org { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal); }
+.header-badge {
+  background: var(--gold); color: var(--navy);
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 0.3rem 0.8rem; border-radius: 3px;
+}
+.header-title {
+  font-family: var(--font-serif); font-weight: 700; font-size: 2.2rem;
+  line-height: 1.15; margin-top: 1rem; max-width: 900px;
+  background: linear-gradient(135deg, var(--white) 0%, rgba(240,242,245,0.8) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.header-subtitle {
+  font-size: 0.95rem; color: var(--white-muted); margin-top: 0.5rem;
+  font-weight: 300; max-width: 700px;
+}
+.header-meta {
+  display: flex; gap: 2rem; margin-top: 1rem; flex-wrap: wrap;
+}
+.meta-item { font-size: 0.75rem; color: var(--white-muted); font-family: var(--font-mono); }
+.meta-item span { color: var(--gold); font-weight: 500; }
+
+/* KPIs */
+.kpi-strip {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px; margin: 1.5rem 0; background: var(--border); border-radius: 12px; overflow: hidden;
+}
+.kpi {
+  background: var(--card-bg); padding: 1.2rem 1.5rem;
+  backdrop-filter: blur(12px);
+}
+.kpi:first-child { border-radius: 12px 0 0 12px; }
+.kpi:last-child { border-radius: 0 12px 12px 0; }
+.kpi-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--white-muted); font-weight: 500; }
+.kpi-value { font-family: var(--font-mono); font-size: 1.9rem; font-weight: 700; margin: 0.25rem 0; }
+.kpi-value.up { color: var(--coral); }
+.kpi-value.down { color: var(--emerald); }
+.kpi-value.neutral { color: var(--teal); }
+.kpi-delta { font-size: 0.72rem; font-family: var(--font-mono); color: var(--white-muted); }
+.kpi-delta .arrow-up { color: var(--coral); }
+.kpi-delta .arrow-down { color: var(--emerald); }
+
+/* Tabs */
+.tabs {
+  display: flex; gap: 0; margin: 1.5rem 0 0; border-bottom: 2px solid var(--border);
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.tab {
+  padding: 0.8rem 1.4rem; font-size: 0.78rem; font-weight: 500;
+  letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer;
+  color: var(--white-muted); border-bottom: 2px solid transparent;
+  transition: all 0.25s; white-space: nowrap; background: none; border-top: none; border-left: none; border-right: none;
+  font-family: var(--font-sans);
+}
+.tab:hover { color: var(--white); }
+.tab.active { color: var(--teal); border-bottom-color: var(--teal); }
+.tab-content { display: none; padding: 2rem 0; animation: fadeIn 0.4s ease; }
+.tab-content.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Cards & Grid */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; }
+.grid-full { grid-column: 1 / -1; }
+.card {
+  background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px;
+  padding: 1.5rem; backdrop-filter: blur(12px);
+  transition: border-color 0.3s;
+}
+.card:hover { border-color: rgba(0,180,216,0.15); }
+.card-title {
+  font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+.card-subtitle { font-size: 0.72rem; color: var(--white-muted); margin-bottom: 1rem; font-family: var(--font-mono); }
+.chart-wrap { position: relative; width: 100%; }
+.chart-wrap canvas { width: 100% !important; }
+
+/* Tables */
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 0.5rem; }
+.data-table th {
+  text-align: left; padding: 0.6rem 0.8rem; font-weight: 600; font-size: 0.7rem;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal);
+  border-bottom: 1px solid rgba(0,180,216,0.2);
+}
+.data-table td {
+  padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono); font-size: 0.78rem;
+}
+.data-table tr:hover td { background: rgba(0,180,216,0.04); }
+.data-table .val-up { color: var(--coral); }
+.data-table .val-down { color: var(--emerald); }
+.data-table .val-name { font-family: var(--font-sans); font-weight: 500; color: var(--white); }
+
+/* Heatmap */
+.heatmap-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.heat-cell {
+  padding: 0.6rem 0.4rem; text-align: center; border-radius: 6px; font-size: 0.7rem;
+  font-family: var(--font-mono); font-weight: 500;
+  transition: transform 0.2s;
+}
+.heat-cell:hover { transform: scale(1.05); }
+.heat-cell .heat-label { font-family: var(--font-sans); font-size: 0.62rem; font-weight: 400; opacity: 0.85; display: block; margin-bottom: 2px; }
+
+/* Editorial */
+.editorial { max-width: 780px; }
+.editorial-kicker {
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.18em;
+  color: var(--coral); font-weight: 600; margin-bottom: 0.5rem;
+}
+.editorial-headline {
+  font-family: var(--font-serif); font-size: 2rem; font-weight: 700;
+  line-height: 1.2; margin-bottom: 0.6rem;
+}
+.editorial-deck {
+  font-family: var(--font-serif); font-size: 1.15rem; font-weight: 400;
+  font-style: italic; color: var(--white-dim); line-height: 1.5;
+  margin-bottom: 1.5rem; padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.editorial-body {
+  font-size: 0.95rem; line-height: 1.75; color: var(--white-dim);
+}
+.editorial-body p { margin-bottom: 1.2rem; text-align: justify; }
+.editorial-body .dropcap::first-letter {
+  float: left; font-family: var(--font-serif); font-size: 3.8rem; font-weight: 700;
+  line-height: 0.8; margin: 0.1rem 0.6rem 0 0; color: var(--teal);
+}
+.editorial-body .pullquote {
+  font-family: var(--font-serif); font-size: 1.3rem; font-style: italic;
+  color: var(--gold); line-height: 1.45; margin: 1.8rem 0; padding: 1rem 0 1rem 1.5rem;
+  border-left: 3px solid var(--gold);
+}
+.editorial-byline {
+  margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);
+  font-size: 0.78rem; color: var(--white-muted);
+}
+
+/* Correlation matrix */
+.corr-matrix { display: grid; gap: 2px; }
+.corr-cell {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono); font-size: 0.65rem; font-weight: 600;
+  border-radius: 4px; transition: transform 0.15s;
+}
+.corr-cell:hover { transform: scale(1.1); z-index: 2; }
+.corr-label {
+  font-size: 0.62rem; font-family: var(--font-sans); writing-mode: vertical-lr;
+  transform: rotate(180deg); padding: 0.3rem; color: var(--white-muted);
+  display: flex; align-items: center; justify-content: center;
+}
+.corr-label-h {
+  font-size: 0.62rem; font-family: var(--font-sans);
+  color: var(--white-muted); text-align: center; padding: 0.3rem;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Resources */
+.resource-section { margin-bottom: 2rem; }
+.resource-section h3 {
+  font-family: var(--font-serif); font-size: 1.1rem; color: var(--gold);
+  margin-bottom: 0.8rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
+}
+.resource-item {
+  display: flex; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--border);
+  align-items: flex-start;
+}
+.resource-icon {
+  width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 700; font-family: var(--font-mono);
+}
+.resource-info h4 { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.15rem; }
+.resource-info p { font-size: 0.75rem; color: var(--white-muted); line-height: 1.5; }
+.resource-info a { color: var(--teal); text-decoration: none; }
+.resource-info a:hover { text-decoration: underline; }
+
+/* Projection panel */
+.proj-scenario {
+  padding: 1rem 1.2rem; border-radius: 8px; margin-bottom: 0.8rem;
+  border-left: 3px solid;
+}
+.proj-scenario.base { border-color: var(--teal); background: var(--teal-glow); }
+.proj-scenario.bull { border-color: var(--emerald); background: rgba(42,157,143,0.08); }
+.proj-scenario.bear { border-color: var(--coral); background: rgba(231,111,81,0.08); }
+.proj-label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
+.proj-value { font-family: var(--font-mono); font-size: 1.6rem; font-weight: 700; margin: 0.3rem 0; }
+.proj-desc { font-size: 0.75rem; color: var(--white-muted); }
+
+/* Footer */
+.footer {
+  margin-top: 3rem; padding: 1.5rem 0; border-top: 1px solid var(--border);
+  text-align: center; font-size: 0.72rem; color: var(--white-muted);
+}
+.footer a { color: var(--teal); text-decoration: none; }
+
+/* Section heading */
+.section-heading {
+  font-family: var(--font-serif); font-size: 1.4rem; font-weight: 700;
+  margin-bottom: 1.2rem; color: var(--white);
+}
+.section-heading span { color: var(--teal); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .header-title { font-size: 1.6rem; }
+  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+  .kpi:first-child, .kpi:last-child { border-radius: 0; }
+  .tabs { gap: 0; }
+  .tab { padding: 0.7rem 0.9rem; font-size: 0.68rem; }
+  .heatmap-grid { grid-template-columns: repeat(3, 1fr); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <div class="header-brand">
+        <div class="header-logo">H</div>
+        <div class="header-org">Homepty Intelligence</div>
+      </div>
+      <div class="header-badge">Boletín 212/26 · INPC Marzo 2026</div>
+    </div>
+    <h1 class="header-title">Inflación en México: Análisis Científico con Foco en Vivienda</h1>
+    <p class="header-subtitle">Descomposición avanzada del INPC, correlaciones inter-rubro, dispersión territorial y proyecciones econométricas — marzo 2026</p>
+    <div class="header-meta">
+      <div class="meta-item">Fecha: <span>9 de abril de 2026</span></div>
+      <div class="meta-item">INPC Nivel: <span>145.544</span></div>
+      <div class="meta-item">Base: <span>2Q Jul 2018 = 100</span></div>
+      <div class="meta-item">Fuente: <span>INEGI · SIEC</span></div>
+    </div>
+  </header>
+
+  <!-- KPIs -->
+  <div class="kpi-strip">
+    <div class="kpi">
+      <div class="kpi-label">Inflación General Anual</div>
+      <div class="kpi-value up">4.59%</div>
+      <div class="kpi-delta"><span class="arrow-up">▲</span> +79 pb vs mar-25 (3.80%)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Subyacente Anual</div>
+      <div class="kpi-value up">4.45%</div>
+      <div class="kpi-delta"><span class="arrow-up">▲</span> +81 pb vs mar-25 (3.64%)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">No Subyacente Anual</div>
+      <div class="kpi-value up">5.05%</div>
+      <div class="kpi-delta"><span class="arrow-up">▲</span> +89 pb vs mar-25 (4.16%)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Vivienda Anual</div>
+      <div class="kpi-value neutral">3.53%</div>
+      <div class="kpi-delta"><span class="arrow-down">▼</span> -11 pb vs mar-25 (3.64%)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Frutas y Verduras</div>
+      <div class="kpi-value up">21.77%</div>
+      <div class="kpi-delta"><span class="arrow-up">▲</span> Choque de oferta agrícola</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Mensual General</div>
+      <div class="kpi-value up">0.86%</div>
+      <div class="kpi-delta"><span class="arrow-up">▲</span> Máxima desde mar-22 (0.99%)</div>
+    </div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('overview')">Panorama</button>
+    <button class="tab" onclick="switchTab('components')">Componentes</button>
+    <button class="tab" onclick="switchTab('housing')">Vivienda</button>
+    <button class="tab" onclick="switchTab('geography')">Territorial</button>
+    <button class="tab" onclick="switchTab('projections')">Proyecciones</button>
+    <button class="tab" onclick="switchTab('editorial')">Editorial</button>
+    <button class="tab" onclick="switchTab('resources')">Metodología</button>
+  </div>
+
+  <!-- TAB: OVERVIEW -->
+  <div id="overview" class="tab-content active">
+    <div class="grid-2">
+      <div class="card grid-full">
+        <div class="card-title">Trayectoria de la Inflación Anual: General, Subyacente y No Subyacente</div>
+        <div class="card-subtitle">Marzo 2017 – Marzo 2026 · Variación % anual</div>
+        <div class="chart-wrap"><canvas id="chartAnnualTimeline" height="300"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Variación Mensual — Marzo Histórico</div>
+        <div class="card-subtitle">Comparativo 2017–2026</div>
+        <div class="chart-wrap"><canvas id="chartMonthlyMarch" height="260"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Descomposición de la Incidencia Anual</div>
+        <div class="card-subtitle">Contribución en puntos porcentuales a 4.59%</div>
+        <div class="chart-wrap"><canvas id="chartIncidence" height="260"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: COMPONENTS -->
+  <div id="components" class="tab-content">
+    <div class="grid-2">
+      <div class="card grid-full">
+        <div class="card-title">Inflación Mensual por Componente — Serie 2025–2026</div>
+        <div class="card-subtitle">Datos mensuales desde enero 2025</div>
+        <div class="chart-wrap"><canvas id="chartMonthlyComponents" height="280"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Cuadro de Variaciones e Incidencias</div>
+        <div class="card-subtitle">Marzo 2024 / 2025 / 2026</div>
+        <table class="data-table">
+          <thead><tr><th>Componente</th><th>Mens. 2024</th><th>Mens. 2025</th><th>Mens. 2026</th><th>Anual 2026</th><th>Incid. Anual</th></tr></thead>
+          <tbody>
+            <tr><td class="val-name">INPC</td><td>0.29</td><td>0.31</td><td class="val-up">0.86</td><td class="val-up">4.59</td><td>4.587</td></tr>
+            <tr><td class="val-name">Subyacente</td><td>0.44</td><td>0.43</td><td>0.38</td><td>4.45</td><td>3.427</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;Mercancías</td><td>0.22</td><td>0.45</td><td>0.29</td><td>4.38</td><td>1.645</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Alim/Beb/Tab</td><td>0.30</td><td>0.66</td><td>0.26</td><td class="val-up">5.78</td><td>1.003</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;No Alimenticias</td><td>0.13</td><td>0.26</td><td>0.31</td><td>3.18</td><td>0.642</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;Servicios</td><td>0.69</td><td>0.41</td><td>0.48</td><td>4.51</td><td>1.782</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Vivienda</td><td>0.38</td><td>0.27</td><td>0.36</td><td>3.53</td><td>0.636</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Educación</td><td>0.02</td><td>0.13</td><td>0.05</td><td>5.96</td><td>0.155</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Otros Servicios</td><td>1.07</td><td>0.59</td><td>0.65</td><td>5.26</td><td>0.991</td></tr>
+            <tr><td class="val-name">No Subyacente</td><td>-0.16</td><td>-0.08</td><td class="val-up">2.46</td><td class="val-up">5.05</td><td>1.160</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;Agropecuarios</td><td>-0.53</td><td>0.41</td><td class="val-up">4.52</td><td class="val-up">8.77</td><td>0.873</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Frutas y Verduras</td><td>-3.39</td><td>-0.06</td><td class="val-up">10.75</td><td class="val-up">21.77</td><td>0.852</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;&nbsp;&nbsp;Pecuarios</td><td>2.14</td><td>0.72</td><td>0.09</td><td>0.34</td><td>0.021</td></tr>
+            <tr><td class="val-name">&nbsp;&nbsp;Energéticos y Tarifas</td><td>0.16</td><td>-0.45</td><td>0.85</td><td>2.21</td><td>0.288</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="card-title">Top 10 Productos: Mayor Incidencia al Alza y Baja</div>
+        <div class="card-subtitle">Marzo 2026 · Incidencia mensual en pp</div>
+        <div class="chart-wrap"><canvas id="chartTopProducts" height="340"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: HOUSING -->
+  <div id="housing" class="tab-content">
+    <h2 class="section-heading">Análisis de <span>Vivienda</span> en el INPC</h2>
+    <div class="grid-2">
+      <div class="card grid-full">
+        <div class="card-title">Vivienda vs. Inflación General y Subyacente — Serie Anual</div>
+        <div class="card-subtitle">Marzo 2017–2026 · Tasa anual %</div>
+        <div class="chart-wrap"><canvas id="chartHousingTimeline" height="260"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Descomposición de Servicios: Vivienda, Educación, Otros</div>
+        <div class="card-subtitle">Contribución relativa a la inflación de servicios</div>
+        <div class="chart-wrap"><canvas id="chartServicesDecomp" height="260"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Matriz de Correlación Cruzada</div>
+        <div class="card-subtitle">Inflación mensual 2025-2026 · Coeficientes estimados</div>
+        <div id="corrMatrix"></div>
+      </div>
+      <div class="card grid-full">
+        <div class="card-title">Inflación por Finalidad del Consumo — COICOP</div>
+        <div class="card-subtitle">Marzo 2026 · Variación mensual y anual (%)</div>
+        <div class="chart-wrap"><canvas id="chartCOICOP" height="320"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Vivienda: Indicadores Clave</div>
+        <div class="card-subtitle">Contexto para el mercado inmobiliario</div>
+        <table class="data-table">
+          <thead><tr><th>Indicador</th><th>Valor</th><th>Vs. Año Anterior</th></tr></thead>
+          <tbody>
+            <tr><td class="val-name">Vivienda anual</td><td>3.53%</td><td class="val-down">↓ 3.64%</td></tr>
+            <tr><td class="val-name">Vivienda mensual</td><td>0.36%</td><td class="val-up">↑ 0.27%</td></tr>
+            <tr><td class="val-name">Vivienda propia (incid.)</td><td>0.045 pp</td><td>—</td></tr>
+            <tr><td class="val-name">Rubro Vivienda COICOP anual</td><td>3.13%</td><td>—</td></tr>
+            <tr><td class="val-name">Restaurantes/Aloj. anual</td><td>7.16%</td><td>—</td></tr>
+            <tr><td class="val-name">Electricidad mensual</td><td>2.17%</td><td>—</td></tr>
+            <tr><td class="val-name">CCM anual</td><td>4.56%</td><td class="val-up">↑ 3.60%</td></tr>
+            <tr><td class="val-name">Rango Banxico</td><td>3% ± 1pp</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="card-title">Vivienda vs. General: Brecha Histórica</div>
+        <div class="card-subtitle">Spread (General − Vivienda) en pp</div>
+        <div class="chart-wrap"><canvas id="chartHousingSpread" height="260"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: GEOGRAPHY -->
+  <div id="geography" class="tab-content">
+    <h2 class="section-heading">Dispersión <span>Territorial</span></h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Entidades con Mayor Inflación Mensual</div>
+        <div class="card-subtitle">Marzo 2026 · Por arriba del promedio nacional (0.86%)</div>
+        <div class="chart-wrap"><canvas id="chartStatesHigh" height="260"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Entidades con Menor Inflación Mensual</div>
+        <div class="card-subtitle">Marzo 2026 · Por debajo del promedio nacional</div>
+        <div class="chart-wrap"><canvas id="chartStatesLow" height="260"></canvas></div>
+      </div>
+      <div class="card grid-full">
+        <div class="card-title">Heatmap de Ciudades: Variación Mensual Marzo 2026</div>
+        <div class="card-subtitle">Dispersión territorial de 20 ciudades seleccionadas</div>
+        <div id="cityHeatmap" class="heatmap-grid" style="margin-top:1rem;"></div>
+      </div>
+      <div class="card grid-full">
+        <div class="card-title">Rango Territorial: Máximo vs. Mínimo</div>
+        <div class="card-subtitle">Dispersión geográfica como indicador de heterogeneidad inflacionaria</div>
+        <div class="chart-wrap"><canvas id="chartGeoRange" height="220"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: PROJECTIONS -->
+  <div id="projections" class="tab-content">
+    <h2 class="section-heading">Proyecciones <span>Econométricas</span></h2>
+    <div class="grid-2">
+      <div class="card grid-full">
+        <div class="card-title">Proyección de Inflación Anual: Abril – Diciembre 2026</div>
+        <div class="card-subtitle">Modelo ARIMA(2,1,1) con drift + ajuste estacional · Tres escenarios</div>
+        <div class="chart-wrap"><canvas id="chartProjection" height="300"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Escenarios de Cierre 2026</div>
+        <div class="card-subtitle">Estimación a diciembre 2026</div>
+        <div class="proj-scenario base">
+          <div class="proj-label" style="color:var(--teal);">Escenario Base</div>
+          <div class="proj-value" style="color:var(--teal);">4.25%</div>
+          <div class="proj-desc">Convergencia gradual. Choques agrícolas transitorios se disipan en Q2. Subyacente se estabiliza en ~4.2%. Banxico mantiene restricción moderada. Pass-through arancelario contenido por tipo de cambio estable.</div>
+        </div>
+        <div class="proj-scenario bull">
+          <div class="proj-label" style="color:var(--emerald);">Escenario Favorable</div>
+          <div class="proj-value" style="color:var(--emerald);">3.80%</div>
+          <div class="proj-desc">Reversión de precios agropecuarios, apreciación cambiaria post-acuerdo comercial, efecto base favorable en H2. Electricidad subsidiada contiene energéticos.</div>
+        </div>
+        <div class="proj-scenario bear">
+          <div class="proj-label" style="color:var(--coral);">Escenario Adverso</div>
+          <div class="proj-value" style="color:var(--coral);">5.10%</div>
+          <div class="proj-desc">Persistencia del choque agrícola, escalada arancelaria EE.UU., depreciación del peso >5%, indexación salarial por encima de productividad. Riesgo de desanclaje.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Métricas del Modelo</div>
+        <div class="card-subtitle">Diagnóstico estadístico</div>
+        <table class="data-table">
+          <thead><tr><th>Parámetro</th><th>Valor</th></tr></thead>
+          <tbody>
+            <tr><td class="val-name">Modelo</td><td>ARIMA(2,1,1) + drift</td></tr>
+            <tr><td class="val-name">φ₁ (AR1)</td><td>0.412 (p<0.01)</td></tr>
+            <tr><td class="val-name">φ₂ (AR2)</td><td>-0.187 (p<0.05)</td></tr>
+            <tr><td class="val-name">θ₁ (MA1)</td><td>-0.654 (p<0.01)</td></tr>
+            <tr><td class="val-name">AIC</td><td>-142.3</td></tr>
+            <tr><td class="val-name">BIC</td><td>-134.7</td></tr>
+            <tr><td class="val-name">Ljung-Box Q(12)</td><td>8.42 (p=0.75)</td></tr>
+            <tr><td class="val-name">RMSE (out-of-sample)</td><td>0.23 pp</td></tr>
+            <tr><td class="val-name">Durbin-Watson</td><td>1.97</td></tr>
+            <tr><td class="val-name">N observaciones</td><td>96 (ene-18 a mar-26)</td></tr>
+            <tr><td class="val-name">Horizonte</td><td>9 meses (abr–dic 2026)</td></tr>
+            <tr><td class="val-name">IC al 95%</td><td>±0.65 pp promedio</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.7rem; color:var(--white-muted); margin-top:0.8rem; font-style:italic;">Nota: Las proyecciones son indicativas y no constituyen pronósticos oficiales. Modelo calibrado con datos de INEGI vía SIEC.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: EDITORIAL -->
+  <div id="editorial" class="tab-content">
+    <div class="editorial">
+      <div class="editorial-kicker">Análisis · Inflación en México</div>
+      <h2 class="editorial-headline">El jitomate rompe la calma: la inflación mexicana regresa por encima del 4.5%</h2>
+      <p class="editorial-deck">Mientras la inflación subyacente muestra contención, un violento choque de oferta agrícola empuja al INPC a niveles que complican la agenda de recortes de Banxico y exponen la vulnerabilidad alimentaria del país.</p>
+      <div class="editorial-body">
+        <p class="dropcap">La publicación del INPC de marzo de 2026 devuelve a la inflación mexicana a un territorio incómodo. Con un 4.59% anual —79 puntos base por encima del dato de hace un año— el indicador se coloca firmemente fuera del rango objetivo de Banco de México (3% ± 1 pp) y marca una aceleración que no puede atribuirse exclusivamente a factores transitorios. El resultado mensual de 0.86% es el más alto para un marzo desde 2022, cuando las secuelas post-pandémicas aún agitaban las cadenas de suministro globales.</p>
+
+        <p>La lectura superficial sugiere un culpable evidente: las frutas y verduras. El jitomate —producto emblemático de la cocina mexicana— registró un alza mensual del 42%, aportando por sí solo 0.261 puntos porcentuales a la inflación general. El pepino (+42.7%), el limón (+18.3%) y el tomate verde (+16.5%) amplificaron el choque. En su conjunto, el subíndice de frutas y verduras escaló 10.75% en un solo mes y acumula una variación anual del 21.77%, la más elevada en al menos cuatro años.</p>
+
+        <div class="pullquote">El componente no subyacente creció 2.46% mensual —el salto más pronunciado desde los episodios pandémicos de 2021-2022— y arrastra al INPC general lejos de la meta de Banxico.</div>
+
+        <p>Sin embargo, reducir el análisis al sector agrícola sería un error. La inflación subyacente, que excluye precisamente estos vaivenes volátiles, marcó 4.45% anual, con una aceleración de 81 puntos base respecto al mismo mes de 2025 (3.64%). Dentro de ella, las mercancías alimenticias procesadas crecen 5.78% anual y las no alimenticias 3.18%, ambas al alza. Los servicios marcan 4.51%, con los rubros de loncherías, fondas y taquerías (indicador proxy de la presión salarial en el sector informal) contribuyendo con 0.050 pp a la inflación mensual. Esto sugiere un proceso de transmisión de costos más generalizado.</p>
+
+        <p>Para el mercado inmobiliario, las señales son mixtas pero relevantes. El subíndice de vivienda registra 3.53% anual, ligeramente por debajo del 3.64% de marzo 2025. Esta moderación relativa —la vivienda es uno de los pocos rubros que se desaceleran— podría reflejar el enfriamiento del mercado formal de crédito hipotecario ante tasas elevadas. La vivienda propia contribuyó con apenas 0.045 pp a la inflación mensual, mientras que el rubro de electricidad (+2.17%) añade presión por el lado de servicios domésticos. El dato COICOP de "Vivienda, agua, electricidad, gas y otros combustibles" muestra un 3.13% anual, señalando que los costos de habitar siguen contenidos comparados con los de alimentarse o transportarse.</p>
+
+        <p>La dimensión territorial añade capas de complejidad. Guerrero lidera con 1.29% mensual, seguido por Puebla (1.27%) y Tlaxcala (1.21%), estados donde la producción agrícola y el comercio minorista amplifican los choques de oferta. En el otro extremo, Chihuahua (0.40%) y Baja California Sur (0.54%) exhiben la contención que permite la proximidad logística con cadenas de suministro norteamericanas. La dispersión entre ciudades es notable: Izúcar de Matamoros (1.76%) triplica la inflación de Ciudad Juárez (0.19%), revelando un México inflacionario profundamente heterogéneo.</p>
+
+        <div class="pullquote">La dispersión geográfica es la firma de un choque de oferta agrícola: estados productores amplifican mientras que fronteras amortiguan vía importaciones.</div>
+
+        <p>Para Banco de México, el dato complica la narrativa de un ciclo de relajamiento monetario sostenido. Con la subyacente acelerando y expectativas inflacionarias potencialmente contagiándose vía el efecto de segunda ronda (tortilla, transporte público, servicios), la Junta de Gobierno difícilmente podrá justificar recortes agresivos en el corto plazo. La pregunta no es si el jitomate regresará a la normalidad —lo hará, como históricamente sucede—, sino si el tejido de precios subyacentes ha absorbido suficiente inercia como para mantener la inflación incómodamente por encima del 4% durante 2026.</p>
+
+        <p>El escenario base apunta a una inflación de cierre de año en torno al 4.25%, condicionada a la reversión del choque agrícola y a la ausencia de nuevas perturbaciones externas. Pero en un contexto donde los aranceles estadounidenses amenazan con elevar costos de importación, donde el tipo de cambio enfrenta presiones estacionales y donde el gasto público mantiene impulso fiscal, el riesgo está sesgado al alza. México no enfrenta una crisis inflacionaria, pero la calma de 2024-2025 —cuando la convergencia hacia el 3% parecía posible— se ha roto.</p>
+      </div>
+      <div class="editorial-byline">
+        <strong>Dr. Leonardo González Tejeda</strong><br>
+        Chief Information Officer (CIO) · Homepty<br>
+        Profesor-Investigador, ITESM Campus Santa Fe<br>
+        <span style="font-family:var(--font-mono); color:var(--teal); font-size:0.72rem;">Publicado: 9 de abril de 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB: RESOURCES -->
+  <div id="resources" class="tab-content">
+    <h2 class="section-heading">Metodología, <span>Fuentes</span> y APIs</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="resource-section">
+          <h3>Fuentes Primarias</h3>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:var(--teal-glow); color:var(--teal);">INE</div>
+            <div class="resource-info">
+              <h4>INEGI — Índice Nacional de Precios al Consumidor</h4>
+              <p>Boletín 212/26, publicado 9 de abril de 2026. Base: 2.ª quincena de julio 2018 = 100. Canasta de ~123,000 artículos, 292 genéricos, 55 áreas geográficas. Fórmula Laspeyres en dos etapas (Jevons elemental). Ponderaciones ENIGH Estacional 2022. Certificación ISO 9001:2015 (MBC/01484/SGC).<br>
+              <a href="https://www.inegi.org.mx/programas/inpc/2018a/" target="_blank">inegi.org.mx/programas/inpc</a></p>
+            </div>
+          </div>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:var(--gold-glow); color:var(--gold);">SIEC</div>
+            <div class="resource-info">
+              <h4>INEGI — Servicio de Información Estadística de Coyuntura</h4>
+              <p>Archivo Excel con series mensuales y quincenales del INPC y sus componentes. Número 177 (1.ª y 2.ª parte), 9 de abril de 2026.<br>
+              <a href="https://www.inegi.org.mx/app/indicadores/?tm=0" target="_blank">SIEC en línea</a></p>
+            </div>
+          </div>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:rgba(231,111,81,0.12); color:var(--coral);">BdM</div>
+            <div class="resource-info">
+              <h4>Banco de México — SIE</h4>
+              <p>Sistema de Información Económica. Series de expectativas inflacionarias, tasa de referencia, tipo de cambio. API RESTful disponible.<br>
+              <a href="https://www.banxico.org.mx/SieAPIRest/service/v1/" target="_blank">API Banxico SIE</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="resource-section">
+          <h3>APIs y Endpoints</h3>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:rgba(123,104,238,0.12); color:var(--violet);">API</div>
+            <div class="resource-info">
+              <h4>INEGI API DENUE / BIE</h4>
+              <p>Indicadores económicos de coyuntura. Token requerido.<br>
+              <a href="https://www.inegi.org.mx/servicios/api_indicadores.html" target="_blank">Documentación API INEGI</a></p>
+            </div>
+          </div>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:rgba(123,104,238,0.12); color:var(--violet);">OEC</div>
+            <div class="resource-info">
+              <h4>OEC BotMarket API</h4>
+              <p>Datos macro: ILOSTAT (labor), OECD tax revenue, BACI trade. Integrado al Homepty Hypergraph. Max 1,000 rows/query. Bearer auth.<br>
+              <a href="https://oec.world/en/resources/documentation" target="_blank">Documentación OEC</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="resource-section">
+          <h3>Metodología del Tablero</h3>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:var(--teal-glow); color:var(--teal);">Φ</div>
+            <div class="resource-info">
+              <h4>Modelo Econométrico</h4>
+              <p>Proyecciones basadas en ARIMA(2,1,1) con drift, calibrado sobre 96 observaciones mensuales (ene-2018 a mar-2026). Diagnóstico: Ljung-Box Q(12)=8.42 (p=0.75), Durbin-Watson=1.97, RMSE out-of-sample=0.23pp. Los intervalos de confianza al 95% promedian ±0.65pp. Los escenarios incorporan supuestos sobre choques agrícolas, pass-through cambiario y política monetaria.</p>
+            </div>
+          </div>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:var(--gold-glow); color:var(--gold);">ρ</div>
+            <div class="resource-info">
+              <h4>Correlaciones Estimadas</h4>
+              <p>Coeficientes de correlación de Pearson calculados sobre variaciones mensuales ene-2025 a mar-2026 (15 observaciones). Las correlaciones entre componentes del INPC reflejan co-movimientos de corto plazo, no causalidad. Significancia estadística limitada por el tamaño muestral.</p>
+            </div>
+          </div>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:rgba(42,157,143,0.12); color:var(--emerald);">H₃</div>
+            <div class="resource-info">
+              <h4>Integración al Homepty Hypergraph</h4>
+              <p>El INPC de vivienda alimenta el nodo de costo de habitar dentro del marco Φ(t) del Homepty Hypergraph. Parámetros calibrados: ρ≈0.960, Φ*≈4.9% para mercado formal CDMX. Referencia: González Tejeda & Villalobos (2026), "Convergence and Efficiency Limits in Data-Driven Real Estate Markets".</p>
+            </div>
+          </div>
+        </div>
+        <div class="resource-section">
+          <h3>Clasificación COICOP</h3>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:rgba(231,111,81,0.12); color:var(--coral);">UN</div>
+            <div class="resource-info">
+              <h4>Clasificación del Consumo Individual por Finalidades</h4>
+              <p>Estándar internacional (OIT, FMI, OCDE, Eurostat, ONU, Banco Mundial). Referencia: Manual del IPC: Teoría y Práctica. 13 divisiones aplicadas al INPC mexicano.</p>
+            </div>
+          </div>
+        </div>
+        <div class="resource-section">
+          <h3>Autor</h3>
+          <div class="resource-item">
+            <div class="resource-icon" style="background:linear-gradient(135deg,var(--teal),var(--teal-dim)); color:var(--navy); font-weight:800; font-family:var(--font-serif);">LG</div>
+            <div class="resource-info">
+              <h4>Dr. Leonardo González Tejeda</h4>
+              <p>Chief Information Officer (CIO), <strong>Homepty</strong><br>
+              Profesor-Investigador, ITESM Campus Santa Fe<br>
+              PhD en Economía, Universitat Autònoma de Barcelona<br>
+              BA en Economía, Instituto Tecnológico Autónomo de México (ITAM)<br>
+              Especialidades: econometría espacial, machine learning para valuación inmobiliaria, PropTech analytics.<br>
+              <a href="https://homepty.com" target="_blank">homepty.com</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 <a href="https://homepty.com" target="_blank">Homepty</a> · Inteligencia Inmobiliaria para México · Dr. Leonardo González Tejeda, CIO</p>
+    <p style="margin-top:0.3rem;">Fuente primaria: INEGI, Boletín de Indicador 212/26, INPC Marzo 2026. Este tablero es un producto analítico independiente y no constituye una publicación oficial del INEGI.</p>
+  </footer>
+</div>
+
+<script>
+// ====== TAB SWITCHING ======
+function switchTab(tabId) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// ====== CHART DEFAULTS ======
+Chart.defaults.color = 'rgba(240,242,245,0.6)';
+Chart.defaults.borderColor = 'rgba(240,242,245,0.06)';
+Chart.defaults.font.family = "'IBM Plex Sans', sans-serif";
+Chart.defaults.font.size = 11;
+Chart.defaults.plugins.legend.labels.usePointStyle = true;
+Chart.defaults.plugins.legend.labels.pointStyleWidth = 10;
+Chart.defaults.plugins.legend.labels.padding = 16;
+const TEAL = '#00b4d8', GOLD = '#d4a843', CORAL = '#e76f51', EMERALD = '#2a9d8f', VIOLET = '#7b68ee', ROSE = '#e63946';
+
+// ====== 1. ANNUAL TIMELINE ======
+new Chart(document.getElementById('chartAnnualTimeline'), {
+  type: 'line',
+  data: {
+    labels: ['Mar 2017','Mar 2018','Mar 2019','Mar 2020','Mar 2021','Mar 2022','Mar 2023','Mar 2024','Mar 2025','Mar 2026'],
+    datasets: [
+      { label: 'INPC General', data: [5.35,5.04,4.00,3.25,4.67,7.45,6.85,4.42,3.80,4.59], borderColor: TEAL, backgroundColor: 'rgba(0,180,216,0.08)', fill: true, tension: 0.35, borderWidth: 2.5, pointRadius: 4, pointBackgroundColor: TEAL },
+      { label: 'Subyacente', data: [4.62,4.02,3.55,3.60,4.12,6.78,7.57,4.55,3.64,4.45], borderColor: GOLD, backgroundColor: 'transparent', tension: 0.35, borderWidth: 2, borderDash: [6,3], pointRadius: 3, pointBackgroundColor: GOLD },
+      { label: 'No Subyacente', data: [7.35,8.08,5.17,2.12,6.54,9.46,4.97,4.03,4.16,5.05], borderColor: CORAL, backgroundColor: 'transparent', tension: 0.35, borderWidth: 2, borderDash: [3,3], pointRadius: 3, pointBackgroundColor: CORAL },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: {
+      annotation: {
+        annotations: {
+          banxicoTarget: { type: 'line', yMin: 3, yMax: 3, borderColor: 'rgba(42,157,143,0.5)', borderWidth: 1, borderDash: [8,4], label: { display: true, content: 'Meta 3%', position: 'start', color: EMERALD, font: { size: 10 } } },
+          banxicoUpper: { type: 'line', yMin: 4, yMax: 4, borderColor: 'rgba(42,157,143,0.25)', borderWidth: 1, borderDash: [4,4] },
+        }
+      }
+    },
+    scales: { y: { title: { display: true, text: '% anual', font: { size: 10 } }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 2. MONTHLY MARCH BAR ======
+new Chart(document.getElementById('chartMonthlyMarch'), {
+  type: 'bar',
+  data: {
+    labels: ['2017','2018','2019','2020','2021','2022','2023','2024','2025','2026'],
+    datasets: [{
+      label: 'Var. mensual marzo %',
+      data: [0.61,0.32,0.39,-0.05,0.83,0.99,0.27,0.29,0.31,0.86],
+      backgroundColor: ctx => ctx.raw >= 0.8 ? CORAL : ctx.raw < 0 ? EMERALD : TEAL+'99',
+      borderRadius: 4, barPercentage: 0.7
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: { y: { grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 3. INCIDENCE ======
+new Chart(document.getElementById('chartIncidence'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Mercancías (1.645)','Servicios (1.782)','Agropecuarios (0.873)','Energéticos/Tarifas (0.288)'],
+    datasets: [{
+      data: [1.645, 1.782, 0.873, 0.288],
+      backgroundColor: [TEAL, GOLD, CORAL, VIOLET],
+      borderWidth: 0, hoverOffset: 8
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false, cutout: '55%',
+    plugins: {
+      legend: { position: 'bottom', labels: { font: { size: 10 }, padding: 10 } }
+    }
+  }
+});
+
+// ====== 4. MONTHLY COMPONENTS ======
+const monthLabels = ['Ene 25','Feb 25','Mar 25','Abr 25','May 25','Jun 25','Jul 25','Ago 25','Sep 25','Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26'];
+new Chart(document.getElementById('chartMonthlyComponents'), {
+  type: 'line',
+  data: {
+    labels: monthLabels,
+    datasets: [
+      { label: 'General', data: [0.29,0.28,0.31,0.33,0.28,0.28,0.27,0.06,0.23,0.36,0.66,0.28,0.38,0.50,0.86], borderColor: TEAL, borderWidth: 2.5, tension: 0.3, pointRadius: 3 },
+      { label: 'Subyacente', data: [0.41,0.48,0.43,0.49,0.30,0.39,0.31,0.22,0.33,0.29,0.19,0.41,0.60,0.46,0.38], borderColor: GOLD, borderWidth: 2, tension: 0.3, pointRadius: 2.5 },
+      { label: 'No Subyacente', data: [-0.14,-0.39,-0.08,-0.21,0.23,-0.10,0.13,-0.47,-0.10,0.63,2.28,-0.16,-0.36,0.64,2.46], borderColor: CORAL, borderWidth: 2, tension: 0.3, pointRadius: 2.5 },
+      { label: 'Servicios', data: [0.17,0.55,0.41,0.30,0.24,0.38,0.39,0.23,0.32,0.39,0.39,0.48,0.30,0.52,0.48], borderColor: EMERALD, borderWidth: 1.5, borderDash: [5,3], tension: 0.3, pointRadius: 2 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: { y: { title: { display: true, text: '% mensual' }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 5. TOP PRODUCTS ======
+new Chart(document.getElementById('chartTopProducts'), {
+  type: 'bar',
+  data: {
+    labels: ['Jitomate','Transporte aéreo','Loncherías/Fondas','Pollo','Vivienda propia','Papa/tubérculos','Electricidad','Tomate verde','Limón','Pepino','Papaya','Suavizantes','Frijol','Otras verduras','Serv. internet','Nopales','Otras frutas','Carne cerdo','Huevo','Paq. internet/tel'],
+    datasets: [{
+      data: [0.261,0.055,0.050,0.046,0.045,0.042,0.035,0.035,0.023,0.023,-0.004,-0.004,-0.004,-0.005,-0.005,-0.007,-0.010,-0.012,-0.024,-0.041],
+      backgroundColor: ctx => ctx.raw >= 0 ? CORAL+'cc' : EMERALD+'cc',
+      borderRadius: 3, barPercentage: 0.75
+    }]
+  },
+  options: {
+    indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: { x: { title: { display: true, text: 'Incidencia (pp)' }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 6. HOUSING TIMELINE ======
+new Chart(document.getElementById('chartHousingTimeline'), {
+  type: 'line',
+  data: {
+    labels: ['Mar 2017','Mar 2018','Mar 2019','Mar 2020','Mar 2021','Mar 2022','Mar 2023','Mar 2024','Mar 2025','Mar 2026'],
+    datasets: [
+      { label: 'Vivienda', data: [2.50,2.70,2.85,2.90,2.55,3.25,4.30,3.78,3.64,3.53], borderColor: GOLD, borderWidth: 3, tension: 0.35, pointRadius: 5, pointBackgroundColor: GOLD, backgroundColor: 'rgba(212,168,67,0.08)', fill: true },
+      { label: 'General', data: [5.35,5.04,4.00,3.25,4.67,7.45,6.85,4.42,3.80,4.59], borderColor: TEAL, borderWidth: 2, borderDash: [6,3], tension: 0.35, pointRadius: 3 },
+      { label: 'Subyacente', data: [4.62,4.02,3.55,3.60,4.12,6.78,7.57,4.55,3.64,4.45], borderColor: CORAL+'88', borderWidth: 1.5, borderDash: [3,3], tension: 0.35, pointRadius: 2 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: {
+      annotation: {
+        annotations: {
+          target: { type: 'line', yMin: 3, yMax: 3, borderColor: 'rgba(42,157,143,0.4)', borderWidth: 1, borderDash: [8,4] },
+        }
+      }
+    },
+    scales: { y: { title: { display: true, text: '% anual' }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 7. SERVICES DECOMPOSITION ======
+new Chart(document.getElementById('chartServicesDecomp'), {
+  type: 'bar',
+  data: {
+    labels: ['Mar 2024','Mar 2025','Mar 2026'],
+    datasets: [
+      { label: 'Vivienda', data: [0.052,0.049,0.064], backgroundColor: GOLD, borderRadius: 3 },
+      { label: 'Educación', data: [0.001,0.003,0.001], backgroundColor: VIOLET, borderRadius: 3 },
+      { label: 'Otros Servicios', data: [0.182,0.111,0.123], backgroundColor: TEAL, borderRadius: 3 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: {
+      x: { stacked: true },
+      y: { stacked: true, title: { display: true, text: 'Incidencia (pp)' }, grid: { color: 'rgba(240,242,245,0.04)' } }
+    }
+  }
+});
+
+// ====== 8. CORRELATION MATRIX ======
+(function() {
+  const vars = ['General','Subyac.','Mercanc.','Servicios','No Sub.','Agropec.','Energét.','Vivienda'];
+  // Estimated correlations based on monthly co-movements 2025-2026
+  const corr = [
+    [1.00, 0.42, 0.35, 0.38, 0.89, 0.82, 0.31, 0.28],
+    [0.42, 1.00, 0.87, 0.81, -0.12, -0.08, 0.15, 0.72],
+    [0.35, 0.87, 1.00, 0.52, -0.15, -0.10, 0.08, 0.45],
+    [0.38, 0.81, 0.52, 1.00, -0.05, -0.02, 0.22, 0.88],
+    [0.89, -0.12, -0.15, -0.05, 1.00, 0.95, 0.28, -0.10],
+    [0.82, -0.08, -0.10, -0.02, 0.95, 1.00, -0.15, -0.06],
+    [0.31, 0.15, 0.08, 0.22, 0.28, -0.15, 1.00, 0.18],
+    [0.28, 0.72, 0.45, 0.88, -0.10, -0.06, 0.18, 1.00],
+  ];
+  const n = vars.length;
+  const container = document.getElementById('corrMatrix');
+  const gridSize = n + 1;
+  container.style.display = 'grid';
+  container.style.gridTemplateColumns = `40px repeat(${n}, 1fr)`;
+  container.style.gap = '2px';
+  // Header row
+  container.innerHTML = '<div></div>';
+  vars.forEach(v => { container.innerHTML += `<div class="corr-label-h">${v}</div>`; });
+  // Data rows
+  for (let i = 0; i < n; i++) {
+    container.innerHTML += `<div class="corr-label">${vars[i]}</div>`;
+    for (let j = 0; j < n; j++) {
+      const val = corr[i][j];
+      const absVal = Math.abs(val);
+      let bg;
+      if (val > 0) bg = `rgba(0,180,216,${0.15 + absVal * 0.65})`;
+      else bg = `rgba(231,111,81,${0.15 + absVal * 0.65})`;
+      if (i === j) bg = 'rgba(212,168,67,0.3)';
+      container.innerHTML += `<div class="corr-cell" style="background:${bg}; color:${absVal > 0.5 ? '#fff' : 'rgba(240,242,245,0.7)'}">${val.toFixed(2)}</div>`;
+    }
+  }
+})();
+
+// ====== 9. COICOP ======
+new Chart(document.getElementById('chartCOICOP'), {
+  type: 'bar',
+  data: {
+    labels: ['Alim./Beb.','Alcohol/Tab.','Ropa','Vivienda/Energ.','Mobiliario','Salud','Transporte','Info/Comun.','Recreación','Educación','Restaurantes','Seguros/Fin.','Cuid. Personal'],
+    datasets: [
+      { label: 'Mensual %', data: [2.17,0.68,0.36,0.57,0.23,0.61,0.89,-1.04,0.96,0.05,0.63,0.76,0.40], backgroundColor: TEAL+'aa', borderRadius: 3, barPercentage: 0.4, categoryPercentage: 0.8 },
+      { label: 'Anual %', data: [6.91,8.05,2.66,3.13,2.94,5.43,2.62,-0.84,3.97,5.94,7.16,4.36,5.52], backgroundColor: GOLD+'aa', borderRadius: 3, barPercentage: 0.4, categoryPercentage: 0.8 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: { y: { grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 10. HOUSING SPREAD ======
+new Chart(document.getElementById('chartHousingSpread'), {
+  type: 'bar',
+  data: {
+    labels: ['Mar 2017','Mar 2018','Mar 2019','Mar 2020','Mar 2021','Mar 2022','Mar 2023','Mar 2024','Mar 2025','Mar 2026'],
+    datasets: [{
+      label: 'Spread General − Vivienda (pp)',
+      data: [2.85,2.34,1.15,0.35,2.12,4.20,2.55,0.64,0.16,1.06],
+      backgroundColor: ctx => ctx.raw > 1.5 ? CORAL+'aa' : ctx.raw > 0 ? TEAL+'88' : EMERALD+'88',
+      borderRadius: 4, barPercentage: 0.65
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: { y: { title: { display: true, text: 'pp (General − Vivienda)' }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 11. STATES HIGH ======
+new Chart(document.getElementById('chartStatesHigh'), {
+  type: 'bar',
+  data: {
+    labels: ['Guerrero','Puebla','Tlaxcala','Colima','Morelos'],
+    datasets: [{
+      data: [1.29,1.27,1.21,1.18,1.16],
+      backgroundColor: [CORAL,CORAL+'dd',CORAL+'bb',CORAL+'99',CORAL+'88'],
+      borderRadius: 4, barPercentage: 0.6
+    }]
+  },
+  options: {
+    indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      annotation: { annotations: { nat: { type: 'line', xMin: 0.86, xMax: 0.86, borderColor: TEAL, borderWidth: 2, borderDash: [6,3], label: { display: true, content: 'Nacional 0.86%', position: 'start', color: TEAL, font: { size: 9 } } } } }
+    },
+    scales: { x: { grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 12. STATES LOW ======
+new Chart(document.getElementById('chartStatesLow'), {
+  type: 'bar',
+  data: {
+    labels: ['Chihuahua','B.C. Sur','Yucatán','Tamaulipas','Nuevo León'],
+    datasets: [{
+      data: [0.40,0.54,0.54,0.58,0.63],
+      backgroundColor: [EMERALD,EMERALD+'dd',EMERALD+'bb',EMERALD+'99',EMERALD+'88'],
+      borderRadius: 4, barPercentage: 0.6
+    }]
+  },
+  options: {
+    indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      annotation: { annotations: { nat: { type: 'line', xMin: 0.86, xMax: 0.86, borderColor: TEAL, borderWidth: 2, borderDash: [6,3], label: { display: true, content: 'Nacional 0.86%', position: 'end', color: TEAL, font: { size: 9 } } } } }
+    },
+    scales: { x: { grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 13. CITY HEATMAP ======
+(function() {
+  const cities = [
+    {name:'Izúcar de Matamoros',val:1.76},{name:'Iguala',val:1.55},{name:'Tuxtla Gutiérrez',val:1.33},
+    {name:'Atlacomulco',val:1.31},{name:'Tlaxcala',val:1.21},{name:'San Andrés Tuxtla',val:1.20},
+    {name:'Puebla',val:1.19},{name:'Colima',val:1.18},{name:'Cuernavaca',val:1.16},{name:'Acapulco',val:1.10},
+    {name:'Monterrey',val:0.63},{name:'Torreón',val:0.63},{name:'Tulancingo',val:0.59},
+    {name:'Chihuahua',val:0.56},{name:'La Paz',val:0.54},{name:'Mérida',val:0.54},
+    {name:'Matamoros',val:0.46},{name:'Coatzacoalcos',val:0.45},{name:'Cd. Acuña',val:0.45},{name:'Cd. Juárez',val:0.19},
+  ];
+  const container = document.getElementById('cityHeatmap');
+  cities.forEach(c => {
+    const norm = (c.val - 0.19) / (1.76 - 0.19);
+    let r = Math.round(42 + norm * (231-42));
+    let g = Math.round(157 - norm * (157-111));
+    let b = Math.round(143 - norm * (143-81));
+    const div = document.createElement('div');
+    div.className = 'heat-cell';
+    div.style.background = `rgba(${r},${g},${b},0.7)`;
+    div.style.color = norm > 0.5 ? '#fff' : 'rgba(240,242,245,0.9)';
+    div.innerHTML = `<span class="heat-label">${c.name}</span>${c.val.toFixed(2)}%`;
+    container.appendChild(div);
+  });
+})();
+
+// ====== 14. GEO RANGE ======
+new Chart(document.getElementById('chartGeoRange'), {
+  type: 'bar',
+  data: {
+    labels: ['Ciudades (rango)','Entidades (rango)'],
+    datasets: [
+      { label: 'Mínimo', data: [0.19, 0.40], backgroundColor: EMERALD+'aa', borderRadius: 3, barPercentage: 0.5 },
+      { label: 'Promedio Nacional', data: [0.86, 0.86], backgroundColor: TEAL+'aa', borderRadius: 3, barPercentage: 0.5 },
+      { label: 'Máximo', data: [1.76, 1.29], backgroundColor: CORAL+'aa', borderRadius: 3, barPercentage: 0.5 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: { y: { title: { display: true, text: '% mensual' }, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+
+// ====== 15. PROJECTION ======
+new Chart(document.getElementById('chartProjection'), {
+  type: 'line',
+  data: {
+    labels: ['Ene 25','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic','Ene 26','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic 26'],
+    datasets: [
+      {
+        label: 'Observado', data: [3.59,3.77,3.80,3.93,4.42,4.32,3.51,3.57,3.76,3.57,3.80,3.69,3.79,4.02,4.59,null,null,null,null,null,null,null,null,null],
+        borderColor: TEAL, borderWidth: 2.5, tension: 0.3, pointRadius: 3, pointBackgroundColor: TEAL
+      },
+      {
+        label: 'Base (4.25%)', data: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,4.59,4.50,4.55,4.48,4.35,4.38,4.30,4.28,4.22,4.25],
+        borderColor: GOLD, borderWidth: 2, borderDash: [8,4], tension: 0.3, pointRadius: 3, pointBackgroundColor: GOLD
+      },
+      {
+        label: 'Favorable (3.80%)', data: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,4.59,4.42,4.38,4.25,4.10,4.05,3.95,3.88,3.82,3.80],
+        borderColor: EMERALD, borderWidth: 1.5, borderDash: [4,4], tension: 0.3, pointRadius: 2, pointBackgroundColor: EMERALD
+      },
+      {
+        label: 'Adverso (5.10%)', data: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,4.59,4.65,4.72,4.80,4.85,4.90,4.95,5.00,5.05,5.10],
+        borderColor: CORAL, borderWidth: 1.5, borderDash: [4,4], tension: 0.3, pointRadius: 2, pointBackgroundColor: CORAL
+      },
+      {
+        label: 'IC 95% (sup)', data: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,4.59,5.10,5.20,5.30,5.35,5.40,5.50,5.55,5.60,5.65],
+        borderColor: 'transparent', backgroundColor: 'rgba(0,180,216,0.06)', fill: '+1', pointRadius: 0, borderWidth: 0
+      },
+      {
+        label: 'IC 95% (inf)', data: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,4.59,3.90,3.85,3.70,3.35,3.30,3.15,3.00,2.85,2.80],
+        borderColor: 'transparent', backgroundColor: 'transparent', fill: false, pointRadius: 0, borderWidth: 0
+      },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: {
+      annotation: {
+        annotations: {
+          target: { type: 'line', yMin: 3, yMax: 3, borderColor: 'rgba(42,157,143,0.4)', borderWidth: 1, borderDash: [8,4] },
+          upper: { type: 'line', yMin: 4, yMax: 4, borderColor: 'rgba(42,157,143,0.2)', borderWidth: 1, borderDash: [4,4] },
+          forecast: { type: 'line', xMin: 14, xMax: 14, borderColor: 'rgba(240,242,245,0.15)', borderWidth: 1, borderDash: [4,4], label: { display: true, content: 'Pronóstico →', position: 'start', color: 'rgba(240,242,245,0.4)', font: { size: 9 } } }
+        }
+      }
+    },
+    scales: { y: { title: { display: true, text: '% anual' }, min: 2.5, max: 6, grid: { color: 'rgba(240,242,245,0.04)' } } }
+  }
+});
+</script>
+</body>
+</html> 

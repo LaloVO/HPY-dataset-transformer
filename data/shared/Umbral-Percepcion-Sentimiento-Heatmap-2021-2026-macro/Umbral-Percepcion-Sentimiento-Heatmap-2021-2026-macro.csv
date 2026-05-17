@@ -1,0 +1,67 @@
+dimension,semestre,codigo_original,valor_numerico,is_real
+Crecimiento,2021-1S,opt,2,0
+Crecimiento,2021-2S,opt,2,0
+Crecimiento,2022-1S,opt,2,0
+Crecimiento,2022-2S,neu,0,0
+Crecimiento,2023-1S,neu,0,0
+Crecimiento,2023-2S,neu,0,0
+Crecimiento,2024-1S,pes,-2,0
+Crecimiento,2024-2S,pes,-2,0
+Crecimiento,2025-1S,pes,-2,0
+Crecimiento,2025-2S,neu,0,0
+Crecimiento,2026-1S,neu,0,0
+Incert. Interna,2021-1S,opt,2,0
+Incert. Interna,2021-2S,opt,2,0
+Incert. Interna,2022-1S,opt,2,0
+Incert. Interna,2022-2S,opt,2,0
+Incert. Interna,2023-1S,opt,2,0
+Incert. Interna,2023-2S,pes,-2,0
+Incert. Interna,2024-1S,pes,-2,0
+Incert. Interna,2024-2S,pes,-2,0
+Incert. Interna,2025-1S,pes,-2,0
+Incert. Interna,2025-2S,pes,-2,0
+Incert. Interna,2026-1S,opt,2,0
+Rel. MX-EE.UU.,2021-1S,opt,2,0
+Rel. MX-EE.UU.,2021-2S,opt,2,0
+Rel. MX-EE.UU.,2022-1S,opt,2,0
+Rel. MX-EE.UU.,2022-2S,opt,2,0
+Rel. MX-EE.UU.,2023-1S,neu,0,0
+Rel. MX-EE.UU.,2023-2S,opt,2,0
+Rel. MX-EE.UU.,2024-1S,pes,-2,0
+Rel. MX-EE.UU.,2024-2S,pes,-2,0
+Rel. MX-EE.UU.,2025-1S,pes,-2,0
+Rel. MX-EE.UU.,2025-2S,neu,0,0
+Rel. MX-EE.UU.,2026-1S,neu,0,0
+Fin. Publicas,2021-1S,opt,2,0
+Fin. Publicas,2021-2S,opt,2,0
+Fin. Publicas,2022-1S,opt,2,0
+Fin. Publicas,2022-2S,opt,2,0
+Fin. Publicas,2023-1S,opt,2,0
+Fin. Publicas,2023-2S,neu,0,0
+Fin. Publicas,2024-1S,pes,-2,0
+Fin. Publicas,2024-2S,pes,-2,0
+Fin. Publicas,2025-1S,pes,-2,0
+Fin. Publicas,2025-2S,neu,0,0
+Fin. Publicas,2026-1S,neu,0,0
+Inflacion,2021-1S,opt,2,0
+Inflacion,2021-2S,pes,-2,0
+Inflacion,2022-1S,pes,-2,0
+Inflacion,2022-2S,pes,-2,0
+Inflacion,2023-1S,pes,-2,0
+Inflacion,2023-2S,pes,-2,0
+Inflacion,2024-1S,pes,-2,0
+Inflacion,2024-2S,neu,0,0
+Inflacion,2025-1S,neu,0,0
+Inflacion,2025-2S,neu,0,0
+Inflacion,2026-1S,neu,0,0
+Pol. Monetaria,2021-1S,acc,1,0
+Pol. Monetaria,2021-2S,res,-1,0
+Pol. Monetaria,2022-1S,res,-1,0
+Pol. Monetaria,2022-2S,res,-1,0
+Pol. Monetaria,2023-1S,res,-1,0
+Pol. Monetaria,2023-2S,res,-1,0
+Pol. Monetaria,2024-1S,res,-1,0
+Pol. Monetaria,2024-2S,res,-1,0
+Pol. Monetaria,2025-1S,acc,1,0
+Pol. Monetaria,2025-2S,acc,1,0
+Pol. Monetaria,2026-1S,acc,1,0

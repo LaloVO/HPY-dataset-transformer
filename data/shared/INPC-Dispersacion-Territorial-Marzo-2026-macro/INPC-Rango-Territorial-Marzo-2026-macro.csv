@@ -1,0 +1,7 @@
+tipo,indicador,valor_pct,is_real
+ciudades,minimo,0.19,1
+ciudades,promedio_nacional,0.86,1
+ciudades,maximo,1.76,1
+entidades,minimo,0.40,1
+entidades,promedio_nacional,0.86,1
+entidades,maximo,1.29,1

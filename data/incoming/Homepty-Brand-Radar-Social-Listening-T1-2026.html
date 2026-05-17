@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homepty Brand Radar — Social Listening T1 2026</title>
+<style>
+:root {
+  --purple: #8b5cf6;
+  --green: #10b981;
+  --cyan: #06b6d4;
+  --amber: #f59e0b;
+  --blue: #3b82f6;
+  --rose: #f43f5e;
+  --red: #ef4444;
+  --bg: #0f172a;
+  --card: #1e293b;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+header { padding: 24px 32px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+header .meta { color: var(--muted); font-size: 0.875rem; }
+.kpi-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; padding: 24px 32px; }
+.kpi-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+.kpi-card .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.kpi-card .value { font-size: 1.75rem; font-weight: 700; margin-top: 4px; }
+.kpi-card .delta { font-size: 0.875rem; margin-top: 4px; }
+.kpi-card .delta.up { color: var(--green); }
+.kpi-card .delta.down { color: var(--red); }
+.kpi-card .delta.flat { color: var(--muted); }
+main { padding: 0 32px 32px; }
+.section-title { font-size: 1.25rem; font-weight: 600; margin: 32px 0 16px; }
+.brands-table { width: 100%; border-collapse: collapse; }
+.brands-table th { text-align: left; padding: 12px 8px; border-bottom: 2px solid var(--border); font-size: 0.75rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.05em; }
+.brands-table td { padding: 12px 8px; border-bottom: 1px solid var(--border); font-size: 0.875rem; }
+.brands-table tr:hover { background: rgba(255,255,255,0.03); }
+.cat-badge { display: inline-block; padding: 2px 8px; border-radius: 9999px; font-size: 0.75rem; font-weight: 500; }
+.cat-dev { background: rgba(139,92,246,0.15); color: var(--purple); }
+.cat-proptech { background: rgba(16,185,129,0.15); color: var(--green); }
+.cat-banca { background: rgba(59,130,246,0.15); color: var(--blue); }
+.cat-onavis { background: rgba(245,158,11,0.15); color: var(--amber); }
+.delta-badge { font-weight: 600; }
+.delta-badge.pos { color: var(--green); }
+.delta-badge.neg { color: var(--red); }
+.delta-badge.neu { color: var(--muted); }
+.spark-line { display: inline-block; width: 80px; height: 24px; }
+.grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 12px; }
+.zone-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.zone-row:last-child { border-bottom: none; }
+.zone-name { font-weight: 500; }
+.zone-metro { color: var(--muted); font-size: 0.8rem; }
+.zone-mentions { color: var(--cyan); font-weight: 600; }
+.zone-trend { font-size: 0.75rem; }
+.inno-item { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.inno-item:last-child { border-bottom: none; }
+.inno-tag { display: inline-block; padding: 2px 8px; border-radius: 9999px; font-size: 0.7rem; font-weight: 600; margin-right: 8px; }
+.inno-title { font-size: 0.875rem; margin-top: 4px; }
+.inno-meta { color: var(--muted); font-size: 0.75rem; margin-top: 4px; }
+.topics-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-tag { padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 500; border: 1px solid var(--border); }
+.sent-chart { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+.sent-bar-group { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.sent-bar-label { font-size: 0.875rem; font-weight: 600; margin-bottom: 8px; }
+.sent-bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; margin-bottom: 4px; }
+.sent-bar .pos { background: var(--green); }
+.sent-bar .neu { background: var(--muted); }
+.sent-bar .neg { background: var(--red); }
+.sent-legend { display: flex; gap: 16px; font-size: 0.75rem; color: var(--muted); }
+.sent-legend .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+.methodology { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 24px; }
+.methodology h3 { font-size: 1rem; font-weight: 600; margin-bottom: 8px; }
+.methodology p { font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
+.methodology code { background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: 'JetBrains Mono', monospace; }
+footer { padding: 24px 32px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>🏢 Homepty Brand Radar</h1>
+    <div class="meta">Social Listening — T1 2026 (Ene–Mar 2026) · Brandwatch Consumer Research API · 147 marcas · 32 ZM · 2.41M menciones/trimestre</div>
+  </div>
+  <div class="meta">Actualización: Marzo 2026</div>
+</header>
+
+<div class="kpi-strip" id="kpiStrip"></div>
+
+<main>
+  <h2 class="section-title">📊 Ranking de Marcas — Brand Performance Index (BPI)</h2>
+  <table class="brands-table" id="brandsTable">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Marca</th>
+        <th>Segmento</th>
+        <th>BPI</th>
+        <th>SoV %</th>
+        <th>Sentimiento</th>
+        <th>Innovación</th>
+        <th>Engagement %</th>
+        <th>Reach %</th>
+        <th>Δ BPI</th>
+        <th>Trend (6m)</th>
+        <th>Sent. Distrib.</th>
+      </tr>
+    </thead>
+    <tbody id="brandsBody"></tbody>
+  </table>
+
+  <div class="grid-2col">
+    <div class="card">
+      <h3>📍 Zonas Metropolitanas — Menciones & Sentimiento</h3>
+      <div id="zonesContainer"></div>
+    </div>
+    <div class="card">
+      <h3>🔬 Innovaciones Emergentes</h3>
+      <div id="innovationsContainer"></div>
+    </div>
+  </div>
+
+  <h2 class="section-title">☁️ Nube de Temas</h2>
+  <div class="topics-cloud" id="topicsCloud"></div>
+
+  <h2 class="section-title">📈 Sentimiento por Segmento (6 meses)</h2>
+  <div style="display:flex;gap:16px;margin-top:16px;flex-wrap:wrap;" id="sentChartContainer"></div>
+
+  <h2 class="section-title">🧮 Distribución de Sentimiento por Segmento</h2>
+  <div class="sent-chart" id="sentDistChart"></div>
+  <div class="sent-legend" style="margin-top:12px;">
+    <span><span class="dot" style="background:var(--green);display:inline-block;"></span> Positivo</span>
+    <span><span class="dot" style="background:var(--muted);display:inline-block;"></span> Neutro</span>
+    <span><span class="dot" style="background:var(--red);display:inline-block;"></span> Negativo</span>
+  </div>
+
+  <div class="methodology">
+    <h3>📐 Metodología BPI</h3>
+    <p><code>Score = 0.30×SoV + 0.25×Sentimiento_Neto + 0.20×Engagement_Rate + 0.15×Innovation_Mentions + 0.10×Reach</code></p>
+    <p style="margin-top:8px;">Escala 0-100, normalizado trimestralmente con z-score por segmento.</p>
+    <p style="margin-top:8px;">Sentiment NLP: Brandwatch + fine-tuning BERT para vocabulario inmobiliario mexicano.</p>
+    <p style="margin-top:4px;">Spatial Join: AGEB/ZM (SUN/CONAPO 2020).</p>
+  </div>
+</main>
+
+<footer>
+  <p>Fuente: Brandwatch Consumer Research API · Periodo: T1 2026 (Ene–Mar 2026) · 147 marcas, 32 ZM, 2.41M menciones/trimestre · BPI spark data cubre 6 meses (Oct 25 – Mar 26)</p>
+  <p>Sentiment NLP: Brandwatch + fine-tuning BERT para vocabulario inmobiliario mexicano · Spatial Join: AGEB/ZM (SUN/CONAPO 2020)</p>
+</footer>
+
+<script>
+const BRANDS = [
+  { rank:1, name:'Vinte Viviendas', cat:'dev', catLabel:'Desarrollador', bpi:87.4, sov:14.2, sent:58, innov:8.9, eng:72, reach:65, sentD:[65,22,13], delta:'+3', spark:[62,68,71,78,82,87] },
+  { rank:2, name:'La Haus', cat:'proptech', catLabel:'PropTech', bpi:84.1, sov:11.8, sent:52, innov:9.4, eng:78, reach:58, sentD:[62,25,13], delta:'+5', spark:[55,59,66,72,78,84] },
+  { rank:3, name:'INFONAVIT', cat:'onavis', catLabel:'ONAVIS', bpi:79.6, sov:18.5, sent:22, innov:6.2, eng:45, reach:92, sentD:[45,30,25], delta:'-1', spark:[82,80,78,81,80,79] },
+  { rank:4, name:'Inmuebles24', cat:'proptech', catLabel:'PropTech', bpi:76.3, sov:12.4, sent:44, innov:7.1, eng:62, reach:71, sentD:[55,28,17], delta:'0', spark:[74,75,76,76,76,76] },
+  { rank:5, name:'Javer', cat:'dev', catLabel:'Desarrollador', bpi:74.8, sov:9.1, sent:48, innov:5.8, eng:55, reach:60, sentD:[58,26,16], delta:'+2', spark:[65,67,69,71,73,75] },
+  { rank:6, name:'BBVA México', cat:'banca', catLabel:'Banca', bpi:73.2, sov:10.6, sent:35, innov:7.5, eng:51, reach:82, sentD:[50,30,20], delta:'-2', spark:[78,76,75,74,73,73] },
+  { rank:7, name:'Flat.mx', cat:'proptech', catLabel:'PropTech', bpi:71.9, sov:5.3, sent:61, innov:9.1, eng:74, reach:38, sentD:[68,20,12], delta:'+4', spark:[52,56,61,65,68,72] },
+  { rank:8, name:'Consorcio Ara', cat:'dev', catLabel:'Desarrollador', bpi:69.5, sov:7.8, sent:31, innov:4.3, eng:42, reach:55, sentD:[48,28,24], delta:'-1', spark:[72,71,70,70,69,69] },
+  { rank:9, name:'Yave', cat:'proptech', catLabel:'PropTech/Fintech', bpi:68.2, sov:4.1, sent:56, innov:9.6, eng:80, reach:28, sentD:[64,24,12], delta:'+7', spark:[38,42,50,56,62,68] },
+  { rank:10, name:'Banorte', cat:'banca', catLabel:'Banca', bpi:66.8, sov:8.9, sent:28, innov:5.4, eng:48, reach:76, sentD:[46,32,22], delta:'+1', spark:[64,64,65,66,66,67] }
+];
+
+const ZONES = [
+  { name:'CDMX — Polanco / Santa Fe', metro:'Valle de México', sent:52, mentions:'412K', vol:412, trend:'up' },
+  { name:'Monterrey — San Pedro / Valle', metro:'ZM Monterrey', sent:47, mentions:'289K', vol:289, trend:'up' },
+  { name:'Guadalajara — Zapopan / Providencia', metro:'ZM Guadalajara', sent:41, mentions:'198K', vol:198, trend:'up' },
+  { name:'Mérida — Norte / Cholul', metro:'ZM Mérida', sent:63, mentions:'156K', vol:156, trend:'up' },
+  { name:'Querétaro — Juriquilla / Zibatá', metro:'ZM Querétaro', sent:55, mentions:'134K', vol:134, trend:'up' },
+  { name:'Riviera Maya — Playa / Tulum', metro:'ZM Cancún', sent:38, mentions:'178K', vol:178, trend:'flat' },
+  { name:'Tijuana — Playas / Zona Río', metro:'ZM Tijuana', sent:21, mentions:'97K', vol:97, trend:'flat' },
+  { name:'Puebla — Angelópolis', metro:'ZM Puebla', sent:18, mentions:'89K', vol:89, trend:'down' },
+  { name:'León — Zona Centro / Campestre', metro:'ZM León', sent:29, mentions:'72K', vol:72, trend:'up' },
+  { name:'San Luis Potosí — Industrial / Lomas', metro:'ZM SLP', sent:33, mentions:'61K', vol:61, trend:'up' }
+];
+
+const INNOVATIONS = [
+  { tag:'IA / ML', color:'--purple', title:'Valuación automatizada con computer vision gana tracción en CDMX y MTY', mentions:'34.2K', growth:'+142%', brands:'La Haus, Flat.mx, Homepty', maturity:72 },
+  { tag:'Fintech', color:'--green', title:'Hipotecas digitales: Yave y Clara con picos de conversación post-regulación CNBV', mentions:'28.7K', growth:'+89%', brands:'Yave, Clara, Credijusto', maturity:65 },
+  { tag:'Sustentabilidad', color:'--cyan', title:'Certificación EDGE y vivienda verde domina narrativa de Vinte y Sadasi', mentions:'19.4K', growth:'+67%', brands:'Vinte, Sadasi, Cadu', maturity:58 },
+  { tag:'Blockchain', color:'--amber', title:'Tokenización inmobiliaria: Bricksave y Briq.mx en mercado secundario', mentions:'12.1K', growth:'+210%', brands:'Briq.mx, Bricksave, 100 Ladrillos', maturity:35 },
+  { tag:'VR / Metaverso', color:'--blue', title:'Recorridos virtuales 3D como estándar en preventa de desarrollos premium', mentions:'8.9K', growth:'+54%', brands:'La Haus, Inmuebles24, Vinte', maturity:48 },
+  { tag:'RegTech', color:'--rose', title:'Automatización de compliance hipotecario y KYC digital en originadores', mentions:'6.3K', growth:'+118%', brands:'Yave, Banorte Digital, HSBC', maturity:30 }
+];
+
+const TOPICS = [
+  {t:'hipoteca digital',s:30,c:'--green'},{t:'preventa CDMX',s:25,c:'--purple'},{t:'crédito INFONAVIT 2026',s:28,c:'--amber'},
+  {t:'sustentabilidad vivienda',s:23,c:'--cyan'},{t:'plusvalía Mérida',s:21,c:'--blue'},{t:'tokenización',s:19,c:'--purple'},
+  {t:'tasa TIIE baja',s:24,c:'--green'},{t:'gentrificación Roma-Condesa',s:20,c:'--red'},{t:'vivienda vertical MTY',s:22,c:'--blue'},
+  {t:'nearshoring industrial',s:26,c:'--cyan'},{t:'Airbnb regulación',s:18,c:'--red'},{t:'FOVISSSTE reforma',s:16,c:'--amber'},
+  {t:'coworking recuperación',s:15,c:'--purple'},{t:'terrenos Querétaro',s:20,c:'--green'},{t:'escrituración digital',s:17,c:'--cyan'},
+  {t:'PropTech LatAm',s:22,c:'--rose'},{t:'autoconstrucción',s:16,c:'--amber'},{t:'renta vacacional',s:19,c:'--blue'}
+];
+
+const MONTHS = ['Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26'];
+const SENT_SERIES = {
+  dev:    [28,31,27,35,38,42],
+  proptech:[22,25,30,33,36,39],
+  banca:  [15,12,18,20,22,25],
+  onavis: [-5,-8,-3,5,8,12]
+};
+
+const KPI_STRIP = [
+  { label:'Menciones totales', value:'2.41M', delta:'▲ +18.3% vs T4 2025', dir:'up' },
+  { label:'Sentimiento neto', value:'+34.2', delta:'▲ +6.1 pts', dir:'up' },
+  { label:'Marcas rastreadas', value:'147', delta:'+12 nuevas', dir:'up' },
+  { label:'Zonas metropolitanas', value:'32', delta:'Cobertura nacional', dir:'flat' },
+  { label:'Innovation Score', value:'7.8', delta:'▲ +0.9 vs T4', dir:'up' },
+  { label:'Engagement medio', value:'58.4%', delta:'▲ +4.2 pp', dir:'up' }
+];
+
+const SENT_DIST = {
+  dev:     { pos:58, neu:26, neg:16 },
+  proptech:{ pos:62, neu:24, neg:14 },
+  banca:   { pos:42, neu:32, neg:26 },
+  onavis:  { pos:38, neu:30, neg:32 }
+};
+
+function renderKPIs() {
+  const container = document.getElementById('kpiStrip');
+  KPI_STRIP.forEach(kpi => {
+    const dirClass = kpi.dir === 'up' ? 'up' : kpi.dir === 'down' ? 'down' : 'flat';
+    container.innerHTML += `
+      <div class="kpi-card">
+        <div class="label">${kpi.label}</div>
+        <div class="value">${kpi.value}</div>
+        <div class="delta ${dirClass}">${kpi.delta}</div>
+      </div>`;
+  });
+}
+
+function renderBrands() {
+  const tbody = document.getElementById('brandsBody');
+  BRANDS.forEach(b => {
+    const catClass = `cat-${b.cat === 'onavis' ? 'onavis' : b.cat}`;
+    const deltaClass = b.delta.startsWith('+') ? 'pos' : b.delta.startsWith('-') ? 'neg' : 'neu';
+    const sparkStr = b.spark.join(', ');
+    const sentDStr = `Pos ${b.sentD[0]}% / Neu ${b.sentD[1]}% / Neg ${b.sentD[2]}%`;
+    tbody.innerHTML += `
+      <tr>
+        <td>${b.rank}</td>
+        <td><strong>${b.name}</strong></td>
+        <td><span class="cat-badge ${catClass}">${b.catLabel}</span></td>
+        <td><strong>${b.bpi}</strong></td>
+        <td>${b.sov}%</td>
+        <td>${b.sent}</td>
+        <td>${b.innov}</td>
+        <td>${b.eng}%</td>
+        <td>${b.reach}%</td>
+        <td><span class="delta-badge ${deltaClass}">${b.delta}</span></td>
+        <td><span class="spark-line">${sparkStr}</span></td>
+        <td style="font-size:0.75rem;">${sentDStr}</td>
+      </tr>`;
+  });
+}
+
+function renderZones() {
+  const container = document.getElementById('zonesContainer');
+  ZONES.forEach(z => {
+    const trendIcon = z.trend === 'up' ? '↗' : z.trend === 'down' ? '↘' : '→';
+    const trendColor = z.trend === 'up' ? 'var(--green)' : z.trend === 'down' ? 'var(--red)' : 'var(--muted)';
+    container.innerHTML += `
+      <div class="zone-row">
+        <div>
+          <div class="zone-name">${z.name}</div>
+          <div class="zone-metro">${z.metro}</div>
+        </div>
+        <div style="text-align:right;">
+          <div class="zone-mentions">${z.mentions} menciones</div>
+          <div>Sent: ${z.sent}</div>
+          <div class="zone-trend" style="color:${trendColor};">${trendIcon} ${z.trend}</div>
+        </div>
+      </div>`;
+  });
+}
+
+function renderInnovations() {
+  const container = document.getElementById('innovationsContainer');
+  INNOVATIONS.forEach(inn => {
+    container.innerHTML += `
+      <div class="inno-item">
+        <span class="inno-tag" style="background:var(${inn.color}); color:#fff;">${inn.tag}</span>
+        <span style="font-size:0.75rem; color:var(--muted);">Maturity: ${inn.maturity}%</span>
+        <div class="inno-title">${inn.title}</div>
+        <div class="inno-meta">${inn.mentions} menciones · ${inn.growth} · ${inn.brands}</div>
+      </div>`;
+  });
+}
+
+function renderTopics() {
+  const container = document.getElementById('topicsCloud');
+  TOPICS.forEach(tp => {
+    const fontSize = Math.max(0.7, tp.s / 25) + 'rem';
+    container.innerHTML += `<span class="topic-tag" style="color:var(${tp.c}); font-size:${fontSize};">${tp.t} (${tp.s})</span>`;
+  });
+}
+
+function renderSentChart() {
+  const container = document.getElementById('sentChartContainer');
+  const segments = [
+    { key:'dev', label:'Desarrolladores', color:'var(--purple)' },
+    { key:'proptech', label:'PropTech', color:'var(--green)' },
+    { key:'banca', label:'Banca', color:'var(--blue)' },
+    { key:'onavis', label:'ONAVIS', color:'var(--amber)' }
+  ];
+  segments.forEach(seg => {
+    const values = SENT_SERIES[seg.key];
+    let miniBar = '<div style="display:flex;align-items:flex-end;gap:2px;height:60px;margin-top:8px;">';
+    const maxVal = 45;
+    values.forEach(v => {
+      const h = Math.abs(v) / maxVal * 55;
+      const bg = v >= 0 ? seg.color : 'var(--red)';
+      miniBar += `<div style="width:20px;height:${h}px;background:${bg};border-radius:2px 2px 0 0;" title="${v}"></div>`;
+    });
+    miniBar += '</div>';
+    container.innerHTML += `
+      <div class="card" style="flex:1;min-width:200px;">
+        <div style="font-size:0.875rem;font-weight:600;color:${seg.color};">${seg.label}</div>
+        <div style="font-size:0.75rem;color:var(--muted);">Oct 25 → Mar 26</div>
+        <div style="font-size:1rem;font-weight:700;margin-top:4px;">${values[values.length-1]}</div>
+        ${miniBar}
+      </div>`;
+  });
+}
+
+function renderSentDist() {
+  const container = document.getElementById('sentDistChart');
+  const segments = [
+    { key:'dev', label:'Desarrolladores' },
+    { key:'proptech', label:'PropTech' },
+    { key:'banca', label:'Banca' },
+    { key:'onavis', label:'ONAVIS' }
+  ];
+  segments.forEach(seg => {
+    const d = SENT_DIST[seg.key];
+    container.innerHTML += `
+      <div class="sent-bar-group">
+        <div class="sent-bar-label">${seg.label}</div>
+        <div class="sent-bar">
+          <div class="pos" style="width:${d.pos}%;"></div>
+          <div class="neu" style="width:${d.neu}%;"></div>
+          <div class="neg" style="width:${d.neg}%;"></div>
+        </div>
+        <div style="font-size:0.75rem;color:var(--muted);display:flex;justify-content:space-between;">
+          <span>Pos ${d.pos}%</span><span>Neu ${d.neu}%</span><span>Neg ${d.neg}%</span>
+        </div>
+      </div>`;
+  });
+}
+
+renderKPIs();
+renderBrands();
+renderZones();
+renderInnovations();
+renderTopics();
+renderSentChart();
+renderSentDist();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+seccion,indicador,feb2025Pct,feb2026Pct,deltaPp,is_real
+sector,Servicios diversos,10.1,10.3,0.2,1
+sector,Comercio,19.7,19.6,-0.1,1
+sector,Manufacturera,16.1,16.2,0.1,1
+sector,Servicios sociales,8.5,8.5,0.0,1
+sector,Construccion,8.0,8.0,0.0,1
+sector,Restaurantes/Aloj.,8.3,8.1,-0.2,1
+sector,Agropecuario,10.6,10.2,-0.4,1
+sector,Serv. profesionales,8.0,7.9,-0.1,1
+sector,Transporte/Com.,5.7,6.0,0.3,1
+sector,Gobierno,3.5,3.9,0.4,1
+sector,Extractiva/Elect.,0.8,0.7,-0.1,1
+posicion,Subordinados remunerados,,68.7,,1
+posicion,Cuenta propia,,22.8,,1
+posicion,Empleadores,,5.3,,1
+posicion,No remunerados,,3.2,,1
+ingreso,Hasta 1 SM,47.0,46.9,-0.1,1
+ingreso,1-2 SM,24.0,30.5,6.5,1
+ingreso,2-3 SM,4.6,6.5,1.9,1
+ingreso,3-5 SM,2.1,2.4,0.3,1
+ingreso,>5 SM,0.8,0.8,0.0,1
+ingreso,Sin ingreso,4.3,4.3,0.0,1
+ingreso,No especif.,17.2,8.6,-8.6,1
+edad,15-24 anos,,34.1,,1
+edad,25-44 anos,,47.4,,1
+edad,45-64 anos,,17.4,,1
+edad,65+ anos,,1.2,,1
+duracion,<=1 mes,43.8,41.5,-2.3,1
+duracion,1-3 meses,35.8,38.4,2.6,1
+duracion,3-6 meses,8.0,8.5,0.5,1
+duracion,6-12 meses,4.3,4.1,-0.2,1
+duracion,>1 ano,3.1,3.4,0.3,1
+duracion,No espec.,5.0,4.0,-1.0,1
+genero_brecha,Participacion,,29.2,,1
+genero_brecha,TD,,-0.3,,1
+genero_brecha,Subocupacion,,0.6,,1
+genero_brecha,Trabajo asal.,,-1.9,,1
+genero_brecha,Informalidad,,0.0,,1
+genero_brecha,Cond. criticas,,7.5,,1
+posicion_genero,Subordinados remunerados Mujeres,,68.7,,1
+posicion_genero,Cuenta propia Mujeres,,23.5,,1
+posicion_genero,Empleadores Mujeres,,3.1,,1
+posicion_genero,No remunerados Mujeres,,4.7,,1
+posicion_genero,Subordinados remunerados Hombres,,68.7,,1
+posicion_genero,Cuenta propia Hombres,,22.4,,1
+posicion_genero,Empleadores Hombres,,6.8,,1
+posicion_genero,No remunerados Hombres,,2.1,,1
+urban_rural,Informalidad Areas +100k,,42.0,,1
+urban_rural,Informalidad Areas -100k,,68.2,,1
+urban_rural,Informalidad 32 ciudades,,44.0,,1
+urban_rural,Sector Informal Areas +100k,,25.6,,1
+urban_rural,Sector Informal Areas -100k,,34.1,,1
+urban_rural,Sector Informal 32 ciudades,,27.3,,1
+urban_rural,Cond. Criticas Areas +100k,,35.8,,1
+urban_rural,Cond. Criticas Areas -100k,,43.0,,1
+urban_rural,Cond. Criticas 32 ciudades,,35.5,,1
+urban_rural,Subocupacion Areas +100k,,6.1,,1
+urban_rural,Subocupacion Areas -100k,,7.9,,1
+urban_rural,Subocupacion 32 ciudades,,5.7,,1
+urban_rural,TD Areas +100k,,3.1,,1
+urban_rural,TD Areas -100k,,2.0,,1
+urban_rural,TD 32 ciudades,,3.0,,1
+urban_rural,Participacion Areas +100k,,60.4,,1
+urban_rural,Participacion Areas -100k,,57.6,,1
+urban_rural,Participacion 32 ciudades,,60.2,,1
+urban_rural,Trabajo Asalariado Areas +100k,,70.4,,1
+urban_rural,Trabajo Asalariado Areas -100k,,60.9,,1
+urban_rural,Trabajo Asalariado 32 ciudades,,70.0,,1

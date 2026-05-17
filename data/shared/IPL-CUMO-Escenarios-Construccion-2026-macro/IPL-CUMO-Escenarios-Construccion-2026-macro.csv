@@ -1,0 +1,4 @@
+escenario,is_real,probabilidad,ipl_rango_inferior,ipl_rango_superior,descripcion
+Base,0,0.55,99,102,Recuperacion moderada. ICUMO en caida favorece costos.
+Adverso,0,0.3,92,97,Continuacion contraccion anual. Escasez oferta vivienda media-baja.
+Optimista,0,0.15,103,108,Rebote por nearshoring inmobiliario. Naves industriales + vivienda.

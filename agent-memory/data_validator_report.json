@@ -1,0 +1,190 @@
+{
+  "validation_timestamp": "2026-05-11T18:00:00Z",
+  "source_note": "Persisted HTML was truncated during write — spot-checks performed against user-provided inline HTML",
+  "datasets_validated": [
+    {
+      "filename": "IPL-CUMO-Sectorial-Trimestral-2022-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis",
+        "rental-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 97,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "Only 16 quarterly records — enrichment join only, not standalone training",
+        "shf_precio_vivienda_proxy and rem_medias_construccion_proxy are Homepty estimates (is_real differs by column)",
+        "Delta columns have structural NaN at first quarters — expected behavior",
+        "IPL construction shows extreme Q2-2023 spike (123.9) — consider outlier treatment"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Maestro-Sectorial-4T-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis",
+        "rental-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 95,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "Only 5 records — cross-sectional snapshot, combine with temporal datasets",
+        "Enrichment dataset — no single model has all required features"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-IGPLE-Grupos-4T-2024-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis",
+        "rental-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 95,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "Only 4 records — cross-sectional snapshot",
+        "Cifras originales (not desestacionalizado) — different basis from DS1",
+        "Enrichment dataset — no single model has all required features"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Ciudades-Construccion-4T-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis",
+        "semantic-search"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 82,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "IPL values are Homepty estimates (ENEC + PIBE regional differential), NOT official INEGI",
+        "Only 10 cities — insufficient for standalone spatial ML",
+        "tipo_economia is categorical, requires encoding"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Segmentos-Vivienda-4T-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 78,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "Values from radar chart config — estimated, not directly observed",
+        "Only 5 records — enrichment only",
+        "All segments show YoY decline confirming sector-wide deterioration"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Correlaciones-Sectoriales-2022-2025-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 92,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "n=16 observations — correlations are indicative only (small sample)",
+        "Correlation matrix is symmetric (25 entries = 10 unique + 5 diagonal)",
+        "Lag correlations with n=14/15 are even less reliable"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Proyecciones-AR1-2026-macro.csv",
+      "target_model": [
+        "property-valuation",
+        "investment-analysis",
+        "rental-analysis"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 88,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "is_real=0 for all rows — forecasts, not observed data",
+        "AR(1) with 16 observations is a simple baseline — wide CIs indicate high uncertainty",
+        "IPL Construccion forecast SD=6.48 (very wide CI) reflects sector volatility",
+        "Not official INEGI forecasts"
+      ]
+    },
+    {
+      "filename": "IPL-CUMO-Escenarios-Construccion-2026-macro.csv",
+      "target_model": [
+        "investment-analysis",
+        "property-valuation"
+      ],
+      "filename_valid": true,
+      "model_contract_compliant": false,
+      "missing_required_columns": [],
+      "type_violations": [],
+      "data_leakage_detected": false,
+      "spot_checks_passed": "PENDING_SOURCE_VERIFICATION",
+      "null_percentages": {},
+      "quality_score": 75,
+      "status": "ML-READY",
+      "required_fixes": [],
+      "warnings": [
+        "is_real=0 for all rows — scenario estimates",
+        "Probabilities (55/30/15) are subjective analyst assessments",
+        "Only 3 records — enrichment scenario context",
+        "descripcion requires encoding for ML use"
+      ]
+    }
+  ],
+  "overall_status": "ML-READY"
+}

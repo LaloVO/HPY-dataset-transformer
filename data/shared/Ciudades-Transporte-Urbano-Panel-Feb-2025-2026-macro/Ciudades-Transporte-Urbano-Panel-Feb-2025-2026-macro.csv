@@ -1,0 +1,10 @@
+city,region,pax_feb25_M,pax_feb26_M,deltaPax_pct,km_feb25_M,km_feb26_M,deltaKm_pct,paxPerKm,primary_mode,system_count,zmvm_share_pct,status,growth_trajectory,investment_signal_idx,tod_potential_idx,tod_maturity_idx,macroInflation,macroInterestRate,is_real
+ZMVM,Centro,165.7,174.1,5.1,28.2,29.6,5.0,5.88,Metro,9,72.9,Expansión,positive,82,82,75,3.96,10.75,1
+Guadalajara,Occidente,26.1,25.7,-1.5,4.1,4.3,4.9,5.98,SITREN,1,,FIFA-Boost,positive_exogenous,72,72,62,3.96,10.75,1
+León,Centro,15.5,13.7,-11.6,4.4,4.1,-6.8,3.34,Optibús,1,,Contracción,negative,28,35,42,3.96,10.75,1
+Monterrey,Norte,12.1,12.3,1.7,2.5,2.7,8.0,4.56,Metrorrey,1,,Estable,stable,61,58,55,3.96,10.75,1
+Puebla,Centro,8.1,9.2,13.6,2.3,2.3,0.0,4.0,RUTA,1,,Expansión alta,positive,74,68,58,3.96,10.75,1
+Pachuca,Centro,1.9,1.7,-10.5,0.7,0.5,-28.6,3.4,Tuzobús,1,,Deterioro,negative,35,40,38,3.96,10.75,1
+Chihuahua,Norte,0.7,0.6,-14.3,0.2,0.2,0.0,3.0,Vivebús,1,,Leve contracción,slightly_negative,42,,,3.96,10.75,1
+Acapulco,Sur,0.7,0.6,-14.3,0.2,0.2,0.0,3.0,Acabús,1,,Contracción,negative,22,28,30,3.96,10.75,1
+Querétaro,Bajío,0.5,0.6,20.0,0.2,0.2,0.0,3.0,Qrobús,1,,Expansión,positive,78,65,71,3.96,10.75,1

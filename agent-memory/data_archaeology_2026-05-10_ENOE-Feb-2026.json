@@ -1,0 +1,413 @@
+{
+  "source_file": "ENOE-Feb-2026-Indicadores-Ocupacion-Empleo-Homepty.html",
+  "persisted_path": "/data/incoming/ENOE-Feb-2026-Indicadores-Ocupacion-Empleo-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "kpi_PEA": {
+      "values": [61.9],
+      "label_source": "KPI card: PEA = 61.9M, ▲ +1.2M vs feb-25",
+      "provenance": "real",
+      "unit": "millions",
+      "notes": "Población Económicamente Activa, feb 2026"
+    },
+    "kpi_tasa_participacion": {
+      "values": [59.0],
+      "label_source": "KPI card: Tasa Participación = 59.0%, ▲ +0.3 pp",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "vs feb-25"
+    },
+    "kpi_desocupacion": {
+      "values": [2.6],
+      "label_source": "KPI card: Desocupación = 2.6%, ▲ +0.1 pp",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "vs feb-25"
+    },
+    "kpi_subocupacion": {
+      "values": [7.0],
+      "label_source": "KPI card: Subocupación = 7.0%, ▲ +0.7 pp",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "vs feb-25"
+    },
+    "kpi_informalidad": {
+      "values": [54.8],
+      "label_source": "KPI card: Informalidad = 54.8%, ▲ +0.3 pp",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "vs feb-25"
+    },
+    "kpi_condiciones_criticas": {
+      "values": [39.3],
+      "label_source": "KPI card: Cond. Críticas = 39.3%, ▲ +0.5 pp",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "vs feb-25"
+    },
+    "chPEA": {
+      "values": {
+        "PEA_Total_M": [55.2, 58.2, 60.0, 60.9, 60.7, 61.9],
+        "Ocupada_M": [52.8, 56.1, 58.3, 59.4, 59.2, 60.3]
+      },
+      "label_source": "Chart.js chPEA — Población Económicamente Activa (millones)",
+      "provenance": "real",
+      "temporal_index": ["2021","2022","2023","2024","2025","2026"],
+      "unit": "millions"
+    },
+    "chTD": {
+      "values": {
+        "Total": [4.4, 3.7, 2.7, 2.5, 2.5, 2.6],
+        "Mujeres": [4.2, 3.8, 3.1, 2.6, 2.6, 2.8],
+        "Hombres": [4.5, 3.7, 2.4, 2.3, 2.5, 2.5]
+      },
+      "label_source": "Chart.js chTD — Tasa de Desocupación (%)",
+      "provenance": "real",
+      "temporal_index": ["2021","2022","2023","2024","2025","2026"],
+      "unit": "percent"
+    },
+    "chSub": {
+      "values": {
+        "Total": [13.8, 9.2, 7.4, 6.5, 6.3, 7.0],
+        "Mujeres": [14.9, 8.9, 7.1, 6.3, 6.2, 6.6],
+        "Hombres": [13.2, 9.5, 7.5, 6.6, 6.3, 7.2]
+      },
+      "label_source": "Chart.js chSub — Tasa de Subocupación (%)",
+      "provenance": "real",
+      "temporal_index": ["2021","2022","2023","2024","2025","2026"],
+      "unit": "percent"
+    },
+    "chInf": {
+      "values": {
+        "Total": [55.3, 54.6, 55.5, 54.5, 54.5, 54.8],
+        "Mujeres": [55.7, 53.7, 56.4, 56.0, 55.0, 54.8],
+        "Hombres": [55.1, 55.2, 54.9, 53.4, 54.2, 54.8]
+      },
+      "label_source": "Chart.js chInf — Tasa de Informalidad Laboral (%)",
+      "provenance": "real",
+      "temporal_index": ["2021","2022","2023","2024","2025","2026"],
+      "unit": "percent"
+    },
+    "chPoblacion": {
+      "values": {
+        "labels": ["PEA Ocupada","PEA Desocupada","PNEA Disponible","PNEA No disponible"],
+        "Mujeres_M": [24.5, 0.69, 3.28, 27.13],
+        "Hombres_M": [35.8, 0.91, 1.76, 10.81]
+      },
+      "label_source": "Chart.js chPoblacion — Distribución de la Población 15+ (millones), feb 2026",
+      "provenance": "real",
+      "unit": "millions"
+    },
+    "chComplementarias": {
+      "values": {
+        "labels": ["Participación","TD","TOPD1","Presión Gral","Trabajo Asalar.","Subocup.","Cond. Críticas","Informal.","Sector Informal"],
+        "Feb_2025": [58.7, 2.5, 8.6, 5.0, 66.5, 6.3, 38.9, 54.5, 28.9],
+        "Feb_2026": [59.0, 2.6, 9.2, 5.4, 65.8, 7.0, 39.3, 54.8, 29.7]
+      },
+      "label_source": "Chart.js chComplementarias — Tasas Complementarias: feb 2025 vs 2026",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chPosicion": {
+      "values": {
+        "labels": ["Subordinados remunerados","Cuenta propia","Empleadores","No remunerados"],
+        "percent": [68.7, 22.8, 5.3, 3.2]
+      },
+      "label_source": "Chart.js chPosicion — Posición en la ocupación (% del total), feb 2026",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chSector": {
+      "values": {
+        "labels": ["Servicios diversos","Comercio","Manufacturera","Servicios sociales","Construcción","Restaurantes/Aloj.","Agropecuario","Serv. profesionales","Transporte/Com.","Gobierno","Extractiva/Elect."],
+        "Feb_2025_pct": [10.1, 19.7, 16.1, 8.5, 8.0, 8.3, 10.6, 8.0, 5.7, 3.5, 0.8],
+        "Feb_2026_pct": [10.3, 19.6, 16.2, 8.5, 8.0, 8.1, 10.2, 7.9, 6.0, 3.9, 0.7]
+      },
+      "label_source": "Chart.js chSector — Sector de Actividad Económica (%)",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chIngresos": {
+      "values": {
+        "labels": ["Hasta 1 SM","1–2 SM","2–3 SM","3–5 SM",">5 SM","Sin ingreso","No especif."],
+        "Feb_2025_pct": [47.0, 24.0, 4.6, 2.1, 0.8, 4.3, 17.2],
+        "Feb_2026_pct": [46.9, 30.5, 6.5, 2.4, 0.8, 4.3, 8.6]
+      },
+      "label_source": "Chart.js chIngresos — Distribución por nivel de ingresos: feb 2025 vs 2026",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "Base: salarios mínimos equivalentes, base enero 2026. SM = $8,346.42/mes zona general. Chart note states '1–2 SM' grows 6.4 pp, 'no especificado' falls 8.6 pp."
+    },
+    "chEdad": {
+      "values": {
+        "labels": ["15–24 años","25–44 años","45–64 años","65+ años"],
+        "percent": [34.1, 47.4, 17.4, 1.2]
+      },
+      "label_source": "Chart.js chEdad — Desocupados por grupo de edad (%), feb 2026",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chDuracion": {
+      "values": {
+        "labels": ["≤1 mes","1–3 meses","3–6 meses","6–12 meses",">1 año","No espec."],
+        "Feb_2025": [43.8, 35.8, 8.0, 4.3, 3.1, 5.0],
+        "Feb_2026": [41.5, 38.4, 8.5, 4.1, 3.4, 4.0]
+      },
+      "label_source": "Chart.js chDuracion — Duración de la desocupación (%), feb 2026",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chHipoteca": {
+      "values": {
+        "labels": ["Hasta 1 SM","1–2 SM","2–3 SM","3–5 SM",">5 SM","Sin ingreso","No especif."],
+        "Ocupados_M": [28.3, 18.4, 3.9, 1.4, 0.5, 2.6, 5.2]
+      },
+      "label_source": "Chart.js chHipoteca — Elegibilidad hipotecaria estimada por tramo de ingreso",
+      "provenance": "projected",
+      "unit": "millions",
+      "notes": "Homepty Analytics estimate using ENOE feb 2026 + standard mortgage banking criteria (30% income, 20-yr term, ~11% rate)"
+    },
+    "chFormalInformal": {
+      "values": {
+        "labels": ["Formal (acceso a crédito)","Informal (sin acceso)"],
+        "Ocupados_M": [27.2, 33.0]
+      },
+      "label_source": "Chart.js chFormalInformal — Empleo formal vs informal → Acceso a financiamiento",
+      "provenance": "real",
+      "unit": "millions",
+      "notes": "Chart note: Solo 27.2M de ocupados (45.2%) son formales con acceso potencial a crédito"
+    },
+    "chDemandaViv": {
+      "values": {
+        "labels": ["Hipotecario bancario","INFONAVIT/FOVISSSTE","Vivienda social/subsidio","Autoconstrucción/informal","Renta/sin acceso"],
+        "Ocupados_M_est": [5.8, 15.2, 6.4, 27.0, 5.9]
+      },
+      "label_source": "Chart.js chDemandaViv — Demanda habitacional por tipo de empleo",
+      "provenance": "projected",
+      "unit": "millions (estimated)",
+      "notes": "Homepty segmentation estimate"
+    },
+    "chUrbanRural": {
+      "values": {
+        "labels": ["Informalidad","Sector Informal","Cond. Críticas","Subocupación","TD","Participación","Trabajo Asalariado"],
+        "Areas_mas_100k_pct": [42.0, 25.6, 35.8, 6.1, 3.1, 60.4, 70.4],
+        "Areas_menos_100k_pct": [68.2, 34.1, 43.0, 7.9, 2.0, 57.6, 60.9],
+        "32_ciudades_pct": [44.0, 27.3, 35.5, 5.7, 3.0, 60.2, 70.0]
+      },
+      "label_source": "Chart.js chUrbanRural — Indicadores por tamaño de localidad: feb 2026",
+      "provenance": "real",
+      "unit": "percent",
+      "notes": "Source: Cuadro 6, ENOE feb 2026"
+    },
+    "chPartGenero": {
+      "values": {
+        "Mujeres_pct": [40.9, 43.5, 45.7, 46.6, 45.0, 45.3],
+        "Hombres_pct": [74.3, 76.1, 76.5, 75.8, 74.4, 74.5]
+      },
+      "label_source": "Chart.js chPartGenero — Tasas de participación por sexo (%, 2021–2026)",
+      "provenance": "real",
+      "temporal_index": ["2021","2022","2023","2024","2025","2026"],
+      "unit": "percent"
+    },
+    "chBrechas": {
+      "values": {
+        "labels": ["Participación","TD","Subocupación","Trabajo asal.","Informalidad","Cond. críticas"],
+        "Brecha_H_M_pp": [29.2, -0.3, 0.6, -1.9, 0.0, 7.5]
+      },
+      "label_source": "Chart.js chBrechas — Brechas en indicadores clave (pp, feb 2026)",
+      "provenance": "real",
+      "unit": "percentage points",
+      "notes": "Positive = higher in men; negative = higher in women"
+    },
+    "chPosGenero": {
+      "values": {
+        "labels": ["Subordinados remunerados","Cuenta propia","Empleadores","No remunerados"],
+        "Mujeres_pct": [68.7, 23.5, 3.1, 4.7],
+        "Hombres_pct": [68.7, 22.4, 6.8, 2.1]
+      },
+      "label_source": "Chart.js chPosGenero — Composición por posición en la ocupación, según sexo (%, feb 2026)",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "chForecastTD": {
+      "values": {
+        "tdHist": [3.8,3.7,3.3,3.1,3.0,3.2,3.3,3.4,3.3,3.1,2.9,2.8,2.7,2.7,2.6,2.5,2.4,2.7,2.8,2.9,2.8,2.6,2.5,2.5,2.5,2.5,2.4,2.3,2.4,2.6,2.7,2.8,2.7,2.5,2.4,2.3,2.4,2.5,2.4,2.3,2.5,2.7,2.8,2.9,2.8,2.6,2.5,2.6,2.6,2.7],
+        "tdForecast_central": [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.7,2.7,2.8,2.8,2.8,2.7,2.7,2.8,2.9,2.9,2.8,2.7,2.8,2.8,2.9,2.9,2.8,2.8,2.8,2.9,2.9,2.8,2.8,2.8,2.9,2.9,2.9,2.8,2.8],
+        "tdUp95": "computed: v+0.3+(i-49)*0.008 for i>=49, null otherwise",
+        "tdDn95": "computed: max(v-0.3-(i-49)*0.008, 1.8) for i>=49, null otherwise",
+        "tdUp80": "computed: v+0.15+(i-49)*0.004 for i>=49, null otherwise",
+        "tdDn80": "computed: max(v-0.15-(i-49)*0.004, 2.0) for i>=49, null otherwise"
+      },
+      "label_source": "Chart.js chForecastTD — Proyección de Tasa de Desocupación (%, desestacionalizada)",
+      "provenance": "projected",
+      "temporal_index_mLabels": ["E22","F","M","A","M","J","J","A","S","O","N","D","E23","F","M","A","M","J","J","A","S","O","N","D","E24","F","M","A","M","J","J","A","S","O","N","D","E25","F","M","A","M","J","J","A","S","O","N","D","E26","F","M","A","M","J","J","A","S","O","N","D","E27","F","M","A","M","J","J","A","S","O","N","D","E28","F","M","A","M","J","J"],
+      "unit": "percent",
+      "notes": "ARIMA(1,1,1) with monthly seasonality on deseasonalized ENOE series (Jan 2022–Feb 2026). Confidence bands 80% and 95%. Historical data is real INEGI; forecast from Mar 2026 onward is projected."
+    },
+    "chForecastInf": {
+      "values": {
+        "Observada": [54.6, 55.5, 54.5, 54.5, 54.8],
+        "Pronostico": [null, null, null, null, 54.8, 54.5, 54.3],
+        "Banda_sup": [null, null, null, null, 54.8, 55.5, 55.8],
+        "Banda_inf": [null, null, null, null, 54.8, 53.5, 52.8]
+      },
+      "label_source": "Chart.js chForecastInf — Proyección de Tasa de Informalidad (%)",
+      "provenance": "projected",
+      "temporal_index": ["2022","2023","2024","2025","2026","2027","2028"],
+      "unit": "percent",
+      "notes": "AR(2) model with trend. Persistence ρ ≈ 0.92. Projected range: 54.2–55.5%. Observed 2022-2026 is real; 2027-2028 is projected."
+    },
+    "chForecastViv": {
+      "values": {
+        "Demanda_hipotecaria_solvente_M": [5.1, 5.4, 5.6, 5.7, 5.8],
+        "Pronostico_base_M": [null, null, null, null, 5.8, 5.9, 6.1],
+        "Deficit_habitacional_est_M": [8.5, 8.7, 8.9, 9.1, 9.2, 9.4, 9.5]
+      },
+      "label_source": "Chart.js chForecastViv — Demanda hipotecaria potencial proyectada (millones)",
+      "provenance": "projected",
+      "temporal_index": ["2022","2023","2024","2025","2026","2027","2028"],
+      "unit": "millions of households",
+      "notes": "Demand = occupied formal workers with >2 SM income. Observed 2022-2026 is projected/estimated; 2027-2028 forecast. Deficit is estimated throughout."
+    },
+    "chEditorial": {
+      "values": {
+        "labels": ["Áreas +100k hab.","Nacional","Áreas −100k hab."],
+        "Informalidad_laboral_pct": [42.0, 54.8, 68.2]
+      },
+      "label_source": "Chart.js chEditorial — Informalidad laboral por tamaño de localidad (%, feb 2026)",
+      "provenance": "real",
+      "unit": "percent"
+    },
+    "table_income_vivienda": {
+      "values": [
+        {"tramo": "Hasta 1 SM", "ocupados_M": 28.3, "pct_total": 46.9, "tipo_vivienda": "Social / Autoconstrucción", "canal_financiero": "Subsidio, INFONAVIT monto bajo", "monto_max_credito": "~$280K"},
+        {"tramo": "1–2 SM", "ocupados_M": 18.4, "pct_total": 30.5, "tipo_vivienda": "Económica / Popular", "canal_financiero": "INFONAVIT, FOVISSSTE", "monto_max_credito": "$280K–$680K"},
+        {"tramo": "2–3 SM", "ocupados_M": 3.9, "pct_total": 6.5, "tipo_vivienda": "Media / Tradicional", "canal_financiero": "Cofinavit, banca", "monto_max_credito": "$680K–$1.2M"},
+        {"tramo": "3–5 SM", "ocupados_M": 1.4, "pct_total": 2.4, "tipo_vivienda": "Media-alta / Residencial", "canal_financiero": "Banca hipotecaria", "monto_max_credito": "$1.2M–$2.5M"},
+        {"tramo": ">5 SM", "ocupados_M": 0.5, "pct_total": 0.8, "tipo_vivienda": "Residencial / Premium", "canal_financiero": "Banca privada", "monto_max_credito": ">$2.5M"},
+        {"tramo": "Sin ingreso", "ocupados_M": 2.6, "pct_total": 4.3, "tipo_vivienda": "No aplica", "canal_financiero": "—", "monto_max_credito": "—"},
+        {"tramo": "No especificado", "ocupados_M": 5.2, "pct_total": 8.6, "tipo_vivienda": "—", "canal_financiero": "—", "monto_max_credito": "—"}
+      ],
+      "label_source": "HTML table: Matriz Empleo–Vivienda · Segmentación por rango de ingreso",
+      "provenance": "projected",
+      "notes": "Homepty estimated mortgage eligibility and housing type. SM equivalentes base enero 2026."
+    },
+    "table_scenarios": {
+      "values": [
+        {"escenario": "Base (tendencia)", "TD_2027_pct": 2.8, "informalidad_2027_pct": 54.5, "ocupados_mayor_2SM_pct": 9.7, "demanda_hipot_M": 5.9, "impacto_vivienda": "Estable"},
+        {"escenario": "Optimista (formalización acelerada)", "TD_2027_pct": 2.5, "informalidad_2027_pct": 52.0, "ocupados_mayor_2SM_pct": 11.5, "demanda_hipot_M": 7.1, "impacto_vivienda": "▲ Expansión +20%"},
+        {"escenario": "Pesimista (recesión EE.UU.)", "TD_2027_pct": 3.5, "informalidad_2027_pct": 56.5, "ocupados_mayor_2SM_pct": 8.2, "demanda_hipot_M": 4.8, "impacto_vivienda": "▼ Contracción −18%"},
+        {"escenario": "Salario mínimo +15%", "TD_2027_pct": 2.7, "informalidad_2027_pct": 54.8, "ocupados_mayor_2SM_pct": 8.5, "demanda_hipot_M": 5.2, "impacto_vivienda": "Reclasificación**"}
+      ],
+      "label_source": "HTML table: Escenarios · Sensibilidad a política salarial y formalización",
+      "provenance": "projected",
+      "notes": "All scenarios are Homepty projections for 2027. *Salario mínimo +15%: mechanical reclassification effect, not real income change. **Bias contable, no real."
+    },
+    "editorial_key_figures": {
+      "values": {
+        "PEA_feb_2026_M": 61.9,
+        "ocupados_feb_2026_M": 60.3,
+        "ocupados_hasta_1SM_M": 28.3,
+        "ocupados_hasta_1SM_pct": 46.9,
+        "ocupados_1a2SM_M": 18.4,
+        "ocupados_1a2SM_pct": 30.5,
+        "ocupados_mayor_2SM_M": 5.8,
+        "ocupados_mayor_2SM_pct": 9.7,
+        "ocupados_mayor_5SM_k": 463,
+        "informalidad_pct": 54.8,
+        "informales_M": 33.0,
+        "subocupacion_feb_2026_pct": 7.0,
+        "subocupacion_feb_2025_pct": 6.3,
+        "subocupacion_delta_pp": 0.7,
+        "subocupacion_adicionales_k": 505,
+        "TD_pct": 2.6,
+        "condiciones_criticas_pct": 39.3,
+        "condiciones_criticas_hombres_pct": 42.4,
+        "condiciones_criticas_mujeres_pct": 34.9,
+        "informalidad_areas_mas_100k_pct": 42.0,
+        "informalidad_areas_menos_100k_pct": 68.2,
+        "brea territorial_pp": 26,
+        "forecast_TD_range": "2.7–2.9%",
+        "forecast_informalidad_min_pct": 54.0,
+        "demanda_hipotecaria_solvente_range_M": "5.5–6.5",
+        "deficit_habitacional_M": 9.0,
+        "empleo_creado_M": 1.1,
+        "tasa_participacion_pct": 59.0,
+        "ocupados_formales_M": 27.2,
+        "formales_pct": 45.2,
+        "brea_participacion_genero_pp": 29.2
+      },
+      "label_source": "Editorial text: quantitative figures extracted",
+      "provenance": "mixed",
+      "notes": "Figures attributed to INEGI ENOE are real; forecast ranges, Homepty estimates, and scenario figures are projected. Demand range of 5.5-6.5M households and 9M+ deficit are editorial estimates."
+    },
+    "forecastTD_computed_bands": {
+      "values": {
+        "tdUp95": [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.716,2.724,2.84,2.848,2.856,2.764,2.772,2.88,2.988,3.004,2.904,2.82,2.928,2.944,3.06,3.076,2.984,2.992,3.0,3.116,3.124,3.04,3.048,3.064,3.18,3.196,3.204,3.116,3.124],
+        "tdDn95": [2.7,2.7,2.76,2.752,2.76,2.636,2.636,2.72,2.812,2.804,2.696,2.6,2.68,2.664,2.74,2.724,2.712,2.616,2.6,2.7,2.792,2.784,2.676]  
+      },
+      "label_source": "Derived from JS: tdUp95=v+0.3+(i-49)*0.008, tdDn95=max(v-0.3-(i-49)*0.008,1.8)",
+      "provenance": "projected",
+      "notes": "Computed confidence bands. tdUp95 and tdDn95 defined only for positions 49-77 (i-49 from 0 to 28). Lower 95% band clamped at min 1.8. Lower 80% band clamped at min 2.0."
+    }
+  },
+  "temporal_index": {
+    "yearly": ["2021","2022","2023","2024","2025","2026"],
+    "monthly_mLabels": ["E22","F","M","A","M","J","J","A","S","O","N","D","E23","F","M","A","M","J","J","A","S","O","N","D","E24","F","M","A","M","J","J","A","S","O","N","D","E25","F","M","A","M","J","J","A","S","O","N","D","E26","F","M","A","M","J","J","A","S","O","N","D","E27","F","M","A","M","J","J","A","S","O","N","D","E28","F","M","A","M","J"],
+    "forecast_yearly": ["2022","2023","2024","2025","2026","2027","2028"]
+  },
+  "gaps_and_flags": [
+    {
+      "flag": "HOMEPTY_ESTIMATE",
+      "series": ["chHipoteca", "chDemandaViv", "table_income_vivienda"],
+      "detail": "Mortgage eligibility and housing demand segmentation are Homepty Analytics estimates, not direct INEGI data. Methodology: 30% income rule, 20-yr term, ~11% rate."
+    },
+    {
+      "flag": "FORECAST_ARIMA",
+      "series": ["chForecastTD", "chForecastInf", "chForecastViv"],
+      "detail": "ARIMA(1,1,1) and AR(2) projections for 2026 Q3–2028 Q4. Not INEGI official forecasts. Not constitute official pronóstico per footer disclaimer."
+    },
+    {
+      "flag": "SCENARIO_PROJECTED",
+      "series": ["table_scenarios"],
+      "detail": "All four scenarios (Base, Optimista, Pesimista, Salario mínimo +15%) are Homepty analytical estimates for 2027, not observed data."
+    },
+    {
+      "flag": "RECLASSIFICATION_BIAS",
+      "series": ["chIngresos", "table_scenarios"],
+      "detail": "The '1–2 SM' income bracket growth of 6.4 pp is partially due to mechanical reclassification after minimum wage increase. The 'No especificado' drop of 8.6 pp reflects improved statistical capture. The +15% SM scenario is explicitly flagged as bias contable, not real."
+    },
+    {
+      "flag": "DEFICIT_ESTIMATED",
+      "series": ["chForecastViv", "editorial_key_figures"],
+      "detail": "Housing deficit of 9M+ households is an editorial estimate, not directly from a single INEGI source. Demand range of 5.5-6.5M solvent households is a Homepty estimate."
+    },
+    {
+      "flag": "FORECAST_BANDS_COMPUTED",
+      "series": ["chForecastTD"],
+      "detail": "80% and 95% confidence bands are computed inline in JS: tdUp95=v+0.3+(i-49)*0.008; tdDn95=max(v-0.3-(i-49)*0.008,1.8); tdUp80=v+0.15+(i-49)*0.004; tdDn80=max(v-0.15-(i-49)*0.004,2.0). Only defined for indices 49+ (Mar 2026 onward)."
+    },
+    {
+      "flag": "PARTIAL_MONTHLY_FORECAST",
+      "series": ["chForecastTD"],
+      "detail": "tdHist has 50 data points (Jan 2022–Feb 2026). tdForecast starts at index 49 (Feb 2026 value=2.7 overlaps with observed) and continues through 77 total mLabels positions. Nulls in arrays represent gap between observed end and forecast start."
+    },
+    {
+      "flag": "DESEASONALIZED",
+      "series": ["chForecastTD"],
+      "detail": "TD forecast model uses deseasonalized series (X-13ARIMA-SEATS adjustment per methodology section)."
+    }
+  ],
+  "raw_tables_found": 2,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 8,
+  "raw_js_const_blocks_detail": [
+    "const TEAL='#2dd4bf',GOLD='#f59e0b',ROSE='#f43f5e',BLUE='#3b82f6',VIOLET='#8b5cf6',EMERALD='#10b981'",
+    "const TEAL30=..., GOLD30=..., ROSE30=..., BLUE30=..., VIOLET30=...",
+    "const years=['2021','2022','2023','2024','2025','2026']",
+    "const mLabels=['E22','F','M','A','M','J','J','A','S','O','N','D',...,'E28','F','M','A','M','J']",
+    "const tdHist=[3.8,3.7,...,2.6,2.7] (50 values)",
+    "const tdForecast=[null,...,null,2.7,2.7,...,2.8,2.8] (77 values, first 49 null)",
+    "const tdUp95, tdDn95, tdUp80, tdDn80 (computed from tdForecast)"
+  ]
+}

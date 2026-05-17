@@ -1,0 +1,128 @@
+{
+  "source_file": "EFIPEM-Finanzas-Publicas-Locales-Mexico-2023-2025.html",
+  "persisted_path": "/data/incoming/EFIPEM-Finanzas-Publicas-Locales-Mexico-2023-2025.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "ts_labels": {
+      "values": ["2023-1T", "2023-2T", "2023-3T", "2023-4T", "2024-1T", "2024-2T", "2024-3T", "2024-4T", "2025-1T", "2025-2T", "2025-3T", "2025-4T"],
+      "label_source": "EFIPEM.ts.labels",
+      "provenance": "real"
+    },
+    "ts_ing_cumulative": {
+      "values": [749.72, 1476.87, 2184.8, 3007.64, 831.68, 1619.29, 2342.75, 3099.29, 821.46, 1676.86, 2427.47, 3240.76],
+      "label_source": "EFIPEM.ts.ing — Ingresos totales nacionales acumulados por trimestre (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ts_egr_cumulative": {
+      "values": [1233.89, 2508.23, 3831.13, 5707.88, 1339.82, 2855.31, 4326.36, 6057.01, 1321.36, 2832.56, 4360.23, 6382.28],
+      "label_source": "EFIPEM.ts.egr — Egresos totales nacionales acumulados por trimestre (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ts_ing_incremental": {
+      "values": [749.72, 727.15, 707.93, 822.84, 831.68, 787.61, 723.46, 756.54, 821.46, 855.4, 750.61, 813.29],
+      "label_source": "EFIPEM.ts.ing_inc — Ingresos incrementales por trimestre (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ts_egr_incremental": {
+      "values": [1233.89, 1274.34, 1322.9, 1876.75, 1339.82, 1515.49, 1471.05, 1730.65, 1321.36, 1511.2, 1527.67, 2022.05],
+      "label_source": "EFIPEM.ts.egr_inc — Egresos incrementales por trimestre (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ranking_2024_entidad": {
+      "values": ["México", "Ciudad de México", "Nuevo León", "Jalisco", "Veracruz de Ignacio de la Llave", "Puebla", "Chiapas", "Guanajuato", "Oaxaca", "Chihuahua", "Michoacán de Ocampo", "Tamaulipas", "Guerrero", "Baja California", "Sonora", "Sinaloa", "Quintana Roo", "Hidalgo", "Coahuila de Zaragoza", "Tabasco", "San Luis Potosí", "Querétaro", "Yucatán", "Durango", "Zacatecas", "Morelos", "Aguascalientes", "Nayarit", "Tlaxcala", "Campeche", "Baja California Sur", "Colima"],
+      "label_source": "EFIPEM.ranking_2024.NOM_ENTIDAD — Nombre de entidad federativa",
+      "provenance": "real"
+    },
+    "ranking_2024_ing_mmp": {
+      "values": [875.7, 797.0, 440.6, 436.7, 426.7, 350.8, 335.2, 319.4, 299.8, 273.4, 264.1, 247.3, 235.4, 232.2, 229.6, 189.2, 181.9, 175.7, 171.8, 169.9, 167.6, 160.6, 137.1, 121.0, 107.7, 100.4, 89.4, 84.3, 73.2, 71.5, 65.3, 62.5],
+      "label_source": "EFIPEM.ranking_2024.ing_mmp — Ingresos totales 2024 por entidad (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ranking_2024_egr_mmp": {
+      "values": [1668.7, 1333.5, 778.9, 855.3, 826.1, 607.0, 461.2, 648.6, 559.5, 524.7, 497.4, 494.2, 440.7, 431.7, 465.0, 375.0, 342.7, 330.1, 321.0, 225.0, 316.7, 299.1, 276.7, 244.9, 203.0, 201.0, 178.2, 161.3, 131.9, 132.8, 122.5, 124.0],
+      "label_source": "EFIPEM.ranking_2024.egr_mmp — Egresos totales 2024 por entidad (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ranking_2024_bal_mmp": {
+      "values": [-793.0, -536.5, -338.3, -418.5, -399.4, -256.2, -126.1, -329.2, -259.7, -251.3, -233.4, -246.9, -205.3, -199.6, -235.4, -185.8, -160.8, -154.3, -149.2, -55.1, -149.1, -138.5, -139.7, -123.9, -95.3, -100.6, -88.8, -77.0, -58.7, -61.4, -57.2, -61.6],
+      "label_source": "EFIPEM.ranking_2024.bal_mmp — Balance fiscal 2024 por entidad (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "ranking_2024_ratio": {
+      "values": [52.5, 59.8, 56.6, 51.1, 51.7, 57.8, 72.7, 49.2, 53.6, 52.1, 53.1, 50.0, 53.4, 53.8, 49.4, 50.5, 53.1, 53.2, 53.5, 75.5, 52.9, 53.7, 49.5, 49.4, 53.0, 50.0, 50.2, 52.3, 55.5, 53.8, 53.3, 50.4],
+      "label_source": "EFIPEM.ranking_2024.ratio — Índice de cobertura fiscal Ingresos/Egresos %",
+      "provenance": "real"
+    },
+    "rubros_ing_labels": {
+      "values": ["Participaciones", "Impuestos", "Derechos", "Transferencias", "Financiamiento", "Aprovechamientos", "Productos", "Otros"],
+      "label_source": "EFIPEM.rubros_ing.labels — Clasificación por rubro de ingreso",
+      "provenance": "real"
+    },
+    "rubros_ing_vals": {
+      "values": [6038.2, 751.9, 301.8, 299.6, 224.3, 110.8, 101.6, 64.9],
+      "label_source": "EFIPEM.rubros_ing.vals — Montos por rubro de ingreso 2024 (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "gasto_func_labels": {
+      "values": ["Des. Social", "Otras", "Educación", "Transferencias", "Gobierno", "Salud", "Des. Económico", "Deuda", "Seguridad", "Justicia", "Prot. Social", "Vivienda"],
+      "label_source": "EFIPEM.gasto_func.labels — Clasificación funcional del gasto",
+      "provenance": "real"
+    },
+    "gasto_func_vals": {
+      "values": [3745.5, 2833.8, 2400.5, 1412.1, 1304.9, 580.6, 396.3, 379.8, 372.9, 349.4, 312.2, 265.1],
+      "label_source": "EFIPEM.gasto_func.vals — Montos por función de gasto 2024 (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "gasto_eco_labels": {
+      "values": ["Gasto Corriente", "Gasto de Capital", "Participaciones", "Amortización de la Deuda y Disminución de Pasivos", "Pensiones y Jubilaciones"],
+      "label_source": "EFIPEM.gasto_eco.labels — Clasificación económica del gasto",
+      "provenance": "real"
+    },
+    "gasto_eco_vals": {
+      "values": [5249.9, 871.6, 762.8, 295.0, 110.0],
+      "label_source": "EFIPEM.gasto_eco.vals — Montos por clasificación económica del gasto 2024 (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "dependencia_entidad": {
+      "values": ["Guerrero", "Tlaxcala", "Morelos", "Veracruz de Ignacio de la Llave", "Nayarit", "Tabasco", "Zacatecas", "Aguascalientes", "Oaxaca", "Campeche", "Baja California Sur", "Puebla", "Hidalgo", "Guanajuato", "Chiapas", "Yucatán", "Durango", "Coahuila de Zaragoza", "México", "Tamaulipas", "San Luis Potosí", "Michoacán de Ocampo", "Jalisco", "Querétaro", "Sinaloa", "Baja California", "Colima", "Sonora", "Nuevo León", "Quintana Roo", "Chihuahua", "Ciudad de México"],
+      "label_source": "EFIPEM.dependencia.NOM_ENTIDAD — Entidades ordenadas por dependencia de participaciones federales",
+      "provenance": "real"
+    },
+    "dependencia_pct": {
+      "values": [94.9, 92.4, 91.3, 90.4, 89.7, 88.6, 88.5, 88.3, 88.2, 86.2, 86.0, 85.3, 84.9, 84.6, 83.5, 81.9, 81.3, 79.8, 79.6, 79.4, 79.2, 78.9, 78.2, 77.3, 76.3, 75.2, 73.3, 67.4, 64.6, 63.6, 63.5, 50.7],
+      "label_source": "EFIPEM.dependencia.pct_dep — Porcentaje de dependencia de participaciones federales sobre ingresos totales",
+      "provenance": "real"
+    },
+    "annual_ing": {
+      "values": [7419.0, 7893.0, 8166.5],
+      "label_source": "EFIPEM.annual_ing — Ingresos totales nacionales anuales 2023, 2024, 2025 (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "annual_egr": {
+      "values": [13281.1, 14578.5, 14896.4],
+      "label_source": "EFIPEM.annual_egr — Egresos totales nacionales anuales 2023, 2024, 2025 (miles de millones de pesos)",
+      "provenance": "real"
+    },
+    "proj_ing_2026": {
+      "values": [8573.7],
+      "label_source": "EFIPEM.proj_ing_2026 — Proyección de ingresos totales 2026 (miles de millones de pesos)",
+      "provenance": "projected"
+    },
+    "proj_egr_2026": {
+      "values": [15867.3],
+      "label_source": "EFIPEM.proj_egr_2026 — Proyección de egresos totales 2026 (miles de millones de pesos)",
+      "provenance": "projected"
+    }
+  },
+  "temporal_index": ["2023-T1", "2023-T2", "2023-T3", "2023-T4", "2024-T1", "2024-T2", "2024-T3", "2024-T4", "2025-T1", "2025-T2", "2025-T3", "2025-T4"],
+  "gaps_and_flags": [
+    "Projection values (proj_ing_2026, proj_egr_2026) are marked as provenance=projected, not observed",
+    "Time-series is cumulative (T4 = annual total); incremental values derived by subtracting T-1",
+    "Annual values for 2025 (8166.5 ing, 14896.4 egr) correspond to T4 cumulative of 2025",
+    "CVE_ENT codes are 2-digit state identifiers from INEGI"
+  ],
+  "raw_tables_found": 0,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 1,
+  "notes": "Major JS const block EFIPEM with ts (time series), ranking_2024 (32 states), rubros_ing (income categories), gasto_func (functional spending), gasto_eco (economic spending), dependencia (federal dependency), annual_ing/egr, projections, and correlation matrix (corr). All values in mmp (miles de millones de pesos). 32 entidades federativas. Period 2023-T1 to 2025-T4. Projections for 2026."
+}

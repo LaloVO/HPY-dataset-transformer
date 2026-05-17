@@ -1,0 +1,9 @@
+model,r2,rmse,mae,aic,type
+OLS Panel (2016),0.9951,0.142,0.098,-1240,classic
+FE_RE Panel (2016),0.9961,0.128,0.089,-1310,classic
+Random Forest,0.9978,0.082,0.054,,ml
+XGBoost,0.9985,0.068,0.043,,ml
+Neural Net MLP,0.9972,0.091,0.061,,ml
+Spatial ML GWR_RF,0.9991,0.052,0.031,,spatial
+Graph Neural Net,0.9988,0.059,0.037,,spatial
+SVAR_Kalman,0.9969,0.096,0.065,-1380,ts

@@ -1,0 +1,11 @@
+zoneName,metroArea,sentimentNet,mentions,volumeK,trend,is_real
+CDMX — Polanco / Santa Fe,Valle de Mexico,52,412K,412,up,1
+Monterrey — San Pedro / Valle,ZM Monterrey,47,289K,289,up,1
+Guadalajara — Zapopan / Providencia,ZM Guadalajara,41,198K,198,up,1
+Merida — Norte / Cholul,ZM Merida,63,156K,156,up,1
+Queretaro — Juriquilla / Zibata,ZM Queretaro,55,134K,134,up,1
+Riviera Maya — Playa / Tulum,ZM Cancun,38,178K,178,flat,1
+Tijuana — Playas / Zona Rio,ZM Tijuana,21,97K,97,flat,1
+Puebla — Angelopolis,ZM Puebla,18,89K,89,down,1
+Leon — Zona Centro / Campestre,ZM Leon,29,72K,72,up,1
+San Luis Potosi — Industrial / Lomas,ZM SLP,33,61K,61,up,1

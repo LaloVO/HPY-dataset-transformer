@@ -1,0 +1,4 @@
+karpathy_skills_ref/
+*.log
+*.tmp
+.DS_Store

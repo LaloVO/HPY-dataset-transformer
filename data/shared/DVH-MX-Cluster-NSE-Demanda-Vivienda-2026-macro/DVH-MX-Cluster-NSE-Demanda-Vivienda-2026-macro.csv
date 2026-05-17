@@ -1,0 +1,6 @@
+cluster_name,cucr_center,gsv_y_center,n_points,color,nse_segment,color_hex,description
+Precario,25,12,15,#f97066,1,#f97066,Hogares con CUCR 25% y GSV/Y 12% - gasto excesivo en vivienda relativo a ingreso
+Popular,18,6,25,#d4a853,2,#d4a853,Hogares con CUCR 18% y GSV/Y 6% - gasto elevado pero sostenible
+Medio,10,3,30,#2dd4bf,3,#2dd4bf,Hogares con CUCR 10% y GSV/Y 3% - balance entre costo y calidad
+Medio-Alto,5,1.5,20,#3b82f6,4,#3b82f6,Hogares con CUCR 5% y GSV/Y 1.5% - costo razonable buena calidad
+Premium,-1,-1,10,#a78bfa,5,#a78bfa,Hogares con CUCR negativo y plusvalia neta - ganancia de capital

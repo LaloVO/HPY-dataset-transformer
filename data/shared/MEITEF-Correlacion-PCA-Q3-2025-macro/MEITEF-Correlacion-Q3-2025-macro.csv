@@ -1,0 +1,37 @@
+var1,var2,pearson_r
+VAB EI,VAB EI,1.00
+VAB EI,SI,0.72
+VAB EI,OMI,0.61
+VAB EI,Empleo,0.58
+VAB EI,Emp SI,0.44
+VAB EI,Remuner.,0.38
+SI,VAB EI,0.72
+SI,SI,1.00
+SI,OMI,0.14
+SI,Empleo,0.49
+SI,Emp SI,0.67
+SI,Remuner.,0.54
+OMI,VAB EI,0.61
+OMI,SI,0.14
+OMI,OMI,1.00
+OMI,Empleo,0.40
+OMI,Emp SI,0.13
+OMI,Remuner.,0.18
+Empleo,VAB EI,0.58
+Empleo,SI,0.49
+Empleo,OMI,0.40
+Empleo,Empleo,1.00
+Empleo,Emp SI,0.78
+Empleo,Remuner.,0.61
+Emp SI,VAB EI,0.44
+Emp SI,SI,0.67
+Emp SI,OMI,0.13
+Emp SI,Empleo,0.78
+Emp SI,Emp SI,1.00
+Emp SI,Remuner.,0.72
+Remuner.,VAB EI,0.38
+Remuner.,SI,0.54
+Remuner.,OMI,0.18
+Remuner.,Empleo,0.61
+Remuner.,Emp SI,0.72
+Remuner.,Remuner.,1.00

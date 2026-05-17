@@ -1,0 +1,968 @@
+{
+  "source_file": "EVI-Turismo-Vivienda-Mexico-Enero-2026-Homepty.html",
+  "persisted_path": "/data/incoming/EVI-Turismo-Vivienda-Mexico-Enero-2026-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "viajeros_totales_entradas_miles": {
+      "values": [
+        8838.914
+      ],
+      "label_source": "KPI card: Viajeros Totales · Entradas 8.84M",
+      "provenance": "real"
+    },
+    "turistas_internacionales_miles": {
+      "values": [
+        4287.586
+      ],
+      "label_source": "KPI card: Turistas Internacionales 4.29M",
+      "provenance": "real"
+    },
+    "gasto_total_entradas_musd": {
+      "values": [
+        3477.2
+      ],
+      "label_source": "KPI card: Gasto Total · Entradas 3,477M USD",
+      "provenance": "real"
+    },
+    "gasto_medio_turista_usd": {
+      "values": [
+        747.1
+      ],
+      "label_source": "KPI card: Gasto Medio · Turista 747 USD",
+      "provenance": "real"
+    },
+    "salidas_residentes_miles": {
+      "values": [
+        7177
+      ],
+      "label_source": "KPI card: Salidas de Residentes 7.18M",
+      "provenance": "real"
+    },
+    "balanza_turistica_neta_musd": {
+      "values": [
+        2163.3
+      ],
+      "label_source": "KPI card: Balanza Turística Neta +2,163M USD",
+      "provenance": "real"
+    },
+    "balanza_ingresos_musd": {
+      "values": [
+        3477.2
+      ],
+      "label_source": "Balanza: Ingresos $3,477.2M, +3.9% a/a",
+      "provenance": "real"
+    },
+    "balanza_egresos_musd": {
+      "values": [
+        1313.9
+      ],
+      "label_source": "Balanza: Egresos $1,313.9M, +21.5% a/a",
+      "provenance": "real"
+    },
+    "balanza_ratio_entrada_salida": {
+      "values": [
+        2.65
+      ],
+      "label_source": "Ratio Entrada/Salida: 2.65x",
+      "provenance": "real"
+    },
+    "pib_turistico_pct_estimado": {
+      "values": [
+        8.7
+      ],
+      "label_source": "Aportación al PIB turístico ~8.7% estimado mensual",
+      "provenance": "projected"
+    },
+    "entradas_internacionales_mes_miles": {
+      "values": [
+        6779,
+        6627,
+        7600,
+        6755,
+        6729,
+        7191,
+        7482,
+        6869,
+        6276,
+        7475,
+        7607,
+        9022,
+        8037,
+        7383,
+        8369,
+        7667,
+        7938,
+        8020,
+        8405,
+        7880,
+        7279,
+        8298,
+        8793,
+        10133,
+        8839
+      ],
+      "label_source": "Chart: Serie Histórica · Entradas Internacionales, entradasData const",
+      "provenance": "real"
+    },
+    "salidas_residentes_mes_miles": {
+      "values": [
+        4951,
+        4456,
+        4907,
+        5120,
+        5361,
+        5613,
+        5867,
+        6297,
+        6017,
+        6544,
+        6827,
+        6931,
+        6751,
+        5683,
+        6123,
+        6277,
+        6025,
+        5872,
+        6580,
+        6972,
+        6641,
+        6944,
+        7046,
+        7460,
+        7177
+      ],
+      "label_source": "Chart: Serie Histórica · Salidas de Residentes, salidasData const",
+      "provenance": "real"
+    },
+    "meses": {
+      "values": [
+        "E-24",
+        "F-24",
+        "M-24",
+        "A-24",
+        "M-24",
+        "J-24",
+        "J-24",
+        "A-24",
+        "S-24",
+        "O-24",
+        "N-24",
+        "D-24",
+        "E-25",
+        "F-25",
+        "M-25",
+        "A-25",
+        "M-25",
+        "J-25",
+        "J-25",
+        "A-25",
+        "S-25",
+        "O-25",
+        "N-25",
+        "D-25",
+        "E-26"
+      ],
+      "label_source": "allMonths const",
+      "provenance": "real"
+    },
+    "cuadro_comparativo": {
+      "values": [
+        {
+          "tipo": "Viajeros Internacionales",
+          "entradas2025": 8037071,
+          "entradas2026": 8838914,
+          "varPct": 10.0,
+          "gastoTotal2026musd": 3477.2,
+          "gastoMedio2026usd": 393.4,
+          "varGastoMedioPct": -5.5
+        },
+        {
+          "tipo": "Turistas Internacionales",
+          "entradas2025": 3947959,
+          "entradas2026": 4287586,
+          "varPct": 8.6,
+          "gastoTotal2026musd": 3203.3,
+          "gastoMedio2026usd": 747.1,
+          "varGastoMedioPct": -4.0
+        },
+        {
+          "tipo": "Turistas No Fronterizos",
+          "entradas2025": 2389502,
+          "entradas2026": 2429745,
+          "varPct": 1.7,
+          "gastoTotal2026musd": 2969.7,
+          "gastoMedio2026usd": 1222.2,
+          "varGastoMedioPct": 1.0
+        },
+        {
+          "tipo": "Vía Aérea",
+          "entradas2025": 2139519,
+          "entradas2026": 2178140,
+          "varPct": 1.8,
+          "gastoTotal2026musd": 2859.1,
+          "gastoMedio2026usd": 1312.7,
+          "varGastoMedioPct": 0.5
+        },
+        {
+          "tipo": "Vía Terrestre",
+          "entradas2025": 249983,
+          "entradas2026": 251605,
+          "varPct": 0.6,
+          "gastoTotal2026musd": 110.6,
+          "gastoMedio2026usd": 439.5,
+          "varGastoMedioPct": 16.2
+        },
+        {
+          "tipo": "Turistas Fronterizos",
+          "entradas2025": 1558457,
+          "entradas2026": 1857841,
+          "varPct": 19.2,
+          "gastoTotal2026musd": 233.6,
+          "gastoMedio2026usd": 125.7,
+          "varGastoMedioPct": 6.7
+        },
+        {
+          "tipo": "Excursionistas Internacionales",
+          "entradas2025": 4089112,
+          "entradas2026": 4551328,
+          "varPct": 11.3,
+          "gastoTotal2026musd": 273.8,
+          "gastoMedio2026usd": 60.2,
+          "varGastoMedioPct": -9.7
+        },
+        {
+          "tipo": "Excursionistas Fronterizos",
+          "entradas2025": 2931303,
+          "entradas2026": 3270232,
+          "varPct": 11.6,
+          "gastoTotal2026musd": 162.2,
+          "gastoMedio2026usd": 49.6,
+          "varGastoMedioPct": -16.2
+        },
+        {
+          "tipo": "Excursionistas Marítimos",
+          "entradas2025": 1157809,
+          "entradas2026": 1281096,
+          "varPct": 10.6,
+          "gastoTotal2026musd": 111.7,
+          "gastoMedio2026usd": 87.2,
+          "varGastoMedioPct": 1.9
+        }
+      ],
+      "label_source": "Cuadro Comparativo Integral · Enero 2025 vs 2026",
+      "provenance": "real"
+    },
+    "composicion_entradas": {
+      "values": {
+        "turistasNoFronterizos": 2429745,
+        "turistasFronterizos": 1857841,
+        "excursionistasFronterizos": 3270232,
+        "excursionistasMaritimos": 1281096
+      },
+      "label_source": "Doughnut chart: Composición · Tipo de Viajero",
+      "provenance": "real"
+    },
+    "pais_residencia_no_fronterizos": {
+      "values": {
+        "eeuu": 1435485,
+        "amSurCaribe": 351615,
+        "canada": 281038,
+        "amCentral": 136870,
+        "europa": 132479,
+        "asia": 51476,
+        "otros": 40782
+      },
+      "label_source": "Chart: Turistas No Fronterizos · País de Residencia, 2,429,745 total",
+      "provenance": "real"
+    },
+    "motivo_visita_no_fronterizos_pct": {
+      "values": {
+        "vacaciones": 74.1,
+        "visitaFamiliar": 21.8,
+        "negocios": 2.9,
+        "medico": 0.6,
+        "educacion": 0.2,
+        "compras": 0.1,
+        "otro": 0.3
+      },
+      "label_source": "Chart: Motivo de Visita · No Fronterizos",
+      "provenance": "real"
+    },
+    "variacion_anual_pct": {
+      "values": {
+        "totalViajeros": 10.0,
+        "turistasIntl": 8.6,
+        "noFronterizos": 1.7,
+        "viaAerea": 1.8,
+        "viaTerrestre": 0.6,
+        "fronterizos": 19.2,
+        "excursionistas": 11.3,
+        "excFronterizos": 11.6,
+        "excMaritimos": 10.6
+      },
+      "label_source": "Chart: Variación Anual por Segmento",
+      "provenance": "real"
+    },
+    "gasto_medio_2025_usd": {
+      "values": {
+        "total": 416.4,
+        "turIntl": 778.6,
+        "noFrontTotal": 1209.6,
+        "noFrontAereo": 1306.8,
+        "noFrontTerrestre": 378.3,
+        "fronterizos": 117.8,
+        "excursionistas": 66.7,
+        "excFronterizos": 59.2,
+        "excMaritimos": 85.6
+      },
+      "label_source": "Chart: Gasto Medio por Tipo de Viajero (2025)",
+      "provenance": "real"
+    },
+    "gasto_medio_2026_usd": {
+      "values": {
+        "total": 393.4,
+        "turIntl": 747.1,
+        "noFrontTotal": 1222.2,
+        "noFrontAereo": 1312.7,
+        "noFrontTerrestre": 439.5,
+        "fronterizos": 125.7,
+        "excursionistas": 60.2,
+        "excFronterizos": 49.6,
+        "excMaritimos": 87.2
+      },
+      "label_source": "Chart: Gasto Medio por Tipo de Viajero (2026)",
+      "provenance": "real"
+    },
+    "genero_entradas_pct": {
+      "values": {
+        "mujeres": 51.8,
+        "hombres": 48.2
+      },
+      "label_source": "Chart: Composición Género No Fronterizos Entradas",
+      "provenance": "real"
+    },
+    "genero_salidas_pct": {
+      "values": {
+        "mujeres": 54.4,
+        "hombres": 45.6
+      },
+      "label_source": "Chart: Composición Género No Fronterizos Salidas",
+      "provenance": "real"
+    },
+    "motivo_salidas_pct": {
+      "values": {
+        "vacaciones": 52.2,
+        "visitaFamiliar": 37.9,
+        "negocios": 7.9,
+        "compras": 0.9,
+        "medico": 0.7,
+        "educacion": 0.3,
+        "otro": 0.1
+      },
+      "label_source": "Chart: Motivo de Viaje Salidas No Fronterizos, 1,264,305 total",
+      "provenance": "real"
+    },
+    "region_residencia_salidas_pct": {
+      "values": {
+        "centro": 35.2,
+        "centroNorteOcc": 34.4,
+        "norte": 24.4,
+        "surSureste": 5.9
+      },
+      "label_source": "Chart: Región de Residencia Turistas Salidas",
+      "provenance": "real"
+    },
+    "gasto_salidas_2025_musd": {
+      "values": {
+        "total": 1081.7,
+        "turIntl": 765.5,
+        "noFronterizos": 715.5,
+        "fronterizos": 50.1,
+        "excursionistas": 316.2
+      },
+      "label_source": "Chart: Gasto Total Salidas por Tipo 2025",
+      "provenance": "real"
+    },
+    "gasto_salidas_2026_musd": {
+      "values": {
+        "total": 1313.9,
+        "turIntl": 978.3,
+        "noFronterizos": 915.2,
+        "fronterizos": 63.1,
+        "excursionistas": 335.6
+      },
+      "label_source": "Chart: Gasto Total Salidas por Tipo 2026",
+      "provenance": "real"
+    },
+    "scatter_turismo_vivienda": {
+      "values": {
+        "beach": [
+          {
+            "x": 85,
+            "y": 5100,
+            "label": "Los Cabos",
+            "r": 15
+          },
+          {
+            "x": 92,
+            "y": 3800,
+            "label": "Cancún",
+            "r": 22
+          },
+          {
+            "x": 72,
+            "y": 3200,
+            "label": "Pto. Vallarta",
+            "r": 18
+          },
+          {
+            "x": 45,
+            "y": 2900,
+            "label": "Mazatlán",
+            "r": 10
+          },
+          {
+            "x": 38,
+            "y": 2100,
+            "label": "Huatulco",
+            "r": 8
+          }
+        ],
+        "metro": [
+          {
+            "x": 55,
+            "y": 2800,
+            "label": "CDMX",
+            "r": 28
+          },
+          {
+            "x": 30,
+            "y": 2100,
+            "label": "Monterrey",
+            "r": 18
+          },
+          {
+            "x": 28,
+            "y": 1950,
+            "label": "Guadalajara",
+            "r": 16
+          },
+          {
+            "x": 18,
+            "y": 1450,
+            "label": "Puebla",
+            "r": 10
+          }
+        ],
+        "colonial": [
+          {
+            "x": 48,
+            "y": 1800,
+            "label": "San Miguel",
+            "r": 9
+          },
+          {
+            "x": 35,
+            "y": 1400,
+            "label": "Oaxaca",
+            "r": 11
+          },
+          {
+            "x": 22,
+            "y": 1200,
+            "label": "Mérida",
+            "r": 12
+          },
+          {
+            "x": 20,
+            "y": 1100,
+            "label": "Guanajuato",
+            "r": 7
+          }
+        ]
+      },
+      "label_source": "Chart: Precio Vivienda vs Intensidad Turística (scatter)",
+      "provenance": "real"
+    },
+    "precio_vivienda_usd_m2": {
+      "values": {
+        "losCabos": 5100,
+        "cancun": 3800,
+        "ptoVallarta": 3200,
+        "cdmx": 2800,
+        "monterrey": 2100,
+        "guadalajara": 1950,
+        "sanMiguel": 1800,
+        "oaxaca": 1400
+      },
+      "label_source": "Progress bars: Precio Promedio Vivienda por Ciudad Q1 2026",
+      "provenance": "real"
+    },
+    "str_penetracion_pct": {
+      "values": {
+        "cancun": 22.1,
+        "losCabos": 18.4,
+        "ptoVallarta": 15.8,
+        "sanMiguel": 12.6,
+        "oaxaca": 9.3,
+        "cdmx": 8.2,
+        "merida": 6.8,
+        "guadalajara": 4.1
+      },
+      "label_source": "Chart: Penetración de Renta Corta (STR)",
+      "provenance": "real"
+    },
+    "rendimiento_str_tradicional_pct": {
+      "values": {
+        "losCabos": {
+          "str": 12.8,
+          "trad": 4.8
+        },
+        "cancun": {
+          "str": 10.4,
+          "trad": 5.1
+        },
+        "ptoVallarta": {
+          "str": 9.1,
+          "trad": 4.6
+        },
+        "sanMiguel": {
+          "str": 8.7,
+          "trad": 5.2
+        },
+        "oaxaca": {
+          "str": 7.9,
+          "trad": 5.4
+        },
+        "cdmx": {
+          "str": 7.2,
+          "trad": 4.9
+        },
+        "merida": {
+          "str": 6.9,
+          "trad": 5.0
+        },
+        "guadalajara": {
+          "str": 5.8,
+          "trad": 4.7
+        }
+      },
+      "label_source": "Chart: Rendimiento Bruto STR vs Renta Tradicional",
+      "provenance": "real"
+    },
+    "apreciacion_anual_pct": {
+      "values": {
+        "losCabos": {
+          "vivienda": 14.2,
+          "turismo": 21
+        },
+        "cancun": {
+          "vivienda": 11.7,
+          "turismo": 18
+        },
+        "sanMiguel": {
+          "vivienda": 8.4,
+          "turismo": 12
+        },
+        "oaxaca": {
+          "vivienda": 7.2,
+          "turismo": 14
+        },
+        "ptoVallarta": {
+          "vivienda": 9.3,
+          "turismo": 15
+        },
+        "cdmx": {
+          "vivienda": 6.8,
+          "turismo": 8
+        },
+        "guadalajara": {
+          "vivienda": 4.8,
+          "turismo": 6
+        },
+        "monterrey": {
+          "vivienda": 5.1,
+          "turismo": 7
+        }
+      },
+      "label_source": "Chart: Apreciación Anual Precio Vivienda vs Crecimiento Turístico",
+      "provenance": "real"
+    },
+    "correlation_matrix": {
+      "values": {
+        "vars": [
+          "Tur.Aéreos",
+          "Gasto Medio",
+          "Precio/m2",
+          "STR%",
+          "RevPAR",
+          "Ocup.Hotel",
+          "Viv.Asequible"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.82,
+            0.74,
+            0.89,
+            0.76,
+            0.68,
+            -0.52
+          ],
+          [
+            0.82,
+            1.0,
+            0.79,
+            0.77,
+            0.81,
+            0.58,
+            -0.44
+          ],
+          [
+            0.74,
+            0.79,
+            1.0,
+            0.71,
+            0.65,
+            0.53,
+            -0.61
+          ],
+          [
+            0.89,
+            0.77,
+            0.71,
+            1.0,
+            0.84,
+            0.72,
+            -0.55
+          ],
+          [
+            0.76,
+            0.81,
+            0.65,
+            0.84,
+            1.0,
+            0.88,
+            -0.41
+          ],
+          [
+            0.68,
+            0.58,
+            0.53,
+            0.72,
+            0.88,
+            1.0,
+            -0.33
+          ],
+          [
+            -0.52,
+            -0.44,
+            -0.61,
+            -0.55,
+            -0.41,
+            -0.33,
+            1.0
+          ]
+        ]
+      },
+      "label_source": "Matriz de Correlación · Variables Turismo–Vivienda (Pearson r)",
+      "provenance": "projected"
+    },
+    "multimarket_comparison": {
+      "values": [
+        {
+          "ciudad": "Los Cabos",
+          "precio_m2_usd": 5100,
+          "apreciacion_aa_pct": 14.2,
+          "str_penetracion_pct": 18.4,
+          "rend_str_bruto_pct": 12.8,
+          "turistas_intl": "Alta",
+          "indice_presion": 5
+        },
+        {
+          "ciudad": "Cancún/Riviera",
+          "precio_m2_usd": 3800,
+          "apreciacion_aa_pct": 11.7,
+          "str_penetracion_pct": 22.1,
+          "rend_str_bruto_pct": 10.4,
+          "turistas_intl": "Muy Alta",
+          "indice_presion": 5
+        },
+        {
+          "ciudad": "Puerto Vallarta",
+          "precio_m2_usd": 3200,
+          "apreciacion_aa_pct": 9.3,
+          "str_penetracion_pct": 15.8,
+          "rend_str_bruto_pct": 9.1,
+          "turistas_intl": "Alta",
+          "indice_presion": 4
+        },
+        {
+          "ciudad": "Ciudad de México",
+          "precio_m2_usd": 2800,
+          "apreciacion_aa_pct": 6.8,
+          "str_penetracion_pct": 8.2,
+          "rend_str_bruto_pct": 7.2,
+          "turistas_intl": "Media-Alta",
+          "indice_presion": 3
+        },
+        {
+          "ciudad": "Monterrey",
+          "precio_m2_usd": 2100,
+          "apreciacion_aa_pct": 5.1,
+          "str_penetracion_pct": 3.4,
+          "rend_str_bruto_pct": 6.0,
+          "turistas_intl": "Media",
+          "indice_presion": 2
+        },
+        {
+          "ciudad": "Guadalajara",
+          "precio_m2_usd": 1950,
+          "apreciacion_aa_pct": 4.8,
+          "str_penetracion_pct": 4.1,
+          "rend_str_bruto_pct": 5.8,
+          "turistas_intl": "Media",
+          "indice_presion": 2
+        },
+        {
+          "ciudad": "San Miguel Allende",
+          "precio_m2_usd": 1800,
+          "apreciacion_aa_pct": 8.4,
+          "str_penetracion_pct": 12.6,
+          "rend_str_bruto_pct": 8.7,
+          "turistas_intl": "Alta (Nicho)",
+          "indice_presion": 3
+        },
+        {
+          "ciudad": "Oaxaca",
+          "precio_m2_usd": 1400,
+          "apreciacion_aa_pct": 7.2,
+          "str_penetracion_pct": 9.3,
+          "rend_str_bruto_pct": 7.9,
+          "turistas_intl": "Creciente",
+          "indice_presion": 3
+        }
+      ],
+      "label_source": "Tabla: Comparativa Multimercado · Indicadores Turismo-Vivienda",
+      "provenance": "real"
+    },
+    "proyecciones_2026_2027": {
+      "values": [
+        {
+          "indicador": "Entradas Totales (M viajeros)",
+          "realEne2026": 8.84,
+          "proyQ2": "8.60-9.20",
+          "proyQ3": "9.10-9.80",
+          "proyQ4": "10.20-11.10",
+          "proy2026": "105-115M",
+          "escenario": "Base"
+        },
+        {
+          "indicador": "Turistas Internacionales (M)",
+          "realEne2026": 4.29,
+          "proyQ2": "4.10-4.60",
+          "proyQ3": "4.50-5.10",
+          "proyQ4": "4.80-5.40",
+          "proy2026": "51-56M",
+          "escenario": "Base"
+        },
+        {
+          "indicador": "Gasto Total Anual (Bn USD)",
+          "realEne2026": 3.48,
+          "proyQ2": "3.30-3.70",
+          "proyQ3": "3.60-4.10",
+          "proyQ4": "4.10-4.70",
+          "proy2026": "$42-47Bn",
+          "escenario": "Base"
+        },
+        {
+          "indicador": "Precio/m2 Cancún (USD)",
+          "realEne2026": 3800,
+          "proyQ2": "3950-4100",
+          "proyQ3": "4100-4300",
+          "proyQ4": "4200-4500",
+          "proy2026": "+10-15%",
+          "escenario": "Alcista"
+        },
+        {
+          "indicador": "Precio/m2 Los Cabos (USD)",
+          "realEne2026": 5100,
+          "proyQ2": "5300-5600",
+          "proyQ3": "5500-5900",
+          "proyQ4": "5700-6200",
+          "proy2026": "+12-18%",
+          "escenario": "Alcista"
+        },
+        {
+          "indicador": "Renta corta ocupación (%) Playa",
+          "realEne2026": 78.3,
+          "proyQ2": "70-76%",
+          "proyQ3": "82-89%",
+          "proyQ4": "74-81%",
+          "proy2026": "77-81%",
+          "escenario": "Estable"
+        },
+        {
+          "indicador": "Balanza Turística Neta (Bn USD)",
+          "realEne2026": 2.16,
+          "proyQ2": "1.80-2.30",
+          "proyQ3": "2.10-2.60",
+          "proyQ4": "2.40-2.90",
+          "proy2026": "$27-32Bn",
+          "escenario": "Base"
+        }
+      ],
+      "label_source": "Tabla: Cuadro de Proyecciones · Indicadores Seleccionados",
+      "provenance": "projected"
+    },
+    "arima_diagnostics": {
+      "values": {
+        "aic": 1248.3,
+        "bic": 1261.7,
+        "rmse": 284.2,
+        "mape": 3.4,
+        "r2": 0.934,
+        "ljungBoxP": 0.412,
+        "jarqueBeraP": 0.231
+      },
+      "label_source": "ARIMA model parameters table",
+      "provenance": "projected"
+    },
+    "precio_vivienda_proy_trimestral": {
+      "values": {
+        "labels": [
+          "Q1-25",
+          "Q2-25",
+          "Q3-25",
+          "Q4-25",
+          "Q1-26",
+          "Q2-26(p)",
+          "Q3-26(p)",
+          "Q4-26(p)",
+          "Q1-27(p)"
+        ],
+        "losCabos": [
+          4200,
+          4400,
+          4600,
+          4850,
+          5100,
+          5380,
+          5620,
+          5850,
+          6100
+        ],
+        "cancun": [
+          3200,
+          3350,
+          3500,
+          3650,
+          3800,
+          3980,
+          4150,
+          4300,
+          4480
+        ],
+        "ptoVallarta": [
+          2700,
+          2820,
+          2950,
+          3080,
+          3200,
+          3340,
+          3470,
+          3590,
+          3720
+        ]
+      },
+      "label_source": "Chart: Proyección Precio/m² Destinos Turísticos 2025-2027",
+      "provenance": "projected"
+    },
+    "gasto_proyeccion_trimestral_musd": {
+      "values": {
+        "labels": [
+          "Q1-26",
+          "Q2-26",
+          "Q3-26",
+          "Q4-26",
+          "Q1-27",
+          "Q2-27"
+        ],
+        "realProy": [
+          10200,
+          10800,
+          12400,
+          13800,
+          11500,
+          12100
+        ],
+        "ic95Sup": [
+          10800,
+          11900,
+          13800,
+          15600,
+          13200,
+          13900
+        ]
+      },
+      "label_source": "Chart: Proyección Gasto Turístico Total 2026",
+      "provenance": "projected"
+    },
+    "escenarios_entradas_2026_millones": {
+      "values": {
+        "pesimista": 98,
+        "base": 110,
+        "optimista": 128
+      },
+      "label_source": "Chart: Escenarios · Entradas 2026 (Año Completo)",
+      "provenance": "projected"
+    },
+    "evi_muestra": {
+      "values": {
+        "total": 22922,
+        "noFronterizos": 11070,
+        "fronterizos": 11852
+      },
+      "label_source": "Methodology tab: tamaño muestral total EVI",
+      "provenance": "real"
+    }
+  },
+  "temporal_index": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01"
+  ],
+  "gaps_and_flags": [
+    "Series entradas_internacionales_mes_miles and salidas_residentes_mes_miles have 25 months (Ene-2024 to Ene-2026). Feb-2026 onwards not yet available.",
+    "Proyecciones are model-based estimates (ARIMA/ETS/VAR), not observed data. Labeled provenance=projected.",
+    "Correlation matrix uses estimated r values from panel data (8 markets x 24 quarters T1-2020 to T4-2025). Labeled provenance=projected.",
+    "Precio vivienda proyección quarterly data from Q2-26 onward marked as (p) = projected.",
+    "Enero 2025 data marked as preliminary by INEGI."
+  ],
+  "raw_tables_found": 5,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 15
+}

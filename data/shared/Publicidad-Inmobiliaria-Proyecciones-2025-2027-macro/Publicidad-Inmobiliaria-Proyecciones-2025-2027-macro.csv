@@ -1,0 +1,10 @@
+year,scenario,cagrPct,inversionMxnM,is_real
+2025,optimista,16.36,2725,0
+2026,optimista,16.36,3112,0
+2027,optimista,16.36,3742,0
+2025,base,9.93,2584,0
+2026,base,9.93,2845,0
+2027,base,9.93,3155,0
+2025,pesimista,4.01,2470,0
+2026,pesimista,4.01,2560,0
+2027,pesimista,4.01,2672,0

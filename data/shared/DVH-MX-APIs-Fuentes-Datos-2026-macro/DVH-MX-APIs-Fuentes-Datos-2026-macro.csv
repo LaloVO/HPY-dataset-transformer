@@ -1,0 +1,9 @@
+name,endpoint,status,variables,frequency,auth
+INEGI BIE API,https://www.inegi.org.mx/app/api/indicadores/,active,PIB vivienda ENIGH INPC formacion bruta capital,Trimestral_Bianual,Token gratuito
+Banxico SIE API,https://www.banxico.org.mx/SieAPIRest/,active,Tasas interes tipo cambio credito hipotecario,Diaria_Mensual,Token gratuito
+SHF Avaluos API,https://datos.gob.mx/shf/,active,Indice SHF avaluos precio m2,Trimestral,Abierto
+CONAVI SNIIV,https://sniiv.conavi.gob.mx/api/,active,Subsidios FAV FMV acciones vivienda,Mensual,Abierto
+INFONAVIT Open Data,https://portalmx.infonavit.org.mx/api/,active,Creditos inventario precios por mza,Mensual,Abierto
+OEC BotMarket,https://oec.world/api/,active,ILOSTAT empleo OECD fiscal comercio,Anual,Bearer token
+CONAPO Proyecciones,https://datos.gob.mx/conapo/,active,Hogares proyectados migracion fecundidad,Quinquenal,Abierto
+Anthropic Claude API,https://api.anthropic.com/v1/messages,active,Agente analitico NLP sintesis editorial,On-demand,API Key

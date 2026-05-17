@@ -1,0 +1,14 @@
+variable,variacion_real_pct,categoria,signo,is_real,periodo
+INFONAVIT Montos,10.6,credito,pos,1,Anual 2025
+INFONAVIT Creditos,7.3,credito,pos,1,Anual 2025
+Sistema Total (real),2.3,credito,pos,1,Anual 2025
+FOVISSSTE Creditos,-15.9,credito,neg,1,Anual 2025
+Banca Montos (real),-3.8,credito,neg,1,Anual 2025
+Banca Creditos,-5.5,credito,neg,1,Anual 2025
+Registro Viviendas RUV,73.5,construccion,pos,1,Anual 2025
+Edificacion IMAI,9.6,construccion,pos,1,Anual 2025
+Inv Residencial FBCF,9.2,construccion,pos,1,Anual 2025
+Viviendas Terminadas,8.2,construccion,pos,1,Anual 2025
+Precio Vivienda SHF,8.9,construccion,neu,1,Anual 2025
+Ingreso Nominal IMSS,7.0,construccion,neu,1,Anual 2025
+ENEC Empresas Const.,-8.3,construccion,neg,1,Anual 2025

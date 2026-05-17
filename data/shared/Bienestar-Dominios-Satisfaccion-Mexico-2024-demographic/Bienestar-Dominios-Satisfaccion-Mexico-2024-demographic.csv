@@ -1,0 +1,25 @@
+domain,weightedScore10,dissatisfactionPct,satisfactionPct,equivalenceCategory,equivalenceIncomeMXN,gapToAlta,isReal,source
+Familia,4.11,58.3,22.2,Moderada,138911,1.604,1,ENIGH-2024
+Relaciones personales,3.97,60.5,21.1,Moderada,138911,1.744,1,ENIGH-2024
+Alimentacion,3.90,61.8,20.5,Moderada,138911,1.814,1,ENIGH-2024
+Salud fisica,3.88,62.1,20.6,Moderada,138911,1.834,1,ENIGH-2024
+Bienestar emocional,3.80,63.0,19.9,Moderada,138911,1.914,1,ENIGH-2024
+Educacion,3.77,63.5,19.7,Moderada,138911,1.944,1,ENIGH-2024
+Libertades civiles,3.75,63.9,19.7,Moderada,138911,1.964,1,ENIGH-2024
+Vida en general,3.74,65.2,19.6,Moderada,138911,1.974,1,ENIGH-2024
+Logros en vida,3.68,64.8,18.8,Moderada,138911,2.034,1,ENIGH-2024
+Acceso tecnologia,3.67,65.6,18.5,Moderada,138911,2.044,1,ENIGH-2024
+Futuro personal,3.65,66.0,18.8,Moderada,138911,2.064,1,ENIGH-2024
+Vivienda,3.62,66.4,18.5,Moderada,138911,2.094,1,ENIGH-2024
+Acceso a salud,3.58,67.5,17.9,Moderada,138911,2.134,1,ENIGH-2024
+Tiempo libre,3.57,67.2,18.2,Moderada,138911,2.144,1,ENIGH-2024
+Cultura/entretenimiento,3.55,67.8,17.7,Moderada,138911,2.164,1,ENIGH-2024
+Medio ambiente,3.53,68.3,17.5,Moderada,138911,2.184,1,ENIGH-2024
+Entorno/colonia,3.48,69.1,17.1,Moderada,138911,2.234,1,ENIGH-2024
+Trabajo,3.51,68.9,16.8,Moderada,138911,2.204,1,ENIGH-2024
+Transporte,3.46,69.8,16.7,Moderada,138911,2.254,1,ENIGH-2024
+Nivel de vida actual,3.41,70.3,16.3,Moderada,138911,2.304,1,ENIGH-2024
+Situacion economica,3.28,72.1,15.2,Moderada,138911,2.434,1,ENIGH-2024
+Ingresos propios,3.19,73.2,14.5,Moderada,138911,2.524,1,ENIGH-2024
+Seguridad publica,3.09,74.8,13.7,Moderada,138911,2.624,1,ENIGH-2024
+Gobierno/instituciones,3.05,75.3,13.6,Moderada,138911,2.664,1,ENIGH-2024

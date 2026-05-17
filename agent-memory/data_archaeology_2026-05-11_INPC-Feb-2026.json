@@ -1,0 +1,872 @@
+{
+  "source_file": "INPC-Feb-2026-Observatorio-Inflacion-Vivienda-Homepty.html",
+  "persisted_path": "/data/incoming/INPC-Feb-2026-Observatorio-Inflacion-Vivienda-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "inpcNivel": {
+      "values": [
+        138.343,
+        138.726,
+        139.161,
+        139.62,
+        140.012,
+        140.405,
+        140.78,
+        140.867,
+        141.197,
+        141.708,
+        142.645,
+        143.042,
+        143.588,
+        144.307
+      ],
+      "label_source": "const inpcNivel = [...] in <script>",
+      "provenance": "real"
+    },
+    "inpcMen": {
+      "values": [
+        0.286,
+        0.277,
+        0.314,
+        0.33,
+        0.281,
+        0.281,
+        0.267,
+        0.062,
+        0.234,
+        0.362,
+        0.661,
+        0.278,
+        0.382,
+        0.5
+      ],
+      "label_source": "const inpcMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "inpcAnual": {
+      "values": [
+        3.585,
+        3.774,
+        3.801,
+        3.933,
+        4.419,
+        4.317,
+        3.512,
+        3.569,
+        3.76,
+        3.567,
+        3.799,
+        3.692,
+        3.791,
+        4.02
+      ],
+      "label_source": "const inpcAnual = [...] in <script>",
+      "provenance": "real"
+    },
+    "subMen": {
+      "values": [
+        0.415,
+        0.48,
+        0.431,
+        0.491,
+        0.295,
+        0.394,
+        0.306,
+        0.219,
+        0.33,
+        0.286,
+        0.187,
+        0.408,
+        0.601,
+        0.46
+      ],
+      "label_source": "const subMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "nosubMen": {
+      "values": [
+        -0.139,
+        -0.394,
+        -0.079,
+        -0.209,
+        0.232,
+        -0.1,
+        0.134,
+        -0.473,
+        -0.097,
+        0.627,
+        2.282,
+        -0.155,
+        -0.359,
+        0.64
+      ],
+      "label_source": "const nosubMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "agropMen": {
+      "values": [
+        -1.491,
+        -1.44,
+        0.412,
+        1.6,
+        3.208,
+        -0.099,
+        0.134,
+        -1.067,
+        -0.14,
+        -0.902,
+        1.426,
+        -0.66,
+        -0.863,
+        1.45
+      ],
+      "label_source": "const agropMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "energMen": {
+      "values": [
+        0.931,
+        0.413,
+        -0.45,
+        -1.592,
+        -2.116,
+        -0.101,
+        0.133,
+        0.02,
+        -0.061,
+        1.885,
+        2.967,
+        0.242,
+        0.035,
+        0.02
+      ],
+      "label_source": "const energMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "mercMen": {
+      "values": [
+        0.67,
+        0.406,
+        0.448,
+        0.688,
+        0.354,
+        0.407,
+        0.224,
+        0.208,
+        0.337,
+        0.174,
+        -0.03,
+        0.333,
+        0.924,
+        0.39
+      ],
+      "label_source": "const mercMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "servMen": {
+      "values": [
+        0.173,
+        0.551,
+        0.414,
+        0.304,
+        0.239,
+        0.382,
+        0.385,
+        0.23,
+        0.324,
+        0.391,
+        0.394,
+        0.479,
+        0.296,
+        0.52
+      ],
+      "label_source": "const servMen = [...] in <script>",
+      "provenance": "real"
+    },
+    "febAnual": {
+      "values": [
+        4.86,
+        5.34,
+        3.94,
+        3.21,
+        3.76,
+        7.28,
+        7.62,
+        4.4,
+        3.77,
+        4.02
+      ],
+      "label_source": "const febAnual = [...] in chartFebHistorico",
+      "provenance": "real"
+    },
+    "vivMenFeb": {
+      "values": [
+        0.44,
+        0.34,
+        0.26,
+        0.28,
+        0.3,
+        0.49,
+        0.53,
+        0.44,
+        0.33,
+        0.32
+      ],
+      "label_source": "const vivMenFeb = [...] in chartViviendaHist",
+      "provenance": "real"
+    },
+    "vivAnFeb": {
+      "values": [
+        3.73,
+        3.55,
+        3.68,
+        3.21,
+        3.03,
+        3.88,
+        4.23,
+        3.73,
+        3.75,
+        3.44
+      ],
+      "label_source": "const vivAnFeb = [...] in chartViviendaHist",
+      "provenance": "real"
+    },
+    "compAnual": {
+      "values": [
+        4.02,
+        4.5,
+        4.55,
+        6.2,
+        3.13,
+        4.45,
+        3.44,
+        6.04,
+        5.2,
+        2.44,
+        4.5,
+        9.88,
+        0.98,
+        0.89,
+        -1.77,
+        5.82
+      ],
+      "label_source": "const compAnual = [...] in chartCompAnual",
+      "provenance": "real"
+    },
+    "coicopAnual": {
+      "values": [
+        5.16,
+        8.12,
+        2.7,
+        2.82,
+        2.87,
+        5.21,
+        1.44,
+        0.04,
+        3.98,
+        6.03,
+        7.22,
+        3.23,
+        5.53
+      ],
+      "label_source": "const coicopA = [...] in chartCOICOP",
+      "provenance": "real"
+    }
+  },
+  "temporal_index": [
+    "Ene-25",
+    "Feb-25",
+    "Mar-25",
+    "Abr-25",
+    "May-25",
+    "Jun-25",
+    "Jul-25",
+    "Ago-25",
+    "Sep-25",
+    "Oct-25",
+    "Nov-25",
+    "Dic-25",
+    "Ene-26",
+    "Feb-26"
+  ],
+  "html_tables": {
+    "vivienda_master": {
+      "headers": [
+        "componente",
+        "var_men_2024",
+        "var_men_2025",
+        "var_men_2026",
+        "var_anual_2024",
+        "var_anual_2025",
+        "var_anual_2026",
+        "incid_men_2026",
+        "incid_anual_2026"
+      ],
+      "rows": [
+        [
+          "INPC General",
+          0.09,
+          0.28,
+          0.5,
+          4.4,
+          3.77,
+          4.02,
+          0.501,
+          4.023
+        ],
+        [
+          "Servicios",
+          0.61,
+          0.55,
+          0.52,
+          5.3,
+          4.64,
+          4.45,
+          0.207,
+          1.755
+        ],
+        [
+          "Vivienda (Servicios)",
+          0.44,
+          0.33,
+          0.32,
+          3.73,
+          3.75,
+          3.44,
+          0.058,
+          0.62
+        ],
+        [
+          "Educación (colegiaturas)",
+          0.59,
+          0.74,
+          0.76,
+          6.39,
+          5.73,
+          6.04,
+          0.02,
+          0.157
+        ],
+        [
+          "Otros servicios",
+          0.75,
+          0.74,
+          0.68,
+          6.36,
+          5.42,
+          5.2,
+          0.129,
+          0.978
+        ],
+        [
+          "Energéticos & tarifas gov.",
+          2.12,
+          0.41,
+          0.02,
+          2.75,
+          3.57,
+          0.89,
+          0.002,
+          0.116
+        ],
+        [
+          "Energéticos",
+          2.81,
+          0.29,
+          -0.33,
+          2.28,
+          3.74,
+          -1.77,
+          -0.027,
+          -0.151
+        ],
+        [
+          "Tarifas autorizadas gobierno",
+          0.56,
+          0.64,
+          0.62,
+          3.87,
+          4.1,
+          5.82,
+          0.029,
+          0.267
+        ]
+      ]
+    },
+    "ciudades_alto": {
+      "headers": [
+        "ciudad",
+        "var_pct_mensual"
+      ],
+      "rows": [
+        [
+          "Veracruz, Ver.",
+          1.04
+        ],
+        [
+          "Atlacomulco, Méx.",
+          0.92
+        ],
+        [
+          "Izúcar de Matamoros, Pue.",
+          0.84
+        ],
+        [
+          "Chetumal, Q. Roo",
+          0.83
+        ],
+        [
+          "Tlaxcala, Tlax.",
+          0.79
+        ],
+        [
+          "Puebla, Pue.",
+          0.78
+        ],
+        [
+          "Jacona, Mich.",
+          0.72
+        ],
+        [
+          "Campeche, Camp.",
+          0.71
+        ],
+        [
+          "Pachuca, Hgo.",
+          0.69
+        ],
+        [
+          "Tepic, Nay.",
+          0.66
+        ]
+      ]
+    },
+    "ciudades_bajo": {
+      "headers": [
+        "ciudad",
+        "var_pct_mensual"
+      ],
+      "rows": [
+        [
+          "Matamoros, Tamps.",
+          -0.04
+        ],
+        [
+          "Cd. Jiménez, Chih.",
+          -0.02
+        ],
+        [
+          "Oaxaca, Oax.",
+          0.11
+        ],
+        [
+          "Tijuana, B.C.",
+          0.12
+        ],
+        [
+          "Tapachula, Chis.",
+          0.18
+        ],
+        [
+          "Acapulco, Gro.",
+          0.19
+        ],
+        [
+          "Córdoba, Ver.",
+          0.28
+        ],
+        [
+          "Monterrey, N.L.",
+          0.29
+        ],
+        [
+          "La Paz, B.C.S.",
+          0.29
+        ],
+        [
+          "Tampico, Tamps.",
+          0.3
+        ]
+      ]
+    },
+    "estados_alto": {
+      "headers": [
+        "entidad",
+        "var_pct_mensual",
+        "desv_vs_prom"
+      ],
+      "rows": [
+        [
+          "Veracruz",
+          0.8,
+          0.3
+        ],
+        [
+          "Tlaxcala",
+          0.79,
+          0.29
+        ],
+        [
+          "Puebla",
+          0.79,
+          0.29
+        ],
+        [
+          "Campeche",
+          0.71,
+          0.21
+        ],
+        [
+          "Quintana Roo",
+          0.68,
+          0.18
+        ]
+      ]
+    },
+    "estados_bajo": {
+      "headers": [
+        "entidad",
+        "var_pct_mensual",
+        "desv_vs_prom"
+      ],
+      "rows": [
+        [
+          "Tamaulipas",
+          0.12,
+          -0.38
+        ],
+        [
+          "Oaxaca",
+          0.21,
+          -0.29
+        ],
+        [
+          "Baja California",
+          0.24,
+          -0.26
+        ],
+        [
+          "Nuevo León",
+          0.29,
+          -0.21
+        ],
+        [
+          "Baja California Sur",
+          0.29,
+          -0.21
+        ]
+      ]
+    },
+    "productos_alza": {
+      "headers": [
+        "producto",
+        "var_pct_mensual",
+        "incidencia_pp",
+        "categoria"
+      ],
+      "rows": [
+        [
+          "Jitomate",
+          22.51,
+          0.115,
+          "Agropecuario"
+        ],
+        [
+          "Papa y otros tubérculos",
+          20.86,
+          0.048,
+          "Agropecuario"
+        ],
+        [
+          "Loncherías, fondas y taquerías",
+          0.8,
+          0.043,
+          "Servicio"
+        ],
+        [
+          "Vivienda propia",
+          0.28,
+          0.039,
+          "Vivienda"
+        ],
+        [
+          "Tomate verde",
+          18.89,
+          0.034,
+          "Agropecuario"
+        ],
+        [
+          "Limón",
+          25.97,
+          0.026,
+          "Agropecuario"
+        ],
+        [
+          "Plátanos",
+          10.79,
+          0.022,
+          "Agropecuario"
+        ],
+        [
+          "Otros alimentos cocinados",
+          0.86,
+          0.019,
+          "Servicio"
+        ],
+        [
+          "Cigarrillos",
+          2.27,
+          0.017,
+          "Mercancía"
+        ],
+        [
+          "Restaurantes y similares",
+          0.53,
+          0.016,
+          "Servicio"
+        ]
+      ]
+    },
+    "productos_baja": {
+      "headers": [
+        "producto",
+        "var_pct_mensual",
+        "incidencia_pp",
+        "categoria"
+      ],
+      "rows": [
+        [
+          "Gas doméstico LP",
+          -1.84,
+          -0.025,
+          "Energético"
+        ],
+        [
+          "Huevo",
+          -2.63,
+          -0.024,
+          "Pecuario"
+        ],
+        [
+          "Pollo",
+          -1.29,
+          -0.022,
+          "Pecuario"
+        ],
+        [
+          "Cebolla",
+          -8.4,
+          -0.017,
+          "Agropecuario"
+        ],
+        [
+          "Carne de cerdo",
+          -1.38,
+          -0.013,
+          "Pecuario"
+        ],
+        [
+          "Desodorantes personales",
+          -1.41,
+          -0.007,
+          "Mercancía"
+        ],
+        [
+          "Gasolina bajo octanaje",
+          -0.15,
+          -0.007,
+          "Energético"
+        ],
+        [
+          "Chile serrano",
+          -6.76,
+          -0.007,
+          "Agropecuario"
+        ],
+        [
+          "Frijol",
+          -1.81,
+          -0.006,
+          "Agropecuario"
+        ],
+        [
+          "Calabacita",
+          -4.7,
+          -0.006,
+          "Agropecuario"
+        ]
+      ]
+    },
+    "proyecciones": {
+      "headers": [
+        "mes_2026",
+        "optimista",
+        "base",
+        "adverso",
+        "vivienda_base"
+      ],
+      "rows": [
+        [
+          "Marzo",
+          3.85,
+          3.98,
+          4.15,
+          3.4
+        ],
+        [
+          "Abril",
+          3.75,
+          3.92,
+          4.18,
+          3.38
+        ],
+        [
+          "Mayo",
+          3.68,
+          3.88,
+          4.22,
+          3.35
+        ],
+        [
+          "Junio",
+          3.6,
+          3.85,
+          4.25,
+          3.32
+        ],
+        [
+          "Julio",
+          3.55,
+          3.9,
+          4.3,
+          3.3
+        ],
+        [
+          "Agosto",
+          3.5,
+          3.88,
+          4.28,
+          3.28
+        ],
+        [
+          "Septiembre",
+          3.45,
+          3.85,
+          4.32,
+          3.26
+        ],
+        [
+          "Octubre",
+          3.4,
+          3.82,
+          4.35,
+          3.24
+        ],
+        [
+          "Noviembre",
+          3.35,
+          4.2,
+          4.55,
+          3.22
+        ],
+        [
+          "Diciembre",
+          3.3,
+          4.35,
+          4.7,
+          3.2
+        ]
+      ]
+    },
+    "metodologia": {
+      "headers": [
+        "parametro",
+        "especificacion"
+      ],
+      "rows": [
+        [
+          "Periodo base",
+          "2da quincena julio 2018 = 100"
+        ],
+        [
+          "Canasta",
+          "~123,000 artículos / 292 genéricos"
+        ],
+        [
+          "Ponderación",
+          "ENIGH Estacional 2022"
+        ],
+        [
+          "Muestreo puntos de venta",
+          "235 probabilístico + 57 no probabilístico"
+        ],
+        [
+          "Cobertura geográfica",
+          "55 áreas / 32 entidades"
+        ],
+        [
+          "Fórmula índices elementales",
+          "Jevons (media geométrica)"
+        ],
+        [
+          "Fórmula índices superiores",
+          "Laspeyres encadenado"
+        ],
+        [
+          "Frecuencia",
+          "Quincenal y mensual"
+        ],
+        [
+          "Publicación",
+          "Días 10 y 25 de cada mes (DOF)"
+        ],
+        [
+          "Certificación",
+          "ISO 9001:2015 · MBC/01484/SGC"
+        ]
+      ]
+    }
+  },
+  "kpi_data": {
+    "inpc_mensual": {
+      "value": 0.5,
+      "unit": "%",
+      "direction": "up",
+      "comparator": "vs 0.28% feb 2025"
+    },
+    "inpc_anual": {
+      "value": 4.02,
+      "unit": "%",
+      "direction": "up",
+      "comparator": "vs 3.77% feb 2025"
+    },
+    "subyacente_anual": {
+      "value": 4.5,
+      "unit": "%",
+      "direction": "up",
+      "comparator": "vs 3.65% feb 2025"
+    },
+    "vivienda_anual": {
+      "value": 3.44,
+      "unit": "%",
+      "direction": "up",
+      "comparator": "Incidencia 0.620 pp"
+    },
+    "alimentos_anual": {
+      "value": 6.2,
+      "unit": "%",
+      "direction": "up",
+      "comparator": "Alim. procesados & bebidas"
+    },
+    "energeticos_anual": {
+      "value": -1.77,
+      "unit": "%",
+      "direction": "down",
+      "comparator": "Gas LP -1.84% mensual"
+    }
+  },
+  "gaps_and_flags": [],
+  "raw_tables_found": 8,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 9
+}

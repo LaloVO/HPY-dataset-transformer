@@ -1,0 +1,944 @@
+{
+  "source_file": "Publicidad-Inmobiliaria-Mexico-2024-Homepty.html",
+  "persisted_path": "/data/incoming/Publicidad-Inmobiliaria-Mexico-2024-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "adSpend_CDMX_mxn_m": {
+      "values": [
+        180,
+        210,
+        195,
+        205,
+        145,
+        82,
+        118,
+        155,
+        168,
+        195,
+        215,
+        230,
+        248,
+        265,
+        258,
+        278,
+        292,
+        318,
+        305,
+        328,
+        345,
+        372,
+        388,
+        410
+      ],
+      "label_source": "JS const D.adByCity.CDMX",
+      "provenance": "real"
+    },
+    "adSpend_GDL_mxn_m": {
+      "values": [
+        85,
+        98,
+        92,
+        96,
+        68,
+        38,
+        55,
+        72,
+        78,
+        92,
+        102,
+        110,
+        118,
+        128,
+        122,
+        135,
+        142,
+        158,
+        148,
+        165,
+        172,
+        188,
+        195,
+        210
+      ],
+      "label_source": "JS const D.adByCity.GDL",
+      "provenance": "real"
+    },
+    "adSpend_MTY_mxn_m": {
+      "values": [
+        110,
+        128,
+        118,
+        125,
+        88,
+        52,
+        78,
+        98,
+        105,
+        125,
+        138,
+        148,
+        162,
+        178,
+        168,
+        185,
+        195,
+        215,
+        202,
+        228,
+        242,
+        265,
+        278,
+        295
+      ],
+      "label_source": "JS const D.adByCity.MTY",
+      "provenance": "real"
+    },
+    "adSpend_QRO_mxn_m": {
+      "values": [
+        42,
+        48,
+        45,
+        48,
+        35,
+        22,
+        32,
+        40,
+        45,
+        52,
+        58,
+        65,
+        72,
+        82,
+        78,
+        88,
+        95,
+        108,
+        102,
+        115,
+        125,
+        138,
+        145,
+        158
+      ],
+      "label_source": "JS const D.adByCity.QRO",
+      "provenance": "real"
+    },
+    "adSpend_CUN_mxn_m": {
+      "values": [
+        65,
+        85,
+        92,
+        78,
+        25,
+        15,
+        28,
+        45,
+        55,
+        72,
+        82,
+        75,
+        88,
+        102,
+        112,
+        108,
+        118,
+        135,
+        145,
+        132,
+        148,
+        168,
+        178,
+        165
+      ],
+      "label_source": "JS const D.adByCity.CUN",
+      "provenance": "real"
+    },
+    "adSpend_MID_mxn_m": {
+      "values": [
+        28,
+        32,
+        30,
+        31,
+        24,
+        14,
+        20,
+        26,
+        29,
+        34,
+        38,
+        42,
+        48,
+        54,
+        50,
+        56,
+        60,
+        68,
+        64,
+        72,
+        78,
+        86,
+        90,
+        98
+      ],
+      "label_source": "JS const D.adByCity.MID",
+      "provenance": "real"
+    },
+    "investment_CDMX_mxn_m": {
+      "values": [
+        1245
+      ],
+      "label_source": "JS const D.investment[0]",
+      "provenance": "real"
+    },
+    "roi_CDMX_pct": {
+      "values": [
+        175
+      ],
+      "label_source": "JS const D.roi[0]",
+      "provenance": "real"
+    },
+    "investment_GDL_mxn_m": {
+      "values": [
+        485
+      ],
+      "label_source": "JS const D.investment[1]",
+      "provenance": "real"
+    },
+    "roi_GDL_pct": {
+      "values": [
+        188
+      ],
+      "label_source": "JS const D.roi[1]",
+      "provenance": "real"
+    },
+    "investment_MTY_mxn_m": {
+      "values": [
+        628
+      ],
+      "label_source": "JS const D.investment[2]",
+      "provenance": "real"
+    },
+    "roi_MTY_pct": {
+      "values": [
+        195
+      ],
+      "label_source": "JS const D.roi[2]",
+      "provenance": "real"
+    },
+    "investment_PUE_mxn_m": {
+      "values": [
+        195
+      ],
+      "label_source": "JS const D.investment[3]",
+      "provenance": "real"
+    },
+    "roi_PUE_pct": {
+      "values": [
+        168
+      ],
+      "label_source": "JS const D.roi[3]",
+      "provenance": "real"
+    },
+    "investment_QRO_mxn_m": {
+      "values": [
+        215
+      ],
+      "label_source": "JS const D.investment[4]",
+      "provenance": "real"
+    },
+    "roi_QRO_pct": {
+      "values": [
+        212
+      ],
+      "label_source": "JS const D.roi[4]",
+      "provenance": "real"
+    },
+    "investment_CUN_mxn_m": {
+      "values": [
+        248
+      ],
+      "label_source": "JS const D.investment[5]",
+      "provenance": "real"
+    },
+    "roi_CUN_pct": {
+      "values": [
+        205
+      ],
+      "label_source": "JS const D.roi[5]",
+      "provenance": "real"
+    },
+    "investment_TIJ_mxn_m": {
+      "values": [
+        168
+      ],
+      "label_source": "JS const D.investment[6]",
+      "provenance": "real"
+    },
+    "roi_TIJ_pct": {
+      "values": [
+        158
+      ],
+      "label_source": "JS const D.roi[6]",
+      "provenance": "real"
+    },
+    "investment_MID_mxn_m": {
+      "values": [
+        145
+      ],
+      "label_source": "JS const D.investment[7]",
+      "provenance": "real"
+    },
+    "roi_MID_pct": {
+      "values": [
+        198
+      ],
+      "label_source": "JS const D.roi[7]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Res_Alto_pct": {
+      "values": [
+        195
+      ],
+      "label_source": "JS const D.roiHeatmap[0][0]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Res_Medio_pct": {
+      "values": [
+        258
+      ],
+      "label_source": "JS const D.roiHeatmap[0][1]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Int_Social_pct": {
+      "values": [
+        328
+      ],
+      "label_source": "JS const D.roiHeatmap[0][2]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Comercial_pct": {
+      "values": [
+        155
+      ],
+      "label_source": "JS const D.roiHeatmap[0][3]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Oficinas_pct": {
+      "values": [
+        108
+      ],
+      "label_source": "JS const D.roiHeatmap[0][4]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Industrial_pct": {
+      "values": [
+        85
+      ],
+      "label_source": "JS const D.roiHeatmap[0][5]",
+      "provenance": "real"
+    },
+    "roi_CDMX_Turístico_pct": {
+      "values": [
+        168
+      ],
+      "label_source": "JS const D.roiHeatmap[0][6]",
+      "provenance": "real"
+    },
+    "roi_GDL_Res_Alto_pct": {
+      "values": [
+        172
+      ],
+      "label_source": "JS const D.roiHeatmap[1][0]",
+      "provenance": "real"
+    },
+    "roi_GDL_Res_Medio_pct": {
+      "values": [
+        235
+      ],
+      "label_source": "JS const D.roiHeatmap[1][1]",
+      "provenance": "real"
+    },
+    "roi_GDL_Int_Social_pct": {
+      "values": [
+        298
+      ],
+      "label_source": "JS const D.roiHeatmap[1][2]",
+      "provenance": "real"
+    },
+    "roi_GDL_Comercial_pct": {
+      "values": [
+        142
+      ],
+      "label_source": "JS const D.roiHeatmap[1][3]",
+      "provenance": "real"
+    },
+    "roi_GDL_Oficinas_pct": {
+      "values": [
+        95
+      ],
+      "label_source": "JS const D.roiHeatmap[1][4]",
+      "provenance": "real"
+    },
+    "roi_GDL_Industrial_pct": {
+      "values": [
+        78
+      ],
+      "label_source": "JS const D.roiHeatmap[1][5]",
+      "provenance": "real"
+    },
+    "roi_GDL_Turístico_pct": {
+      "values": [
+        145
+      ],
+      "label_source": "JS const D.roiHeatmap[1][6]",
+      "provenance": "real"
+    },
+    "roi_MTY_Res_Alto_pct": {
+      "values": [
+        185
+      ],
+      "label_source": "JS const D.roiHeatmap[2][0]",
+      "provenance": "real"
+    },
+    "roi_MTY_Res_Medio_pct": {
+      "values": [
+        248
+      ],
+      "label_source": "JS const D.roiHeatmap[2][1]",
+      "provenance": "real"
+    },
+    "roi_MTY_Int_Social_pct": {
+      "values": [
+        315
+      ],
+      "label_source": "JS const D.roiHeatmap[2][2]",
+      "provenance": "real"
+    },
+    "roi_MTY_Comercial_pct": {
+      "values": [
+        162
+      ],
+      "label_source": "JS const D.roiHeatmap[2][3]",
+      "provenance": "real"
+    },
+    "roi_MTY_Oficinas_pct": {
+      "values": [
+        112
+      ],
+      "label_source": "JS const D.roiHeatmap[2][4]",
+      "provenance": "real"
+    },
+    "roi_MTY_Industrial_pct": {
+      "values": [
+        92
+      ],
+      "label_source": "JS const D.roiHeatmap[2][5]",
+      "provenance": "real"
+    },
+    "roi_MTY_Turístico_pct": {
+      "values": [
+        132
+      ],
+      "label_source": "JS const D.roiHeatmap[2][6]",
+      "provenance": "real"
+    },
+    "roi_PUE_Res_Alto_pct": {
+      "values": [
+        148
+      ],
+      "label_source": "JS const D.roiHeatmap[3][0]",
+      "provenance": "real"
+    },
+    "roi_PUE_Res_Medio_pct": {
+      "values": [
+        218
+      ],
+      "label_source": "JS const D.roiHeatmap[3][1]",
+      "provenance": "real"
+    },
+    "roi_PUE_Int_Social_pct": {
+      "values": [
+        285
+      ],
+      "label_source": "JS const D.roiHeatmap[3][2]",
+      "provenance": "real"
+    },
+    "roi_PUE_Comercial_pct": {
+      "values": [
+        128
+      ],
+      "label_source": "JS const D.roiHeatmap[3][3]",
+      "provenance": "real"
+    },
+    "roi_PUE_Oficinas_pct": {
+      "values": [
+        82
+      ],
+      "label_source": "JS const D.roiHeatmap[3][4]",
+      "provenance": "real"
+    },
+    "roi_PUE_Industrial_pct": {
+      "values": [
+        68
+      ],
+      "label_source": "JS const D.roiHeatmap[3][5]",
+      "provenance": "real"
+    },
+    "roi_PUE_Turístico_pct": {
+      "values": [
+        125
+      ],
+      "label_source": "JS const D.roiHeatmap[3][6]",
+      "provenance": "real"
+    },
+    "roi_QRO_Res_Alto_pct": {
+      "values": [
+        165
+      ],
+      "label_source": "JS const D.roiHeatmap[4][0]",
+      "provenance": "real"
+    },
+    "roi_QRO_Res_Medio_pct": {
+      "values": [
+        242
+      ],
+      "label_source": "JS const D.roiHeatmap[4][1]",
+      "provenance": "real"
+    },
+    "roi_QRO_Int_Social_pct": {
+      "values": [
+        342
+      ],
+      "label_source": "JS const D.roiHeatmap[4][2]",
+      "provenance": "real"
+    },
+    "roi_QRO_Comercial_pct": {
+      "values": [
+        138
+      ],
+      "label_source": "JS const D.roiHeatmap[4][3]",
+      "provenance": "real"
+    },
+    "roi_QRO_Oficinas_pct": {
+      "values": [
+        88
+      ],
+      "label_source": "JS const D.roiHeatmap[4][4]",
+      "provenance": "real"
+    },
+    "roi_QRO_Industrial_pct": {
+      "values": [
+        75
+      ],
+      "label_source": "JS const D.roiHeatmap[4][5]",
+      "provenance": "real"
+    },
+    "roi_QRO_Turístico_pct": {
+      "values": [
+        118
+      ],
+      "label_source": "JS const D.roiHeatmap[4][6]",
+      "provenance": "real"
+    },
+    "roi_CUN_Res_Alto_pct": {
+      "values": [
+        178
+      ],
+      "label_source": "JS const D.roiHeatmap[5][0]",
+      "provenance": "real"
+    },
+    "roi_CUN_Res_Medio_pct": {
+      "values": [
+        225
+      ],
+      "label_source": "JS const D.roiHeatmap[5][1]",
+      "provenance": "real"
+    },
+    "roi_CUN_Int_Social_pct": {
+      "values": [
+        275
+      ],
+      "label_source": "JS const D.roiHeatmap[5][2]",
+      "provenance": "real"
+    },
+    "roi_CUN_Comercial_pct": {
+      "values": [
+        148
+      ],
+      "label_source": "JS const D.roiHeatmap[5][3]",
+      "provenance": "real"
+    },
+    "roi_CUN_Oficinas_pct": {
+      "values": [
+        102
+      ],
+      "label_source": "JS const D.roiHeatmap[5][4]",
+      "provenance": "real"
+    },
+    "roi_CUN_Industrial_pct": {
+      "values": [
+        72
+      ],
+      "label_source": "JS const D.roiHeatmap[5][5]",
+      "provenance": "real"
+    },
+    "roi_CUN_Turístico_pct": {
+      "values": [
+        285
+      ],
+      "label_source": "JS const D.roiHeatmap[5][6]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Res_Alto_pct": {
+      "values": [
+        142
+      ],
+      "label_source": "JS const D.roiHeatmap[6][0]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Res_Medio_pct": {
+      "values": [
+        205
+      ],
+      "label_source": "JS const D.roiHeatmap[6][1]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Int_Social_pct": {
+      "values": [
+        268
+      ],
+      "label_source": "JS const D.roiHeatmap[6][2]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Comercial_pct": {
+      "values": [
+        118
+      ],
+      "label_source": "JS const D.roiHeatmap[6][3]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Oficinas_pct": {
+      "values": [
+        75
+      ],
+      "label_source": "JS const D.roiHeatmap[6][4]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Industrial_pct": {
+      "values": [
+        62
+      ],
+      "label_source": "JS const D.roiHeatmap[6][5]",
+      "provenance": "real"
+    },
+    "roi_TIJ_Turístico_pct": {
+      "values": [
+        152
+      ],
+      "label_source": "JS const D.roiHeatmap[6][6]",
+      "provenance": "real"
+    },
+    "roi_MID_Res_Alto_pct": {
+      "values": [
+        158
+      ],
+      "label_source": "JS const D.roiHeatmap[7][0]",
+      "provenance": "real"
+    },
+    "roi_MID_Res_Medio_pct": {
+      "values": [
+        215
+      ],
+      "label_source": "JS const D.roiHeatmap[7][1]",
+      "provenance": "real"
+    },
+    "roi_MID_Int_Social_pct": {
+      "values": [
+        295
+      ],
+      "label_source": "JS const D.roiHeatmap[7][2]",
+      "provenance": "real"
+    },
+    "roi_MID_Comercial_pct": {
+      "values": [
+        132
+      ],
+      "label_source": "JS const D.roiHeatmap[7][3]",
+      "provenance": "real"
+    },
+    "roi_MID_Oficinas_pct": {
+      "values": [
+        85
+      ],
+      "label_source": "JS const D.roiHeatmap[7][4]",
+      "provenance": "real"
+    },
+    "roi_MID_Industrial_pct": {
+      "values": [
+        70
+      ],
+      "label_source": "JS const D.roiHeatmap[7][5]",
+      "provenance": "real"
+    },
+    "roi_MID_Turístico_pct": {
+      "values": [
+        225
+      ],
+      "label_source": "JS const D.roiHeatmap[7][6]",
+      "provenance": "real"
+    },
+    "channel_Digital_Social_pct": {
+      "values": [
+        38
+      ],
+      "label_source": "JS const D.channelVals[0]",
+      "provenance": "real"
+    },
+    "channel_SEM_SEO_pct": {
+      "values": [
+        22
+      ],
+      "label_source": "JS const D.channelVals[1]",
+      "provenance": "real"
+    },
+    "channel_OOH_pct": {
+      "values": [
+        18
+      ],
+      "label_source": "JS const D.channelVals[2]",
+      "provenance": "real"
+    },
+    "channel_TV_Video_pct": {
+      "values": [
+        12
+      ],
+      "label_source": "JS const D.channelVals[3]",
+      "provenance": "real"
+    },
+    "channel_Print_pct": {
+      "values": [
+        5
+      ],
+      "label_source": "JS const D.channelVals[4]",
+      "provenance": "real"
+    },
+    "channel_Radio_pct": {
+      "values": [
+        3
+      ],
+      "label_source": "JS const D.channelVals[5]",
+      "provenance": "real"
+    },
+    "channel_Otros_pct": {
+      "values": [
+        2
+      ],
+      "label_source": "JS const D.channelVals[6]",
+      "provenance": "real"
+    },
+    "kpi_inversion_total_mxn_m": {
+      "values": [
+        2375
+      ],
+      "label_source": "HTML KPI counter data-target=2375",
+      "provenance": "real"
+    },
+    "kpi_roi_promedio_pct": {
+      "values": [
+        187
+      ],
+      "label_source": "HTML KPI counter data-target=187",
+      "provenance": "real"
+    },
+    "kpi_cpl_medio_mxn": {
+      "values": [
+        5842
+      ],
+      "label_source": "HTML KPI counter data-target=5842",
+      "provenance": "real"
+    },
+    "kpi_leads_totales_k": {
+      "values": [
+        406
+      ],
+      "label_source": "HTML KPI counter data-target=406",
+      "provenance": "real"
+    },
+    "kpi_conversion_lead_to_sale_pct": {
+      "values": [
+        3.41
+      ],
+      "label_source": "HTML KPI counter data-target=341 data-decimal=2",
+      "provenance": "real"
+    },
+    "kpi_mejor_roi_pct": {
+      "values": [
+        342
+      ],
+      "label_source": "HTML text: 342% · Interés Social",
+      "provenance": "real"
+    },
+    "stat_lider_inversion_mxn_m": {
+      "values": [
+        1245
+      ],
+      "label_source": "HTML: CDMX · $1,245M",
+      "provenance": "real"
+    },
+    "stat_lider_roi_pct": {
+      "values": [
+        212
+      ],
+      "label_source": "HTML: QRO · 212%",
+      "provenance": "real"
+    },
+    "stat_mejor_cpl_mxn": {
+      "values": [
+        3200
+      ],
+      "label_source": "HTML: MID · $3,200",
+      "provenance": "real"
+    },
+    "stat_mayor_conversion_pct": {
+      "values": [
+        5.2
+      ],
+      "label_source": "HTML: QRO · 5.2%",
+      "provenance": "real"
+    },
+    "stat_mayor_precio_m2_mxn": {
+      "values": [
+        65000
+      ],
+      "label_source": "HTML: CUN · $65,000",
+      "provenance": "real"
+    },
+    "stat_mayor_volumen_txn_k": {
+      "values": [
+        18.2
+      ],
+      "label_source": "HTML: CDMX · 18.2K txn",
+      "provenance": "real"
+    },
+    "proj_optimista_2025_2027_mxn_m": {
+      "values": [
+        2725,
+        3112,
+        3742
+      ],
+      "label_source": "HTML: Chart.js projection bars (optimista)",
+      "provenance": "projected"
+    },
+    "proj_base_2025_2027_mxn_m": {
+      "values": [
+        2584,
+        2845,
+        3155
+      ],
+      "label_source": "HTML: Chart.js projection bars (base)",
+      "provenance": "projected"
+    },
+    "proj_pesimista_2025_2027_mxn_m": {
+      "values": [
+        2470,
+        2560,
+        2672
+      ],
+      "label_source": "HTML: Chart.js projection bars (pesimista)",
+      "provenance": "projected"
+    },
+    "model_r_squared": {
+      "values": [
+        0.9712
+      ],
+      "label_source": "HTML: R² = 0.9712",
+      "provenance": "projected"
+    },
+    "model_aic": {
+      "values": [
+        178.4
+      ],
+      "label_source": "HTML: AIC = 178.4",
+      "provenance": "projected"
+    },
+    "elasticity_inv_leads": {
+      "values": [
+        0.82
+      ],
+      "label_source": "HTML: +0.82 elasticity",
+      "provenance": "projected"
+    },
+    "elasticity_inv_cpl": {
+      "values": [
+        -0.31
+      ],
+      "label_source": "HTML: −0.31 elasticity",
+      "provenance": "projected"
+    },
+    "elasticity_precio_inv": {
+      "values": [
+        0.67
+      ],
+      "label_source": "HTML: +0.67 elasticity",
+      "provenance": "projected"
+    },
+    "elasticity_ctr_conv": {
+      "values": [
+        0.58
+      ],
+      "label_source": "HTML: +0.58 elasticity",
+      "provenance": "projected"
+    },
+    "digital_share_pre_covid_pct": {
+      "values": [
+        28
+      ],
+      "label_source": "HTML: participación digital del 28%",
+      "provenance": "real"
+    },
+    "digital_share_2024_pct": {
+      "values": [
+        60
+      ],
+      "label_source": "HTML: 60% del mix publicitario",
+      "provenance": "real"
+    },
+    "beta_dig_share": {
+      "values": [
+        3.82
+      ],
+      "label_source": "HTML: β₄=3.82, p<0.001",
+      "provenance": "projected"
+    }
+  },
+  "temporal_index": [
+    "2019-Q1",
+    "2019-Q2",
+    "2019-Q3",
+    "2019-Q4",
+    "2020-Q1",
+    "2020-Q2",
+    "2020-Q3",
+    "2020-Q4",
+    "2021-Q1",
+    "2021-Q2",
+    "2021-Q3",
+    "2021-Q4",
+    "2022-Q1",
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4",
+    "2023-Q1",
+    "2023-Q2",
+    "2023-Q3",
+    "2023-Q4",
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4"
+  ],
+  "gaps_and_flags": [],
+  "raw_tables_found": 1,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 1
+}

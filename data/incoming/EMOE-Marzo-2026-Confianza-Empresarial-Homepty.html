@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>EMOE — Indicadores de Confianza Empresarial | Homepty Intelligence</title>
+<style>
+  body { font-family: 'Inter', sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 20px; }
+  h1 { color: #38bdf8; }
+  h2 { color: #818cf8; margin-top: 30px; }
+  h3 { color: #a78bfa; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  th, td { border: 1px solid #334155; padding: 8px 12px; text-align: center; }
+  th { background: #1e293b; color: #38bdf8; }
+  td { background: #1e293b; }
+  .kpi { display: inline-block; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px 24px; margin: 6px; text-align: center; min-width: 160px; }
+  .kpi-value { font-size: 2em; font-weight: bold; color: #f87171; }
+  .kpi-label { font-size: 0.85em; color: #94a3b8; }
+  .kpi-delta { font-size: 0.9em; }
+  .negative { color: #f87171; }
+  .positive { color: #4ade80; }
+  .footer { margin-top: 40px; font-size: 0.8em; color: #64748b; }
+</style>
+</head>
+<body>
+
+<h1>EMOE — Indicadores de Confianza Empresarial</h1>
+<p>INEGI, Boletín 205/26 — Marzo 2026 | Homepty Intelligence</p>
+
+<h2>Indicadores Globales (KPI Strip)</h2>
+<div class="kpi">
+  <div class="kpi-label">IGOEC Global</div>
+  <div class="kpi-value">48.4</div>
+  <div class="kpi-delta negative">Δ mensual: -0.4</div>
+  <div class="kpi-label">13 meses consecutivos &lt; 50</div>
+</div>
+<div class="kpi">
+  <div class="kpi-label">Manufacturas</div>
+  <div class="kpi-value">47.8</div>
+  <div class="kpi-delta negative">Δ mensual: -0.5</div>
+  <div class="kpi-label">13 meses consecutivos &lt; 50</div>
+</div>
+<div class="kpi">
+  <div class="kpi-label">Construcción</div>
+  <div class="kpi-value">47.8</div>
+  <div class="kpi-delta positive">Δ mensual: +1.3</div>
+  <div class="kpi-label">19 meses consecutivos &lt; 50</div>
+</div>
+<div class="kpi">
+  <div class="kpi-label">Comercio</div>
+  <div class="kpi-value">48.8</div>
+  <div class="kpi-delta positive">Δ mensual: +0.1</div>
+  <div class="kpi-label">13 meses consecutivos &lt; 50</div>
+</div>
+<div class="kpi">
+  <div class="kpi-label">Servicios</div>
+  <div class="kpi-value">48.5</div>
+  <div class="kpi-delta negative">Δ mensual: -0.9</div>
+  <div class="kpi-label">6 meses consecutivos &lt; 50</div>
+</div>
+
+<h2>Serie Histórica IGOCE y Sectores (Ene-25 a Mar-26)</h2>
+<table>
+<thead>
+<tr><th>Mes</th><th>IGOEC Global</th><th>Manufacturas</th><th>Construcción</th><th>Comercio</th><th>Servicios</th></tr>
+</thead>
+<tbody>
+<tr><td>Ene-25</td><td>51.43</td><td>51.65</td><td>48.10</td><td>52.46</td><td>51.49</td></tr>
+<tr><td>Feb-25</td><td>50.06</td><td>50.29</td><td>46.77</td><td>50.56</td><td>50.37</td></tr>
+<tr><td>Mar-25</td><td>49.28</td><td>49.93</td><td>46.85</td><td>49.19</td><td>49.52</td></tr>
+<tr><td>Abr-25</td><td>48.61</td><td>48.33</td><td>46.68</td><td>47.26</td><td>49.82</td></tr>
+<tr><td>May-25</td><td>48.65</td><td>49.49</td><td>46.36</td><td>46.76</td><td>49.69</td></tr>
+<tr><td>Jun-25</td><td>48.62</td><td>49.22</td><td>47.48</td><td>47.55</td><td>49.12</td></tr>
+<tr><td>Jul-25</td><td>48.96</td><td>49.32</td><td>47.05</td><td>47.15</td><td>50.11</td></tr>
+<tr><td>Ago-25</td><td>49.32</td><td>49.28</td><td>46.20</td><td>48.50</td><td>50.38</td></tr>
+<tr><td>Sep-25</td><td>49.34</td><td>49.26</td><td>46.49</td><td>48.19</td><td>50.54</td></tr>
+<tr><td>Oct-25</td><td>48.54</td><td>48.98</td><td>45.85</td><td>47.87</td><td>49.23</td></tr>
+<tr><td>Nov-25</td><td>48.38</td><td>48.60</td><td>46.05</td><td>47.73</td><td>49.08</td></tr>
+<tr><td>Dic-25</td><td>48.21</td><td>48.52</td><td>45.06</td><td>47.73</td><td>48.96</td></tr>
+<tr><td>Ene-26</td><td>48.06</td><td>48.29</td><td>45.50</td><td>47.14</td><td>48.94</td></tr>
+<tr><td>Feb-26</td><td>48.75</td><td>48.22</td><td>46.53</td><td>48.71</td><td>49.47</td></tr>
+<tr><td>Mar-26</td><td>48.35</td><td>47.76</td><td>47.84</td><td>48.77</td><td>48.52</td></tr>
+</tbody>
+</table>
+
+<h2>"Momento adecuado para invertir" por sector (Ene-25 a Mar-26)</h2>
+<table>
+<thead>
+<tr><th>Mes</th><th>Manufacturas</th><th>Construcción</th><th>Comercio</th><th>Servicios</th></tr>
+</thead>
+<tbody>
+<tr><td>Ene-25</td><td>36.5</td><td>23.2</td><td>30.5</td><td>31.0</td></tr>
+<tr><td>Feb-25</td><td>36.0</td><td>22.5</td><td>30.0</td><td>30.5</td></tr>
+<tr><td>Mar-25</td><td>38.0</td><td>21.0</td><td>29.5</td><td>30.8</td></tr>
+<tr><td>Abr-25</td><td>35.5</td><td>22.8</td><td>29.0</td><td>31.0</td></tr>
+<tr><td>May-25</td><td>36.0</td><td>23.1</td><td>28.5</td><td>31.5</td></tr>
+<tr><td>Jun-25</td><td>35.8</td><td>24.5</td><td>29.0</td><td>32.0</td></tr>
+<tr><td>Jul-25</td><td>35.5</td><td>24.0</td><td>29.5</td><td>32.5</td></tr>
+<tr><td>Ago-25</td><td>35.2</td><td>23.0</td><td>30.0</td><td>32.0</td></tr>
+<tr><td>Sep-25</td><td>35.0</td><td>23.5</td><td>29.8</td><td>31.5</td></tr>
+<tr><td>Oct-25</td><td>34.8</td><td>22.0</td><td>29.5</td><td>31.0</td></tr>
+<tr><td>Nov-25</td><td>34.5</td><td>22.8</td><td>29.8</td><td>31.5</td></tr>
+<tr><td>Dic-25</td><td>34.2</td><td>21.5</td><td>30.0</td><td>32.5</td></tr>
+<tr><td>Ene-26</td><td>34.8</td><td>23.2</td><td>31.3</td><td>33.6</td></tr>
+<tr><td>Feb-26</td><td>34.7</td><td>23.2</td><td>31.3</td><td>33.6</td></tr>
+<tr><td>Mar-26</td><td>34.0</td><td>25.9</td><td>29.6</td><td>34.1</td></tr>
+</tbody>
+</table>
+
+<h2>Componentes ICE por Sector — Marzo 2026</h2>
+
+<h3>Manufacturas (ICE: 47.8)</h3>
+<table>
+<thead><tr><th>Componente</th><th>Valor</th><th>Δ mensual</th><th>Δ anual</th><th>Meses consec. &lt; 50</th></tr></thead>
+<tbody>
+<tr><td>a) Momento adecuado para invertir</td><td>34.0</td><td>-0.7</td><td>-4.0</td><td>152</td></tr>
+<tr><td>b) Sit. económica presente país</td><td>47.9</td><td>-0.2</td><td>-1.0</td><td>15</td></tr>
+<tr><td>c) Sit. económica futura país</td><td>51.5</td><td>-0.6</td><td>-1.4</td><td>67</td></tr>
+<tr><td>d) Sit. económica presente empresa</td><td>50.3</td><td>-0.2</td><td>-2.4</td><td>3</td></tr>
+<tr><td>e) Sit. económica futura empresa</td><td>55.5</td><td>-0.3</td><td>-2.0</td><td>267</td></tr>
+</tbody>
+</table>
+
+<h3>Construcción (ICE: 47.8)</h3>
+<table>
+<thead><tr><th>Componente</th><th>Valor</th><th>Δ mensual</th><th>Δ anual</th><th>Meses consec. &lt; 50</th></tr></thead>
+<tbody>
+<tr><td>a) Momento adecuado para invertir</td><td>25.9</td><td>+2.7</td><td>+4.9</td><td>178</td></tr>
+<tr><td>b) Sit. económica presente país</td><td>46.8</td><td>+1.2</td><td>+1.7</td><td>24</td></tr>
+<tr><td>c) Sit. económica futura país</td><td>54.1</td><td>+0.7</td><td>-0.6</td><td>70</td></tr>
+<tr><td>d) Sit. económica presente empresa</td><td>50.3</td><td>+0.5</td><td>-1.4</td><td>1</td></tr>
+<tr><td>e) Sit. económica futura empresa</td><td>61.5</td><td>+0.9</td><td>+0.4</td><td>178</td></tr>
+</tbody>
+</table>
+
+<h3>Comercio (ICE: 48.8)</h3>
+<table>
+<thead><tr><th>Componente</th><th>Valor</th><th>Δ mensual</th><th>Δ anual</th><th>Meses consec. &lt; 50</th></tr></thead>
+<tbody>
+<tr><td>a) Momento adecuado para invertir</td><td>29.6</td><td>-1.7</td><td>+0.1</td><td>83</td></tr>
+<tr><td>b) Sit. económica presente país</td><td>47.3</td><td>0.0</td><td>-0.6</td><td>14</td></tr>
+<tr><td>c) Sit. económica futura país</td><td>55.6</td><td>+1.8</td><td>+0.8</td><td>110</td></tr>
+<tr><td>d) Sit. económica presente empresa</td><td>51.9</td><td>-0.7</td><td>-0.9</td><td>61</td></tr>
+<tr><td>e) Sit. económica futura empresa</td><td>59.4</td><td>+0.8</td><td>-1.4</td><td>178</td></tr>
+</tbody>
+</table>
+
+<h3>Servicios Privados No Financieros (ICE: 48.5)</h3>
+<table>
+<thead><tr><th>Componente</th><th>Valor</th><th>Δ mensual</th><th>Δ anual</th><th>Meses consec. &lt; 50</th></tr></thead>
+<tbody>
+<tr><td>a) Momento adecuado para invertir</td><td>34.1</td><td>+0.5</td><td>+3.3</td><td>26</td></tr>
+<tr><td>b) Sit. económica presente país</td><td>46.5</td><td>-1.3</td><td>-2.0</td><td>14</td></tr>
+<tr><td>c) Sit. económica futura país</td><td>53.8</td><td>-1.3</td><td>-0.8</td><td>38</td></tr>
+<tr><td>d) Sit. económica presente empresa</td><td>50.6</td><td>-1.6</td><td>-2.9</td><td>37</td></tr>
+<tr><td>e) Sit. económica futura empresa</td><td>57.6</td><td>-1.0</td><td>-2.6</td><td>38</td></tr>
+</tbody>
+</table>
+
+<h2>Dominios de Manufactura (Mar-25 vs Mar-26)</h2>
+<table>
+<thead><tr><th>Dominio</th><th>Mar 2025</th><th>Mar 2026</th></tr></thead>
+<tbody>
+<tr><td>Alimentos</td><td>53.0</td><td>51.3</td></tr>
+<tr><td>Petroquímica</td><td>50.7</td><td>48.3</td></tr>
+<tr><td>Minerales no metálicos</td><td>49.6</td><td>47.9</td></tr>
+<tr><td>Electrónica</td><td>49.4</td><td>48.5</td></tr>
+<tr><td>Transporte</td><td>49.9</td><td>47.7</td></tr>
+<tr><td>Productos metálicos</td><td>51.1</td><td>47.2</td></tr>
+<tr><td>Textiles</td><td>43.7</td><td>41.2</td></tr>
+</tbody>
+</table>
+
+<h2>Dominios de Comercio y Servicios (Mar-25 vs Mar-26)</h2>
+<table>
+<thead><tr><th>Dominio</th><th>Mar 2025</th><th>Mar 2026</th></tr></thead>
+<tbody>
+<tr><td>Comercio mayoreo</td><td>47.5</td><td>47.4</td></tr>
+<tr><td>Comercio menudeo</td><td>51.1</td><td>50.3</td></tr>
+<tr><td>Transporte/Almacenamiento</td><td>48.4</td><td>47.1</td></tr>
+<tr><td>Medios</td><td>48.1</td><td>47.8</td></tr>
+<tr><td>Servicios profesionales</td><td>49.4</td><td>49.0</td></tr>
+<tr><td>Alojamiento</td><td>51.8</td><td>50.6</td></tr>
+<tr><td>Otros servicios</td><td>51.7</td><td>49.7</td></tr>
+</tbody>
+</table>
+
+<h2>Mapa de calor: Variación anual por componente y sector (Mar-26 vs Mar-25)</h2>
+<table>
+<thead><tr><th>Sector</th><th>Invertir</th><th>Pres. país</th><th>Fut. país</th><th>Pres. empresa</th><th>Fut. empresa</th></tr></thead>
+<tbody>
+<tr><td>Manufacturas</td><td>-4.0</td><td>-1.0</td><td>-1.4</td><td>-2.4</td><td>-2.0</td></tr>
+<tr><td>Construcción</td><td>+4.9</td><td>+1.7</td><td>-0.6</td><td>-1.4</td><td>+0.4</td></tr>
+<tr><td>Comercio</td><td>+0.1</td><td>-0.6</td><td>+0.8</td><td>-0.9</td><td>-1.4</td></tr>
+<tr><td>Servicios</td><td>+3.3</td><td>-2.0</td><td>-0.8</td><td>-2.9</td><td>-2.6</td></tr>
+</tbody>
+</table>
+
+<h2>Deltas Mensuales (Mar 2026)</h2>
+<table>
+<thead><tr><th>Indicador</th><th>Δ mensual</th></tr></thead>
+<tbody>
+<tr><td>IGOEC</td><td>-0.40</td></tr>
+<tr><td>Manufacturas</td><td>-0.46</td></tr>
+<tr><td>Construcción</td><td>+1.31</td></tr>
+<tr><td>Comercio</td><td>+0.06</td></tr>
+<tr><td>Servicios</td><td>-0.94</td></tr>
+</tbody>
+</table>
+
+<h2>Deltas Anuales (Mar 2026 vs Mar 2025)</h2>
+<table>
+<thead><tr><th>Indicador</th><th>Δ anual</th></tr></thead>
+<tbody>
+<tr><td>IGOEC</td><td>-0.93</td></tr>
+<tr><td>Manufacturas</td><td>-2.18</td></tr>
+<tr><td>Construcción</td><td>+0.99</td></tr>
+<tr><td>Comercio</td><td>-0.42</td></tr>
+<tr><td>Servicios</td><td>-1.00</td></tr>
+</tbody>
+</table>
+
+<h2>Meses consecutivos bajo 50 pts (a Mar 2026)</h2>
+<table>
+<thead><tr><th>Indicador</th><th>Meses</th></tr></thead>
+<tbody>
+<tr><td>IGOEC</td><td>13</td></tr>
+<tr><td>Manufacturas</td><td>13</td></tr>
+<tr><td>Construcción</td><td>19</td></tr>
+<tr><td>Comercio</td><td>13</td></tr>
+<tr><td>Servicios</td><td>6</td></tr>
+</tbody>
+</table>
+
+<h2>Escenarios de Recuperación</h2>
+<table>
+<thead><tr><th>Sector</th><th>Nivel Mar-26</th><th>Distancia a 50</th><th>Ritmo requerido/mes</th><th>Escenario optimista</th><th>Escenario base</th></tr></thead>
+<tbody>
+<tr><td>IGOEC Global</td><td>48.4</td><td>-1.6</td><td>+0.27</td><td>Sep 2026</td><td>Q1 2027</td></tr>
+<tr><td>Manufacturas</td><td>47.8</td><td>-2.2</td><td>+0.37</td><td>Nov 2026</td><td>Q2 2027</td></tr>
+<tr><td>Construcción</td><td>47.8</td><td>-2.2</td><td>+0.37</td><td>Nov 2026</td><td>Q2 2027</td></tr>
+<tr><td>Comercio</td><td>48.8</td><td>-1.2</td><td>+0.20</td><td>Ago 2026</td><td>Dic 2026</td></tr>
+<tr><td>Servicios</td><td>48.5</td><td>-1.5</td><td>+0.25</td><td>Sep 2026</td><td>Q1 2027</td></tr>
+</tbody>
+</table>
+
+<h2>Eventos Relevantes (Mar 2025 - Mar 2026)</h2>
+<table>
+<thead><tr><th>Fecha</th><th>Evento</th></tr></thead>
+<tbody>
+<tr><td>Mar 2025</td><td>IGOEC cae bajo 50 pts por primera vez desde 2022</td></tr>
+<tr><td>Abr-May 2025</td><td>Debate sobre reformas constitucionales y judicial</td></tr>
+<tr><td>Jul 2025</td><td>Banxico mantiene tasa en 10.0%; expectativas de recortes</td></tr>
+<tr><td>Oct 2025</td><td>Revisión T-MEC: incertidumbre comercial con EE.UU.</td></tr>
+<tr><td>Ene 2026</td><td>IGOEC en 48.0 pts — mínimo desde dic 2022</td></tr>
+<tr><td>Feb 2026</td><td>Banxico inicia ciclo de recortes hacia 7%</td></tr>
+<tr><td>Mar 2026</td><td>Aranceles EE.UU. y tensiones comerciales</td></tr>
+</tbody>
+</table>
+
+<h2>Brecha Presente-Futuro (Mar 2026)</h2>
+<table>
+<thead><tr><th>Sector</th><th>Fut. empresa</th><th>Pres. empresa</th><th>Invertir</th></tr></thead>
+<tbody>
+<tr><td>Manufacturas</td><td>55.5</td><td>50.3</td><td>34.0</td></tr>
+<tr><td>Construcción</td><td>61.5</td><td>50.3</td><td>25.9</td></tr>
+<tr><td>Comercio</td><td>59.4</td><td>51.9</td><td>29.6</td></tr>
+<tr><td>Servicios</td><td>57.6</td><td>50.6</td><td>34.1</td></tr>
+</tbody>
+</table>
+
+<div class="footer">
+<p>Fuente: INEGI, Boletín 205/26. Procesado por Homepty Intelligence.</p>
+</div>
+
+</body>
+</html>

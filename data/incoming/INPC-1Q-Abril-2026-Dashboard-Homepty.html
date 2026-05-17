@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>INPC 1Q Abril 2026 Dashboard - Homepty Research</title>
+<style>body{font-family:'Segoe UI',Arial,sans-serif;margin:0;padding:0;background:#0d1117;color:#c9d1d9}</style>
+</head>
+<body>
+<h1>INPC 1Q Abril 2026 - Homepty Research</h1>
+<p>Author: Dr. Leonardo González Tejeda, CIO Homepty</p>
+<p>Source: INEGI Boletín - INPC primera quincena de abril 2026</p>
+
+<!-- KPI Cards -->
+<div id="kpi-inpc-anual">4.53</div>
+<div id="kpi-inpc-quincenal">0.11</div>
+<div id="kpi-inpc-nivel">145.805</div>
+<div id="kpi-sub-anual">4.27</div>
+<div id="kpi-sub-quincenal">0.18</div>
+<div id="kpi-nosub-anual">5.41</div>
+<div id="kpi-nosub-quincenal">-0.13</div>
+<div id="kpi-cccm-anual">4.73</div>
+<div id="kpi-vivienda-anual">3.54</div>
+<div id="kpi-fyv-anual">23.03</div>
+<div id="kpi-energeticos-quincenal">-2.51</div>
+
+<!-- Surprise vs Consensus -->
+<script>
+const surpriseData = [
+  {"concepto":"INPC anual","obs":4.53,"exp":4.48,"delta":5},
+  {"concepto":"Subyacente anual","obs":4.27,"exp":4.18,"delta":9},
+  {"concepto":"INPC quincenal","obs":0.11,"exp":0.06,"delta":5},
+  {"concepto":"Subyacente quincenal","obs":0.18,"exp":0.15,"delta":3}
+];
+</script>
+
+<!-- Historical Annual 1Q abril -->
+<script>
+const histYears = [2017,2018,2019,2020,2021,2022,2023,2024,2025,2026];
+const INPC_a = [5.62,4.69,4.41,2.08,6.05,7.72,6.24,4.63,3.96,4.53];
+const Subyacente_a = [4.72,3.71,3.87,3.50,4.14,7.22,7.75,4.39,3.90,4.27];
+const NoSubyacente_a = [8.04,7.54,6.08,-2.27,12.34,9.38,0.33,5.38,3.95,5.41];
+</script>
+
+<!-- Historical Quincenal 1Q abril -->
+<script>
+const INPC_q = [-0.15,-0.35,-0.03,-0.72,0.06,0.16,-0.16,0.09,0.12,0.11];
+const Sub_q = [0.26,0.07,0.40,0.20,0.18,0.44,0.18,0.16,0.34,0.18];
+const NoSub_q = [-1.38,-1.53,-1.32,-3.56,-0.28,-0.66,-1.22,-0.12,-0.59,-0.13];
+</script>
+
+<!-- Quincenal Series 2025-2026 -->
+<script>
+const quinc24_labels = ['1Q Abr 25','2Q Abr 25','1Q May 25','2Q May 25','1Q Jun 25','2Q Jun 25','1Q Jul 25','2Q Jul 25','1Q Ago 25','2Q Ago 25','1Q Sep 25','2Q Sep 25','1Q Oct 25','2Q Oct 25','1Q Nov 25','2Q Nov 25','1Q Dic 25','2Q Dic 25','1Q Ene 26','2Q Ene 26','1Q Feb 26','2Q Feb 26','1Q Mar 26','2Q Mar 26','1Q Abr 26'];
+const quinc24_INPC = [0.124901,0.195004,0.087295,0.191596,0.104177,0.161805,0.150869,0.070347,-0.021302,0.095170,0.175259,0.021958,0.280429,0.141941,0.466120,0.244964,0.166644,-0.020971,0.306935,0.170772,0.245632,0.338044,0.619159,0.135445,0.110000];
+const quinc24_Sub = [0.338529,0.126749,0.158619,0.146019,0.220997,0.199144,0.149575,0.113954,0.093212,0.137112,0.217602,0.088216,0.177371,0.127737,0.038610,0.169541,0.305382,0.035011,0.432983,0.300327,0.222996,0.171581,0.223171,0.150416,0.180000];
+const quinc24_NoSub = [-0.587641,0.422885,-0.152091,0.346151,-0.289390,0.033740,0.156024,-0.078074,-0.410801,-0.047763,0.030083,-0.205705,0.636012,0.188977,1.931816,0.498439,-0.298337,-0.209726,-0.120613,-0.267167,0.321250,0.907399,1.960426,0.085904,-0.130000];
+</script>
+
+<!-- Cuadro 1: Variación e incidencia INPC y componentes -->
+<script>
+const cuadro1 = [
+  {"concepto":"INPC","q24":0.09,"q25":0.12,"q26":0.11,"a26":4.53,"inc_q26":0.112,"inc_a26":4.532},
+  {"concepto":"Subyacente","q24":0.16,"q25":0.34,"q26":0.18,"a26":4.27,"inc_q26":0.140,"inc_a26":3.298},
+  {"concepto":"Mercancías","q24":0.24,"q25":0.47,"q26":0.25,"a26":4.10,"inc_q26":0.093,"inc_a26":1.544},
+  {"concepto":"Alimentos, beb., tabaco","q24":0.22,"q25":0.33,"q26":0.11,"a26":5.41,"inc_q26":0.019,"inc_a26":0.942},
+  {"concepto":"Mercancías no alim.","q24":0.26,"q25":0.60,"q26":0.38,"a26":2.97,"inc_q26":0.075,"inc_a26":0.602},
+  {"concepto":"Servicios","q24":0.07,"q25":0.21,"q26":0.12,"a26":4.44,"inc_q26":0.047,"inc_a26":1.754},
+  {"concepto":"Vivienda","q24":0.16,"q25":0.17,"q26":0.18,"a26":3.54,"inc_q26":0.032,"inc_a26":0.639},
+  {"concepto":"Educación","q24":0.00,"q25":0.00,"q26":0.00,"a26":5.96,"inc_q26":0.000,"inc_a26":0.155},
+  {"concepto":"Otros servicios","q24":0.01,"q25":0.28,"q26":0.08,"a26":5.09,"inc_q26":0.015,"inc_a26":0.961},
+  {"concepto":"No Subyacente","q24":-0.12,"q25":-0.59,"q26":-0.13,"a26":5.41,"inc_q26":-0.029,"inc_a26":1.234},
+  {"concepto":"Agropecuarios","q24":1.68,"q25":0.60,"q26":1.38,"a26":8.68,"inc_q26":0.142,"inc_a26":0.872},
+  {"concepto":"Frutas y verduras","q24":3.38,"q25":1.45,"q26":4.29,"a26":23.03,"inc_q26":0.194,"inc_a26":0.923},
+  {"concepto":"Pecuarios","q24":0.19,"q25":0.05,"q26":-0.90,"a26":-0.84,"inc_q26":-0.052,"inc_a26":-0.051},
+  {"concepto":"Energéticos y tarifas","q24":-1.66,"q25":-1.50,"q26":-1.34,"a26":2.83,"inc_q26":-0.171,"inc_a26":0.362},
+  {"concepto":"Energéticos","q24":-2.45,"q25":-2.45,"q26":-2.51,"a26":0.80,"inc_q26":-0.204,"inc_a26":0.066},
+  {"concepto":"Tarifas gobierno","q24":0.19,"q25":0.24,"q26":0.70,"a26":6.45,"inc_q26":0.033,"inc_a26":0.296}
+];
+</script>
+
+<!-- Top Alza -->
+<script>
+const topAlza = [
+  {"producto":"Jitomate","var_pct":24.37,"inc_pp":0.205},
+  {"producto":"Chile serrano","var_pct":21.94,"inc_pp":0.026},
+  {"producto":"Autobús urbano","var_pct":3.34,"inc_pp":0.025},
+  {"producto":"Vivienda propia","var_pct":0.17,"inc_pp":0.023},
+  {"producto":"Papa y otros tubérculos","var_pct":6.92,"inc_pp":0.022},
+  {"producto":"Otros chiles frescos","var_pct":16.89,"inc_pp":0.017},
+  {"producto":"Loncherías, fondas, taquerías","var_pct":0.28,"inc_pp":0.015},
+  {"producto":"Gasolina alto octanaje","var_pct":2.97,"inc_pp":0.015},
+  {"producto":"Chile poblano","var_pct":22.63,"inc_pp":0.014},
+  {"producto":"Cebolla","var_pct":7.43,"inc_pp":0.013}
+];
+</script>
+
+<!-- Top Baja -->
+<script>
+const topBaja = [
+  {"producto":"Electricidad (temp. cálida)","var_pct":-14.00,"inc_pp":-0.231},
+  {"producto":"Tomate verde","var_pct":-26.86,"inc_pp":-0.065},
+  {"producto":"Transporte aéreo","var_pct":-11.65,"inc_pp":-0.031},
+  {"producto":"Pollo","var_pct":-1.77,"inc_pp":-0.030},
+  {"producto":"Huevo","var_pct":-2.59,"inc_pp":-0.022},
+  {"producto":"Calabacita","var_pct":-14.92,"inc_pp":-0.020},
+  {"producto":"Plátanos","var_pct":-7.19,"inc_pp":-0.016},
+  {"producto":"Limón","var_pct":-8.12,"inc_pp":-0.012},
+  {"producto":"Servicios turísticos en paquete","var_pct":-2.42,"inc_pp":-0.005},
+  {"producto":"Vino de mesa","var_pct":-1.39,"inc_pp":-0.004}
+];
+</script>
+
+<!-- AR(1) persistence -->
+<script>
+const ar1_adf = -2.18;
+const ar1_p = 0.22;
+const ar1_kpss = 0.61;
+const ar1_kpss_p = 0.05;
+</script>
+
+<!-- FX pass-through regression -->
+<script>
+const fx_beta = 0.142;
+const fx_model = {"eq":"Δmerc,t = 0.089 + 0.142·ΔEt + 0.376·πmerc,t-1 + 0.021·Δpbrent,t","beta_fx":0.142};
+</script>
+
+<!-- Vivienda Section -->
+<div id="viv-anual">3.54</div>
+<div id="viv-phi-cdmx-formal">12.80</div>
+<div id="viv-brecha-phi-inpc">9.26</div>
+<div id="viv-rho-sar">0.887</div>
+
+<!-- Vivienda HP trend/cycle -->
+<script>
+const vivObs = [3.66,3.68,3.70,3.71,3.71,3.70,3.68,3.65,3.62,3.60,3.58,3.56,3.55,3.55,3.56,3.57,3.57,3.56,3.55,3.54,3.53,3.53,3.53,3.54,3.54];
+const vivTrend = [3.66,3.67,3.69,3.70,3.70,3.69,3.67,3.65,3.63,3.61,3.59,3.57,3.56,3.56,3.56,3.56,3.56,3.55,3.55,3.54,3.54,3.54,3.54,3.54,3.54];
+// vivCycle = vivObs - vivTrend (residuals)
+</script>
+
+<!-- Gap Propia vs Renta -->
+<script>
+const gapCities = ['CDMX','Guadalajara','Monterrey','Puebla','Tijuana','León','Juárez','Querétaro','Mérida','Toluca'];
+const gapPropia = [3.8,3.5,3.7,3.3,4.2,3.4,4.1,3.6,3.2,3.5];
+const gapRenta = [5.2,4.8,5.4,4.5,6.0,4.6,5.8,5.0,4.4,4.9];
+</script>
+
+<!-- Hypergraph Convergence -->
+<script>
+const hyperYears = [2022,2023,2024,2025,2026];
+const hyperINPC_viv = [4.1,4.3,3.73,3.66,3.54];
+const hyperPhi = [13.2,13.0,12.9,12.85,12.80];
+const hyperBrecha = [9.1,8.7,9.17,9.19,9.26];
+</script>
+
+<!-- Brecha núcleo vs no núcleo -->
+<script>
+const brechaSub = [3.90,3.92,3.94,3.98,4.02,4.05,4.08,4.10,4.12,4.15,4.18,4.20,4.21,4.22,4.20,4.18,4.17,4.16,4.18,4.20,4.22,4.24,4.25,4.26,4.27];
+const brechaNoSub = [3.95,4.10,4.30,4.40,4.50,4.55,4.60,4.50,4.45,4.55,4.65,4.80,4.95,5.00,5.20,5.30,5.35,5.28,5.20,5.22,5.28,5.35,5.38,5.40,5.41];
+</script>
+
+<!-- FX Vivienda -->
+<script>
+const fxVivTypes = ['Fronterizas','Interior','Altiplano','Turísticas'];
+const fxVivBeta = [0.089,0.031,0.042,0.058];
+</script>
+
+<!-- CUCR by decile -->
+<script>
+const cucrDeciles = ['D1','D2','D3','D4','D5','D6','D7','D8','D9','D10'];
+const cucrPct = [54.3,46.1,40.2,35.8,32.1,28.7,25.4,22.8,20.5,18.9];
+const cucrElasticity = 0.98;
+</script>
+
+<!-- 46 Cities Ranking -->
+<script>
+const citiesRank = [
+  {"city":"Córdoba, Ver.","q":0.67,"cluster":"AL"},
+  {"city":"Durango, Dgo.","q":0.58,"cluster":"AL"},
+  {"city":"Acapulco, Gro.","q":0.55,"cluster":"CI"},
+  {"city":"Izúcar Matamoros, Pue.","q":0.52,"cluster":"AL"},
+  {"city":"Guadalajara, Jal.","q":0.51,"cluster":"AL"},
+  {"city":"Cd. Jiménez, Chih.","q":0.51,"cluster":"AL"},
+  {"city":"Zacatecas, Zac.","q":0.51,"cluster":"AL"},
+  {"city":"Chihuahua, Chih.","q":0.50,"cluster":"AL"},
+  {"city":"Oaxaca, Oax.","q":0.46,"cluster":"AL"},
+  {"city":"Tepatitlán, Jal.","q":0.45,"cluster":"AL"},
+  {"city":"Chetumal, Q. Roo","q":-0.54,"cluster":"CI"},
+  {"city":"Campeche, Camp.","q":-0.63,"cluster":"CI"},
+  {"city":"Mérida, Yuc.","q":-0.63,"cluster":"CI"},
+  {"city":"Cancún, Q. Roo","q":-0.68,"cluster":"CI"},
+  {"city":"Coatzacoalcos, Ver.","q":-0.71,"cluster":"CI"},
+  {"city":"Torreón, Coah.","q":-0.73,"cluster":"CI"},
+  {"city":"Monclova, Coah.","q":-0.74,"cluster":"CI"},
+  {"city":"Tampico, Tamps.","q":-0.80,"cluster":"CI"},
+  {"city":"Villahermosa, Tab.","q":-1.67,"cluster":"CI"},
+  {"city":"Cd. Acuña, Coah.","q":-1.91,"cluster":"CI"}
+];
+</script>
+
+<!-- City leaders -->
+<script>
+const cityLeaders = [
+  {"city":"CDMX","rho":0.94,"rol":"líder"},
+  {"city":"Monterrey","rho":0.91,"rol":"líder"},
+  {"city":"Guadalajara","rho":0.89,"rol":"líder"},
+  {"city":"Puebla","rho":0.82,"rol":"síncrona"},
+  {"city":"Querétaro","rho":0.78,"rol":"síncrona"},
+  {"city":"Tijuana","rho":0.63,"rol":"rezagada·FX"},
+  {"city":"Mérida","rho":0.52,"rol":"rezagada·cálida"},
+  {"city":"Los Cabos","rho":0.41,"rol":"idiosincrática"}
+];
+</script>
+
+<!-- Finalidades del consumo -->
+<script>
+const finalidades = [
+  {"nombre":"Alim. y beb. no alc.","q":0.75,"a":6.68},
+  {"nombre":"Beb. alc., tabaco","q":-0.07,"a":7.95},
+  {"nombre":"Ropa y calzado","q":0.11,"a":2.67},
+  {"nombre":"Vivienda, agua, elec., gas","q":-0.90,"a":3.10},
+  {"nombre":"Mobiliario y equipo","q":0.37,"a":2.82},
+  {"nombre":"Salud","q":0.33,"a":5.20},
+  {"nombre":"Transporte","q":0.32,"a":2.98},
+  {"nombre":"Información y com.","q":0.22,"a":-0.47},
+  {"nombre":"Recreación","q":0.17,"a":3.77},
+  {"nombre":"Educación","q":0.00,"a":5.94},
+  {"nombre":"Restaurantes","q":0.16,"a":6.97},
+  {"nombre":"Seguros y financ.","q":0.10,"a":5.19},
+  {"nombre":"Cuidado personal","q":0.46,"a":5.04}
+];
+</script>
+
+<!-- Distributivo - Inflación por decil -->
+<script>
+const decilInflacion = [5.08,4.92,4.78,4.65,4.56,4.48,4.39,4.25,4.10,3.91];
+</script>
+
+<!-- Brecha D1-D10 evolution -->
+<script>
+const brechaYears = [2022,2023,2024,2025,2026];
+const brechaD1_D10 = [1.45,1.28,0.98,0.82,1.17];
+</script>
+
+<!-- IPCCCM vs INPC comparison -->
+<script>
+const ipcccmTable = [
+  {"indicador":"INPC general","quinc":0.11,"anual":4.53,"delta_inpc":"—"},
+  {"indicador":"IPCCCM (canasta mínima)","quinc":0.22,"anual":4.73,"delta_inpc":"+20 pb"},
+  {"indicador":"INPC D1 reponderado","quinc":0.19,"anual":5.08,"delta_inpc":"+55 pb"},
+  {"indicador":"INPC D5 reponderado","quinc":0.12,"anual":4.56,"delta_inpc":"+3 pb"},
+  {"indicador":"INPC D10 reponderado","quinc":0.05,"anual":3.91,"delta_inpc":"-62 pb"},
+  {"indicador":"Brecha D1-D10","quinc":0.14,"anual":1.17,"delta_inpc":"regresivo"}
+];
+</script>
+
+<!-- Decile gap decomposition -->
+<script>
+const decompCategories = ['Alimentos','Vivienda','Transporte','Restaurantes','Salud','Educación','Recreación','Otros'];
+const decompContributions = [0.68,-0.05,-0.21,0.34,0.12,0.21,-0.05,0.13];
+</script>
+
+<!-- Sigma convergence -->
+<script>
+const sigmaYears = [2020,2021,2022,2023,2024,2025,2026];
+const sigmaValues = [1.52,1.68,1.82,1.58,1.42,1.32,1.48];
+</script>
+
+<!-- Cluster typologies -->
+<script>
+const clusterTypo = [
+  {"id":"CI","name":"Cálido-interior subsidiado","cities":"Mérida, Villahermosa, Cancún, Campeche, Chetumal, Acuña, Monclova, Tampico"},
+  {"id":"AL","name":"Altiplano-bajío","cities":"CDMX, Guadalajara, Monterrey, León, Querétaro, Aguascalientes"},
+  {"id":"FS","name":"Fronterizas sensibles FX","cities":"Tijuana, Ciudad Juárez, Mexicali, Matamoros, Nuevo Laredo"},
+  {"id":"TS","name":"Turísticas-servicios","cities":"Los Cabos, Puerto Vallarta, La Paz, Tapachula"}
+];
+</script>
+
+<!-- Projections -->
+<script>
+const projCentral12m = 4.13;
+const projIC80 = [3.52,4.74];
+const projSigma = 0.48;
+const projModels = [
+  {"name":"SARIMA(1,1,1)(1,0,1)_12","mse":0.089},
+  {"name":"VAR(2)","mse":0.103},
+  {"name":"State-space","mse":0.078},
+  {"name":"Combinación","mse":0.071}
+];
+const projRandomWalk = 0.142;
+const projEncuestaBanxico = 0.086;
+</script>
+
+<!-- Nowcasting MIDAS -->
+<script>
+const nowcastIndicators = [
+  {"indicador":"CRE precio gasolina magna semanal","lectura":"+0.8%","signo":"+"},
+  {"indicador":"Google Trends canasta filtrada","lectura":"z=+0.4","signo":"+"},
+  {"indicador":"INPP etapa intermedia","lectura":"+0.3%","signo":"+"},
+  {"indicador":"CFE tarifa cálida expansión","lectura":"−","signo":"−"},
+  {"indicador":"Homepty Sentinel v2 housing alerts","lectura":"2 alzas/1 baja","signo":"+ (leve)"}
+];
+const nowcastCentral = 0.09;
+const nowcastIC = [0.02,0.16];
+</script>
+
+<!-- Diccionario de series -->
+<script>
+const diccionario = [
+  {"serie":"INPC general","codigo":"628194","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"Subyacente","codigo":"628195","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"Mercancías","codigo":"628196","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"Servicios","codigo":"628197","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"Vivienda","codigo":"628198","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"No Subyacente","codigo":"628199","frec":"Quinc.","fuente":"INEGI BIE"},
+  {"serie":"TC FIX","codigo":"SF43718","frec":"Diaria","fuente":"Banxico SIE"},
+  {"serie":"TIIE 28","codigo":"SF60648","frec":"Diaria","fuente":"Banxico SIE"},
+  {"serie":"Expectativas analistas","codigo":"SR16734","frec":"Mensual","fuente":"Banxico SIE"},
+  {"serie":"SHF IPV","codigo":"—","frec":"Trim.","fuente":"SHF Open Data"},
+  {"serie":"INFONAVIT orig.","codigo":"—","frec":"Trim.","fuente":"INFONAVIT"},
+  {"serie":"IGAE","codigo":"736181","frec":"Mensual","fuente":"INEGI BIE"},
+  {"serie":"Canasta Cons. Mínimo","codigo":"—","frec":"Quinc.","fuente":"INEGI/CONEVAL"}
+];
+</script>
+
+<!-- Macro context -->
+<script>
+const macroContext = {"fed_funds":"3.75-4.00%","ecb_depo":"2.00%","brent":"~73 USD/bbl","tc_fix":"19.15 MXN/USD (apreciado 2.4% vs 2025)","ipca_brasil":"3.70% a/a","ipc_chile":"3.80%"};
+</script>
+
+<!-- Vivienda full bridge -->
+<script>
+const vivBridgeYears = [2020,2021,2022,2023,2024,2025,2026];
+const vivBridgeINPC = [3.1,3.5,4.1,4.3,3.73,3.66,3.54];
+const vivBridgePhi = [13.8,13.5,13.2,13.0,12.9,12.85,12.80];
+const vivBridgeRho = [0.79,0.81,0.84,0.86,0.87,0.88,0.887];
+</script>
+
+<!-- SAR model results -->
+<div id="sar-model">π_viv,i = 0.887·W·π_viv,i + Xβ + ε ; Moran's I residuals = 0.041 (p=0.18)</div>
+
+<!-- FX Pass-through test -->
+<div id="fx-test">Fronterizas β=0.089, Interior β=0.031, F(1,44)=6.82, p=0.012</div>
+
+<!-- AR(1) rolling coefficients -->
+<script>
+const ar1Rolling = [0.62,0.65,0.68,0.71,0.72,0.74,0.76,0.77,0.78,0.78,0.79,0.80,0.81,0.82,0.83,0.82,0.81,0.80,0.81,0.82,0.83,0.84,0.85,0.86];
+const ar1IC95 = 0.08;
+</script>
+
+<!-- FX pass-through rolling -->
+<script>
+// starts at 0.19, decays to 0.142 (current)
+const fxptRolling = [0.190,0.185,0.180,0.175,0.170,0.165,0.160,0.156,0.152,0.149,0.148,0.146,0.145,0.144,0.143,0.142,0.142,0.142,0.142,0.142,0.142,0.142,0.142,0.142];
+const fxptIC68 = 0.04;
+</script>
+
+<!-- IRF VAR -->
+<script>
+const irfHorizons = [0,1,2,3,4,5,6,7,8,9,10,11,12];
+const irfFx = [0,0.04,0.09,0.13,0.15,0.16,0.15,0.13,0.10,0.08,0.06,0.04,0.03];
+const irfIC68 = 0.04;
+</script>
+
+<!-- Scenario elasticities -->
+<script>
+const scenarioElasticities = {"delta_tc_inflation_pp":0.15,"banxico_rate_pb_inflation":-0.008,"shock_energetico_sigma_pp":0.60,"shock_agropecuario_sigma_pp":0.35,"brecha_producto_pp":0.40};
+</script>
+
+<!-- Projection base central -->
+<div id="proj-base">central 4.13%, σ=0.48; Banxico techo: 4%, piso: 2%; fan chart IC50/80/95</div>
+
+<!-- Moran's I scatter data -->
+<script>
+const moranX = [1.2,0.8,-0.3,-1.1,0.4,-0.5,1.8,-0.8,0.2,-1.6,0.9,-0.4,1.3,-0.7,0.5,-1.2,0.7,-0.9,1.5,-0.3];
+const moranRho = 0.887;
+</script>
+
+<!-- Sigma convergence cities -->
+<script>
+const sigmaCitiesYears = [2020,2021,2022,2023,2024,2025,2026];
+const sigmaCitiesValues = [1.52,1.68,1.82,1.58,1.42,1.32,1.48];
+</script>
+
+</body>
+</html>

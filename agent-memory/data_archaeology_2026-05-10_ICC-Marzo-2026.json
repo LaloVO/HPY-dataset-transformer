@@ -1,0 +1,627 @@
+{
+  "source_file": "ICC-Mexico-Observatorio-Confianza-Consumidor-Marzo-2026-Homepty.html",
+  "persisted_path": "/data/incoming/ICC-Mexico-Observatorio-Confianza-Consumidor-Marzo-2026-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "icc": {
+      "values": [
+        46.12,
+        45.54,
+        46.62,
+        45.52,
+        45.89,
+        46.52,
+        46.2,
+        45.77,
+        44.05,
+        44.61,
+        44.08,
+        44.4,
+        44.13
+      ],
+      "label_source": "ICC Desestacionalizado",
+      "provenance": "real",
+      "current_value": 44.13,
+      "delta_mensual": -0.27,
+      "delta_anual": -1.99
+    },
+    "hogar_act": {
+      "values": [
+        51.51,
+        51.26,
+        52.05,
+        51.66,
+        51.75,
+        51.68,
+        51.87,
+        52.12,
+        51.07,
+        51.24,
+        50.33,
+        50.77,
+        50.97
+      ],
+      "label_source": "Situación Económica Hogar Actual",
+      "provenance": "real",
+      "current_value": 50.97,
+      "delta_mensual": 0.2,
+      "delta_anual": -0.54
+    },
+    "hogar_exp": {
+      "values": [
+        57.26,
+        57.07,
+        57.54,
+        57.81,
+        57.62,
+        58.41,
+        58.33,
+        58.26,
+        57.22,
+        57.26,
+        56.66,
+        56.26,
+        56.72
+      ],
+      "label_source": "Expectativa Económica Hogar 12m",
+      "provenance": "real",
+      "current_value": 56.72,
+      "delta_mensual": 0.46,
+      "delta_anual": -0.54
+    },
+    "pais_act": {
+      "values": [
+        42.15,
+        41.58,
+        42.02,
+        40.77,
+        40.79,
+        41.28,
+        40.96,
+        40.52,
+        37.83,
+        39.34,
+        38.85,
+        39.98,
+        38.83
+      ],
+      "label_source": "Situación Económica País Actual",
+      "provenance": "real",
+      "current_value": 38.83,
+      "delta_mensual": -1.15,
+      "delta_anual": -3.32
+    },
+    "pais_exp": {
+      "values": [
+        48.59,
+        47.66,
+        48.85,
+        47.88,
+        47.38,
+        48.23,
+        47.22,
+        46.37,
+        43.64,
+        44.53,
+        44.14,
+        45.09,
+        45.07
+      ],
+      "label_source": "Expectativa Económica País 12m",
+      "provenance": "real",
+      "current_value": 45.07,
+      "delta_mensual": -0.02,
+      "delta_anual": -3.52
+    },
+    "durables": {
+      "values": [
+        31.15,
+        30.05,
+        32.12,
+        29.47,
+        32.02,
+        33.39,
+        32.14,
+        31.5,
+        30.64,
+        30.79,
+        30.4,
+        30.34,
+        29.13
+      ],
+      "label_source": "Compra Bienes Durables",
+      "provenance": "real",
+      "current_value": 29.13,
+      "delta_mensual": -1.21,
+      "delta_anual": -2.02
+    },
+    "eco_pers_curr": {
+      "values": [
+        49.87,
+        49.79,
+        50.4,
+        49.56,
+        49.94,
+        49.81,
+        50.31,
+        50.33,
+        49.75,
+        49.77,
+        48.92,
+        49.14,
+        48.96
+      ],
+      "label_source": "Situación Económica Personal Actual",
+      "provenance": "real",
+      "current_value": 48.96,
+      "delta_mensual": -0.18,
+      "delta_anual": -0.91
+    },
+    "eco_pers_fut": {
+      "values": [
+        56.71,
+        56.39,
+        56.75,
+        56.48,
+        56.6,
+        57.18,
+        58.13,
+        56.83,
+        55.58,
+        55.55,
+        55.16,
+        55.55,
+        55.82
+      ],
+      "label_source": "Situación Económica Personal Futura",
+      "provenance": "real",
+      "current_value": 55.82,
+      "delta_mensual": 0.27,
+      "delta_anual": -0.89
+    },
+    "compra_ropa": {
+      "values": [
+        43.18,
+        42.85,
+        44.9,
+        42.36,
+        45.31,
+        44.55,
+        44.32,
+        43.65,
+        43.43,
+        43.18,
+        42.68,
+        41.85,
+        42.11
+      ],
+      "label_source": "Compra Ropa/Alimentos",
+      "provenance": "real",
+      "current_value": 42.11,
+      "delta_mensual": 0.26,
+      "delta_anual": -1.07
+    },
+    "vacaciones": {
+      "values": [
+        38.59,
+        41.84,
+        41.76,
+        40.15,
+        41.77,
+        40.62,
+        39.04,
+        39.36,
+        38.21,
+        39.61,
+        38.39,
+        37.06,
+        38.78
+      ],
+      "label_source": "Posibilidad Vacaciones",
+      "provenance": "real",
+      "current_value": 38.78,
+      "delta_mensual": 1.72,
+      "delta_anual": 0.19
+    },
+    "ahorro_act": {
+      "values": [
+        41.83,
+        42.41,
+        42.61,
+        40.87,
+        40.66,
+        39.14,
+        39.05,
+        40.84,
+        37.98,
+        40.59,
+        38.94,
+        40.3,
+        39.74
+      ],
+      "label_source": "Ahorro Actual",
+      "provenance": "real",
+      "current_value": 39.74,
+      "delta_mensual": -0.56,
+      "delta_anual": -2.09
+    },
+    "ahorro_12m": {
+      "values": [
+        51.81,
+        52.03,
+        52.91,
+        52.06,
+        52.76,
+        52.98,
+        52.85,
+        52.92,
+        51.98,
+        52.02,
+        50.95,
+        51.48,
+        51.22
+      ],
+      "label_source": "Condiciones Ahorro 12m",
+      "provenance": "real",
+      "current_value": 51.22,
+      "delta_mensual": -0.26,
+      "delta_anual": -0.59
+    },
+    "precios": {
+      "values": [
+        17.31,
+        16.79,
+        17.99,
+        16.83,
+        16.74,
+        17.26,
+        17.67,
+        17.41,
+        15.84,
+        15.8,
+        15.73,
+        16.45,
+        15.99
+      ],
+      "label_source": "Percepción Precios",
+      "provenance": "real",
+      "current_value": 15.99,
+      "delta_mensual": -0.46,
+      "delta_anual": -1.32
+    },
+    "empleo": {
+      "values": [
+        47.64,
+        47.74,
+        48.35,
+        47.2,
+        48.29,
+        47.58,
+        47.19,
+        47.47,
+        46.38,
+        47.76,
+        46.55,
+        47.05,
+        47.67
+      ],
+      "label_source": "Expectativa Empleo 12m",
+      "provenance": "real",
+      "current_value": 47.67,
+      "delta_mensual": 0.62,
+      "delta_anual": 0.03
+    },
+    "auto": {
+      "values": [
+        14.48,
+        14.89,
+        16.05,
+        13.56,
+        15.33,
+        15.57,
+        16.26,
+        15.27,
+        14.28,
+        14.6,
+        15.51,
+        15.15,
+        15.1
+      ],
+      "label_source": "Intención Compra Automóvil",
+      "provenance": "real",
+      "current_value": 15.1,
+      "delta_mensual": -0.05,
+      "delta_anual": 0.62
+    },
+    "vivienda": {
+      "values": [
+        19.44,
+        20.99,
+        19.81,
+        19.54,
+        20.2,
+        21.59,
+        20.01,
+        20.09,
+        18.55,
+        18.32,
+        19.34,
+        20.31,
+        20.28
+      ],
+      "label_source": "Intención Compra/Remodelación Vivienda",
+      "provenance": "real",
+      "current_value": 20.28,
+      "delta_mensual": -0.03,
+      "delta_anual": 0.84
+    },
+    "icc_projection": {
+      "values": [
+        43.4,
+        42.9,
+        42.5
+      ],
+      "label_source": "ICC Proyección ARIMA(2,1,1)",
+      "provenance": "projected",
+      "temporal_index": [
+        "2026-04",
+        "2026-05",
+        "2026-06"
+      ],
+      "current_value": null
+    },
+    "icc_projection_upper": {
+      "values": [
+        44.13,
+        44.2,
+        44.0,
+        43.8
+      ],
+      "label_source": "Banda superior 90% ICC",
+      "provenance": "projected"
+    },
+    "icc_projection_lower": {
+      "values": [
+        44.13,
+        42.6,
+        41.8,
+        41.2
+      ],
+      "label_source": "Banda inferior 90% ICC",
+      "provenance": "projected"
+    },
+    "scenario_optimista": {
+      "values": [
+        44.13,
+        44.8,
+        45.2,
+        45.6
+      ],
+      "label_source": "Escenario Optimista ICC",
+      "provenance": "projected"
+    },
+    "scenario_base": {
+      "values": [
+        44.13,
+        43.4,
+        42.9,
+        42.5
+      ],
+      "label_source": "Escenario Base ICC",
+      "provenance": "projected"
+    },
+    "scenario_adverso": {
+      "values": [
+        44.13,
+        42.2,
+        41.0,
+        39.8
+      ],
+      "label_source": "Escenario Adverso ICC",
+      "provenance": "projected"
+    },
+    "behavioral_metrics": {
+      "values": {
+        "loss_aversion_index": 2.3,
+        "hyperbolic_discount_beta": 0.78,
+        "anchoring_bias_vivienda": 20.3,
+        "gap_hogar_pais": 11.6
+      },
+      "label_source": "Métricas de economía conductual",
+      "provenance": "estimated"
+    },
+    "behavioral_matrix": {
+      "values": [
+        {
+          "componente": "Sit. economica hogar actual",
+          "nivel": 51.0,
+          "delta_mensual": 0.2,
+          "delta_anual": -0.5,
+          "sesgo_dominante": "Status quo",
+          "implicacion_vivienda": "Estabilidad != capacidad de compra"
+        },
+        {
+          "componente": "Expectativa hogar 12m",
+          "nivel": 56.7,
+          "delta_mensual": 0.5,
+          "delta_anual": -0.5,
+          "sesgo_dominante": "Optimism bias",
+          "implicacion_vivienda": "Sobreestimacion de capacidad futura"
+        },
+        {
+          "componente": "Sit. economica pais actual",
+          "nivel": 38.8,
+          "delta_mensual": -1.2,
+          "delta_anual": -3.3,
+          "sesgo_dominante": "Loss aversion",
+          "implicacion_vivienda": "Freno directo a inversion inmobiliaria"
+        },
+        {
+          "componente": "Expectativa pais 12m",
+          "nivel": 45.1,
+          "delta_mensual": 0.0,
+          "delta_anual": -3.5,
+          "sesgo_dominante": "Anchoring",
+          "implicacion_vivienda": "Ancla en deterioro sistemico"
+        },
+        {
+          "componente": "Compra bienes durables",
+          "nivel": 29.1,
+          "delta_mensual": -1.2,
+          "delta_anual": -2.0,
+          "sesgo_dominante": "Scarcity mindset",
+          "implicacion_vivienda": "Desplazamiento de gasto hacia supervivencia"
+        }
+      ],
+      "label_source": "Matriz de sesgos conductuales por componente ICC",
+      "provenance": "estimated"
+    },
+    "editorial_kpis": {
+      "values": [
+        {
+          "indicador": "ICC General",
+          "mar_2026": 44.1,
+          "delta_mensual": -0.3,
+          "delta_anual": -2.0,
+          "senal": "Contraccion moderada"
+        },
+        {
+          "indicador": "Durables (electrodomesticos)",
+          "mar_2026": 29.1,
+          "delta_mensual": -1.2,
+          "delta_anual": -2.0,
+          "senal": "Deterioro agudo"
+        },
+        {
+          "indicador": "Ahorro actual",
+          "mar_2026": 39.7,
+          "delta_mensual": -0.6,
+          "delta_anual": -2.1,
+          "senal": "Compresion severa"
+        },
+        {
+          "indicador": "Intencion vivienda",
+          "mar_2026": 20.3,
+          "delta_mensual": 0.0,
+          "delta_anual": 0.8,
+          "senal": "Resiliencia anomala"
+        },
+        {
+          "indicador": "Intencion automovil",
+          "mar_2026": 15.1,
+          "delta_mensual": 0.0,
+          "delta_anual": 0.6,
+          "senal": "Estabilidad"
+        },
+        {
+          "indicador": "Percepcion precios",
+          "mar_2026": 16.0,
+          "delta_mensual": -0.5,
+          "delta_anual": -1.3,
+          "senal": "Presion inflacionaria"
+        }
+      ],
+      "label_source": "Tabla editorial de indicadores clave Mar-2026",
+      "provenance": "real"
+    },
+    "projection_decomposition": {
+      "values": [
+        {
+          "componente": "Sit. hogar actual",
+          "mar_26": 51.0,
+          "abr_26": 50.6,
+          "may_26": 50.3,
+          "jun_26": 50.0,
+          "delta_acum": -1.0,
+          "driver": "Inercia salarial"
+        },
+        {
+          "componente": "Expectativa hogar",
+          "mar_26": 56.7,
+          "abr_26": 56.2,
+          "may_26": 55.8,
+          "jun_26": 55.5,
+          "delta_acum": -1.2,
+          "driver": "Incertidumbre fiscal"
+        },
+        {
+          "componente": "Sit. pais actual",
+          "mar_26": 38.8,
+          "abr_26": 37.8,
+          "may_26": 37.2,
+          "jun_26": 36.8,
+          "delta_acum": -2.0,
+          "driver": "Aranceles / T-MEC"
+        },
+        {
+          "componente": "Expectativa pais",
+          "mar_26": 45.1,
+          "abr_26": 44.4,
+          "may_26": 43.8,
+          "jun_26": 43.3,
+          "delta_acum": -1.8,
+          "driver": "Deterioro expectativas"
+        },
+        {
+          "componente": "Durables",
+          "mar_26": 29.1,
+          "abr_26": 28.4,
+          "may_26": 27.8,
+          "jun_26": 27.3,
+          "delta_acum": -1.8,
+          "driver": "Restriccion crediticia"
+        }
+      ],
+      "label_source": "Descomposición proyección ICC por componente",
+      "provenance": "projected"
+    },
+    "scenario_probabilities": {
+      "values": {
+        "base": 55,
+        "adverso": 30,
+        "optimista": 15
+      },
+      "label_source": "Probabilidad por escenario Jun-2026",
+      "provenance": "estimated"
+    },
+    "enco_metadata": {
+      "values": {
+        "cobertura_geografica": "32 ciudades principales de México",
+        "cobertura_temporal": "Continua desde abril de 2001",
+        "periodicidad": "Mensual (primeros 20 días de cada mes)",
+        "tamano_muestra": "2,336 viviendas/mes",
+        "esquema_muestreo": "Probabilístico, trietápico, estratificado, por conglomerados",
+        "panel_rotatorio": "8 paneles: 4 meses activos → 8 descanso → 4 retorno → salida",
+        "ajuste_estacional": "X-13ARIMA-SEATS",
+        "publicacion": "Calendario de Difusión INEGI · Próxima: 8 mayo 2026"
+      },
+      "label_source": "Ficha técnica ENCO",
+      "provenance": "real"
+    }
+  },
+  "temporal_index": [
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03"
+  ],
+  "gaps_and_flags": [
+    "All 16 real series have exactly 13 monthly observations (Mar-25 to Mar-26)",
+    "3 projected ICC series (abr-may-jun 2026) with 90% confidence bands",
+    "3 scenario series with 4 data points each (Mar-26 to Jun-26)",
+    "Behavioral metrics are estimated/derived, not directly observed",
+    "Correlation r=-0.82 (ahorro vs durables) stated in artifact badge"
+  ],
+  "raw_tables_found": 4,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 16
+}

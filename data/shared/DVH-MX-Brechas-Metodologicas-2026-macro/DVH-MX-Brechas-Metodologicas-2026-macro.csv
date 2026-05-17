@@ -1,0 +1,9 @@
+gap_id,gap_description,proposed_fix,severity,model_relevance
+1,Datos hasta 2012,Extender panel a ENIGH 2014-2024 (20 ondas x 100 percentiles = 2000 obs),alta,property-valuation;investment-analysis;rental-analysis
+2,Sin dimension espacial,Incorporar SAR rho=0.887 + H3 hexagonal + GWR por ZM,alta,property-valuation;semantic-search
+3,Solo OLS_FE_RE,Ensemble ML: XGBoost + RF + GNN + validacion cruzada espacial,media,investment-analysis;property-valuation
+4,Sin clusterizacion,K-Means_DBSCAN sobre CUCR x GSV x Ingreso - 5 segmentos NSE,media,investment-analysis;semantic-search
+5,CUCR estatico,CUCR dinamico: Kalman filter + expectativas de apreciacion forward-looking,alta,investment-analysis;rental-analysis
+6,Sin APIs en tiempo real,Pipeline: INEGI API + Banxico SIE + SHF + CONAVI - panel actualizado automaticamente,alta,property-valuation;investment-analysis;rental-analysis
+7,Sin COVID_nearshoring,Dummies estructurales 2020-2024: COVID nearshoring Tesla Interoceanico,media,investment-analysis;rental-analysis
+8,Ingreso permanente basico,ML-based YP: gradient boosting con ENOE panel rotativo + Mincer ampliado,media,investment-analysis;property-valuation

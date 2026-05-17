@@ -1,0 +1,8 @@
+apiName,auth,apiFormat,sandbox,sla,uxScore,is_real
+Google Maps Platform,API Key,JSON/gRPC,Sí (créditos),99.95%,97,1
+RentCast,API Key,JSON,Sí (50 calls),98%,88,1
+Mashvisor,API Key,JSON,7 días trial,99%,82,1
+ATTOM Data,API Key,JSON,Limitado,99.5%,80,1
+HouseCanary,API Key+OAuth,JSON,Limitado,99.9%,78,1
+CoreLogic,OAuth 2.0,JSON/XML,No,99.9%,72,1
+INFONAVIT/SHF,Token institucional,JSON/XML,No,Variable,55,1

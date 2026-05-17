@@ -1,0 +1,6 @@
+perceptionCategory,incomeMXN,isAnomaly,isReal,source
+Muy Baja,70377,0,1,ENIGH-2024
+Baja,96142,0,1,ENIGH-2024
+Moderada,138911,0,1,ENIGH-2024
+Alta,189744,0,1,ENIGH-2024
+Muy Alta,185724,1,1,ENIGH-2024

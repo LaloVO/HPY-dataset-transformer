@@ -1,0 +1,154 @@
+{
+  "source_file": "SIC-Boletin-208-26-Indicadores-Ciclicos-Vivienda.jsx",
+  "persisted_path": "/data/incoming/SIC-Boletin-208-26-Indicadores-Ciclicos-Vivienda.jsx",
+  "detected_format": "js",
+  "extracted_series": {
+    "SIC_SERIES": {
+      "values": [
+        {"period": "Ene 2025", "coinc": 99.88, "coincDiff": -0.058, "adel": 99.57, "adelDiff": -0.099},
+        {"period": "Feb 2025", "coinc": 99.84, "coincDiff": -0.042, "adel": 99.50, "adelDiff": -0.070},
+        {"period": "Mar 2025", "coinc": 99.81, "coincDiff": -0.036, "adel": 99.47, "adelDiff": -0.026},
+        {"period": "Abr 2025", "coinc": 99.77, "coincDiff": -0.039, "adel": 99.52, "adelDiff": 0.042},
+        {"period": "May 2025", "coinc": 99.73, "coincDiff": -0.039, "adel": 99.63, "adelDiff": 0.119},
+        {"period": "Jun 2025", "coinc": 99.69, "coincDiff": -0.040, "adel": 99.80, "adelDiff": 0.166},
+        {"period": "Jul 2025", "coinc": 99.65, "coincDiff": -0.037, "adel": 99.98, "adelDiff": 0.183},
+        {"period": "Ago 2025", "coinc": 99.62, "coincDiff": -0.029, "adel": 100.16, "adelDiff": 0.175},
+        {"period": "Sep 2025", "coinc": 99.61, "coincDiff": -0.012, "adel": 100.31, "adelDiff": 0.154},
+        {"period": "Oct 2025", "coinc": 99.62, "coincDiff": 0.009, "adel": 100.44, "adelDiff": 0.130},
+        {"period": "Nov 2025", "coinc": 99.63, "coincDiff": 0.013, "adel": 100.55, "adelDiff": 0.112},
+        {"period": "Dic 2025", "coinc": 99.64, "coincDiff": 0.008, "adel": 100.66, "adelDiff": 0.104},
+        {"period": "Ene 2026", "coinc": 99.64, "coincDiff": -0.001, "adel": 100.76, "adelDiff": 0.097},
+        {"period": "Feb 2026", "coinc": null, "coincDiff": null, "adel": 100.84, "adelDiff": 0.085}
+      ],
+      "label_source": "const SIC_SERIES = [...]",
+      "provenance": "real",
+      "records": 14,
+      "features": ["period", "coinc", "coincDiff", "adel", "adelDiff"],
+      "description": "INEGI SIC Coincidente and Adelantado indicators, monthly (Ene 2025–Feb 2026). coinc and coincDiff are null for Feb 2026 (not yet published). Source: Boletín 208/26."
+    },
+    "COINC_COMPONENTS": {
+      "values": [
+        {"mes": "Feb 25", "igae": 0.00, "industrial": -0.02, "comercio": 0.01, "imss": -0.07, "desocupacion": 0.10, "importaciones": -0.06},
+        {"mes": "Mar 25", "igae": 0.01, "industrial": -0.02, "comercio": 0.01, "imss": -0.07, "desocupacion": 0.11, "importaciones": -0.01},
+        {"mes": "Abr 25", "igae": 0.01, "industrial": -0.04, "comercio": 0.01, "imss": -0.08, "desocupacion": 0.13, "importaciones": 0.02},
+        {"mes": "May 25", "igae": 0.00, "industrial": -0.07, "comercio": 0.01, "imss": -0.08, "desocupacion": 0.13, "importaciones": 0.05},
+        {"mes": "Jun 25", "igae": -0.01, "industrial": -0.11, "comercio": 0.02, "imss": -0.08, "desocupacion": 0.12, "importaciones": 0.08},
+        {"mes": "Jul 25", "igae": -0.02, "industrial": -0.12, "comercio": 0.03, "imss": -0.07, "desocupacion": 0.13, "importaciones": 0.11},
+        {"mes": "Ago 25", "igae": -0.03, "industrial": -0.10, "comercio": 0.04, "imss": -0.06, "desocupacion": 0.15, "importaciones": 0.13},
+        {"mes": "Sep 25", "igae": -0.03, "industrial": -0.06, "comercio": 0.05, "imss": -0.05, "desocupacion": 0.12, "importaciones": 0.13},
+        {"mes": "Oct 25", "igae": -0.03, "industrial": -0.01, "comercio": 0.07, "imss": -0.04, "desocupacion": 0.05, "importaciones": 0.12},
+        {"mes": "Nov 25", "igae": -0.05, "industrial": 0.00, "comercio": 0.08, "imss": -0.03, "desocupacion": 0.02, "importaciones": 0.10},
+        {"mes": "Dic 25", "igae": -0.08, "industrial": -0.01, "comercio": 0.09, "imss": -0.03, "desocupacion": 0.01, "importaciones": 0.09},
+        {"mes": "Ene 26", "igae": -0.10, "industrial": -0.03, "comercio": 0.09, "imss": -0.02, "desocupacion": 0.03, "importaciones": 0.08}
+      ],
+      "label_source": "const COINC_COMPONENTS = [...]",
+      "provenance": "real",
+      "records": 12,
+      "features": ["mes", "igae", "industrial", "comercio", "imss", "desocupacion", "importaciones"],
+      "description": "6 components of the INEGI SIC Coincidente indicator (monthly differences), Feb 2025–Ene 2026. All values are Δ pts (cyclical contributions). desocupacion has inverse behavior (positive = worse for employment)."
+    },
+    "ADEL_COMPONENTS": {
+      "values": [
+        {"mes": "Mar 25", "empleo": -0.12, "confianza": -0.17, "bmv": 0.13, "tcr": -0.08, "tiie": -0.18, "sp500": -0.19},
+        {"mes": "Abr 25", "empleo": -0.09, "confianza": -0.13, "bmv": 0.15, "tcr": -0.15, "tiie": -0.19, "sp500": -0.11},
+        {"mes": "May 25", "empleo": -0.05, "confianza": -0.06, "bmv": 0.14, "tcr": -0.20, "tiie": -0.20, "sp500": 0.02},
+        {"mes": "Jun 25", "empleo": -0.02, "confianza": -0.02, "bmv": 0.13, "tcr": -0.21, "tiie": -0.20, "sp500": 0.13},
+        {"mes": "Jul 25", "empleo": 0.00, "confianza": -0.01, "bmv": 0.13, "tcr": -0.20, "tiie": -0.19, "sp500": 0.19},
+        {"mes": "Ago 25", "empleo": 0.00, "confianza": -0.01, "bmv": 0.13, "tcr": -0.18, "tiie": -0.17, "sp500": 0.19},
+        {"mes": "Sep 25", "empleo": -0.01, "confianza": -0.03, "bmv": 0.14, "tcr": -0.17, "tiie": -0.16, "sp500": 0.17},
+        {"mes": "Oct 25", "empleo": -0.02, "confianza": -0.05, "bmv": 0.14, "tcr": -0.17, "tiie": -0.14, "sp500": 0.12},
+        {"mes": "Nov 25", "empleo": -0.02, "confianza": -0.07, "bmv": 0.14, "tcr": -0.19, "tiie": -0.13, "sp500": 0.05},
+        {"mes": "Dic 25", "empleo": 0.00, "confianza": -0.07, "bmv": 0.16, "tcr": -0.21, "tiie": -0.11, "sp500": -0.01},
+        {"mes": "Ene 26", "empleo": 0.01, "confianza": -0.08, "bmv": 0.18, "tcr": -0.24, "tiie": -0.10, "sp500": -0.07},
+        {"mes": "Feb 26", "empleo": 0.01, "confianza": -0.08, "bmv": 0.19, "tcr": -0.25, "tiie": -0.09, "sp500": -0.13}
+      ],
+      "label_source": "const ADEL_COMPONENTS = [...]",
+      "provenance": "real",
+      "records": 12,
+      "features": ["mes", "empleo", "confianza", "bmv", "tcr", "tiie", "sp500"],
+      "description": "6 components of the INEGI SIC Adelantado indicator (monthly differences), Mar 2025–Feb 2026. tcr and tiie have inverse behavior (negative = favorable conditions for MX economy)."
+    },
+    "HOUSING_CYCLE_RADAR": {
+      "values": [
+        {"axis": "Actividad Económica (IGAE)", "value": 35, "benchmark": 50},
+        {"axis": "Producción Industrial", "value": 38, "benchmark": 50},
+        {"axis": "Empleo Formal (IMSS)", "value": 42, "benchmark": 50},
+        {"axis": "Comercio Minorista", "value": 62, "benchmark": 50},
+        {"axis": "Confianza Empresarial", "value": 30, "benchmark": 50},
+        {"axis": "Mercado Bursátil (BMV Real)", "value": 68, "benchmark": 50},
+        {"axis": "Costo del Crédito (TIIE)", "value": 58, "benchmark": 50},
+        {"axis": "Importaciones", "value": 55, "benchmark": 50}
+      ],
+      "label_source": "const HOUSING_CYCLE_RADAR = [...]",
+      "provenance": "synthetic",
+      "records": 8,
+      "features": ["axis", "value", "benchmark"],
+      "description": "Housing-cycle inference radar: macroeconomic conditions for housing, normalized 0-100 where 50=neutral. Derived from SIC + structural analysis by Homepty (not directly observed from INEGI)."
+    },
+    "HOUSING_SEGMENTS": {
+      "values": [
+        {"segment": "Vivienda Social", "sensibilidad": 85, "cicloActual": "Contracción", "impacto": -2.1, "color": "#e74c3c"},
+        {"segment": "Vivienda Media", "sensibilidad": 72, "cicloActual": "Desaceleración", "impacto": -1.4, "color": "#f39c12"},
+        {"segment": "Vivienda Residencial", "sensibilidad": 55, "cicloActual": "Estancamiento", "impacto": -0.6, "color": "#3498db"},
+        {"segment": "Vivienda Residencial Plus", "sensibilidad": 40, "cicloActual": "Resiliencia relativa", "impacto": 0.2, "color": "#2ecc71"},
+        {"segment": "Renta Habitacional", "sensibilidad": 65, "cicloActual": "Expansión moderada", "impacto": 0.8, "color": "#1abc9c"}
+      ],
+      "label_source": "const HOUSING_SEGMENTS = [...]",
+      "provenance": "synthetic",
+      "records": 5,
+      "features": ["segment", "sensibilidad", "cicloActual", "impacto", "color"],
+      "description": "Housing segment sensitivity to business cycle. sensibilidad (0-100), impacto (% estimated impact on segment), cicloActual (current phase). Derived/synthetic from Homepty analysis."
+    },
+    "MORTGAGE_IMPACT": {
+      "values": [
+        {"producto": "INFONAVIT Tradicional", "vol_idx": 88, "spread": 2.1, "mora_tend": "↗", "ciclo_sens": "Alta"},
+        {"producto": "FOVISSSTE", "vol_idx": 72, "spread": 1.8, "mora_tend": "→", "ciclo_sens": "Media"},
+        {"producto": "Banca Comercial Fija", "vol_idx": 65, "spread": 3.4, "mora_tend": "↗", "ciclo_sens": "Media-Alta"},
+        {"producto": "Banca Comercial Variable", "vol_idx": 45, "spread": 4.2, "mora_tend": "↗↗", "ciclo_sens": "Muy Alta"},
+        {"producto": "Cofinavit", "vol_idx": 78, "spread": 2.6, "mora_tend": "→", "ciclo_sens": "Media"},
+        {"producto": "Apoyo CONAVI", "vol_idx": 55, "spread": 1.5, "mora_tend": "↗", "ciclo_sens": "Alta"}
+      ],
+      "label_source": "const MORTGAGE_IMPACT = [...]",
+      "provenance": "synthetic",
+      "records": 6,
+      "features": ["producto", "vol_idx", "spread", "mora_tend", "ciclo_sens"],
+      "description": "Mortgage product sensitivity matrix. vol_idx (volume index, 100=baseline), spread (percentage points over reference rate), mora_tend (delinquency trend arrow), ciclo_sens (cycle sensitivity rating). Derived from Homepty analysis."
+    },
+    "PLAZAS_DATA": {
+      "values": [
+        {"plaza": "ZMVM", "coinc_local": 99.2, "adel_local": 100.5, "vivienda_idx": 95, "renta_idx": 108, "hipot_idx": 88},
+        {"plaza": "ZM Monterrey", "coinc_local": 100.1, "adel_local": 101.2, "vivienda_idx": 102, "renta_idx": 112, "hipot_idx": 96},
+        {"plaza": "ZM Guadalajara", "coinc_local": 99.5, "adel_local": 100.8, "vivienda_idx": 98, "renta_idx": 106, "hipot_idx": 91},
+        {"plaza": "Bajío", "coinc_local": 100.3, "adel_local": 101.5, "vivienda_idx": 104, "renta_idx": 110, "hipot_idx": 99},
+        {"plaza": "Riviera Maya", "coinc_local": 98.8, "adel_local": 100.2, "vivienda_idx": 92, "renta_idx": 115, "hipot_idx": 82},
+        {"plaza": "Tijuana-BC", "coinc_local": 99.8, "adel_local": 101.0, "vivienda_idx": 100, "renta_idx": 118, "hipot_idx": 94},
+        {"plaza": "Mérida", "coinc_local": 100.0, "adel_local": 101.3, "vivienda_idx": 103, "renta_idx": 109, "hipot_idx": 97},
+        {"plaza": "Puebla-Tlaxcala", "coinc_local": 98.5, "adel_local": 99.8, "vivienda_idx": 90, "renta_idx": 102, "hipot_idx": 85}
+      ],
+      "label_source": "const PLAZAS_DATA = [...]",
+      "provenance": "synthetic",
+      "records": 8,
+      "features": ["plaza", "coinc_local", "adel_local", "vivienda_idx", "renta_idx", "hipot_idx"],
+      "description": "Plaza-level cyclical and housing indices. coinc_local and adel_local estimated from ITAEE + IMSS subnational. vivienda_idx, renta_idx, hipot_idx estimated from Homepty (100=long-run trend). Derived/synthetic."
+    }
+  },
+  "temporal_index": [
+    "Ene 2025", "Feb 2025", "Mar 2025", "Abr 2025", "May 2025", "Jun 2025",
+    "Jul 2025", "Ago 2025", "Sep 2025", "Oct 2025", "Nov 2025", "Dic 2025",
+    "Ene 2026", "Feb 2026"
+  ],
+  "gaps_and_flags": [
+    "SIC_SERIES: coinc and coincDiff are null for Feb 2026 (INEGI has not yet published the Coincidente indicator for Feb 2026 — only Adelantado is available)",
+    "COINC_COMPONENTS: covers Feb 2025–Ene 2026 (12 months), one month shorter than ADEL_COMPONENTS which covers Mar 2025–Feb 2026",
+    "ADEL_COMPONENTS: starts at Mar 2025 (one month after COINC_COMPONENTS starts at Feb 2025) — different temporal alignment",
+    "HOUSING_CYCLE_RADAR: cross-sectional snapshot (no temporal dimension), values are inferred/synthetic (0-100 scale, 50=neutral)",
+    "HOUSING_SEGMENTS: cross-sectional snapshot (no temporal dimension), impacto values are estimated % changes from Homepty analysis",
+    "MORTGAGE_IMPACT: cross-sectional snapshot (no temporal dimension), vol_idx derived from originación data, spread in percentage points",
+    "PLAZAS_DATA: cross-sectional snapshot (no temporal dimension), all indices are estimated by Homepty from available subnational data",
+    "HOUSING_SEGMENTS.color and MORTGAGE_IMPACT.mora_tend are display/qualitative fields, not numeric series"
+  ],
+  "raw_tables_found": 0,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 8,
+  "date_extracted": "2026-05-11"
+}

@@ -1,0 +1,6 @@
+variable_lider,variable_seguida,rezago_optimo_meses,f_stat,p_valor,significativa
+IOCP,SHF Precios Vivienda,2,8.42,0.003,1
+Salarios Reales,IOCP,1,12.18,0.001,1
+Crédito Hip.,SHF Precios,3,6.73,0.01,1
+IGAE,IOCP,1,15.62,0.0,1
+INPC Vivienda,Crédito Hip.,4,2.31,0.128,0

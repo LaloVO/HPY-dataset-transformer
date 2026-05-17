@@ -1,0 +1,4 @@
+factor,tipo,descripcion,valor_numerico_1,valor_numerico_2,unidad,is_real
+T-MEC 2026,riesgo_principal,Revision a mediados de ano. Participacion vehiculos en exportaciones manufactureras cayo de 35% a 30.7% entre 2024 y 2025.,35.0,30.7,porcentaje_exportaciones,1
+Informalidad laboral,factor_critico,Ocupacion informal acelero +1.8% anual 2025 mientras la formal se estanco. Sin empleo formal no hay acceso a credito INFONAVIT.,1.8,,pct_anual,1
+Programa Bienestar,catalizador_positivo,"311k viviendas contratadas al cierre 2025. Meta 700k acumuladas 2026, 1.2M total. 39% a jovenes 18-29 anos, 50% mujeres.",311.0,700.0,miles_viviendas,1

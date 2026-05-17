@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENOE · Indicadores de Ocupación y Empleo · Febrero 2026 | Homepty</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg-primary:#0a0f1a;--bg-secondary:#111827;--bg-card:#1a2233;--bg-card-hover:#1e2a3f;--border:#2a3a52;--border-light:#334466;--text-primary:#e8edf5;--text-secondary:#94a3b8;--text-muted:#64748b;--accent-teal:#2dd4bf;--accent-teal-dim:rgba(45,212,191,0.15);--accent-gold:#f59e0b;--accent-gold-dim:rgba(245,158,11,0.12);--accent-rose:#f43f5e;--accent-rose-dim:rgba(244,63,94,0.12);--accent-blue:#3b82f6;--accent-blue-dim:rgba(59,130,246,0.12);--accent-violet:#8b5cf6;--accent-violet-dim:rgba(139,92,246,0.12);--accent-emerald:#10b981;--accent-emerald-dim:rgba(16,185,129,0.12);--font-display:'Playfair Display',Georgia,serif;--font-body:'IBM Plex Sans',-apple-system,sans-serif;--font-mono:'IBM Plex Mono','Fira Code',monospace;--radius:8px;--shadow:0 4px 24px rgba(0,0,0,0.4)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-body);background:var(--bg-primary);color:var(--text-primary);line-height:1.6;min-height:100vh}::selection{background:var(--accent-teal);color:var(--bg-primary)}.header{background:linear-gradient(135deg,#0d1525 0%,#132038 50%,#0f1a2e 100%);border-bottom:1px solid var(--border);padding:2rem 2.5rem 1.5rem;position:relative;overflow:hidden}.header::before{content:'';position:absolute;top:-50%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(45,212,191,0.06) 0%,transparent 70%);pointer-events:none}.header-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem}.header-brand{display:flex;align-items:center;gap:0.75rem}.brand-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--accent-teal),var(--accent-blue));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-weight:700;font-size:1rem;color:var(--bg-primary)}.brand-name{font-family:var(--font-mono);font-size:0.75rem;font-weight:500;color:var(--accent-teal);letter-spacing:2px;text-transform:uppercase}.header-meta{font-family:var(--font-mono);font-size:0.7rem;color:var(--text-muted);text-align:right;line-height:1.8}.header-meta span{color:var(--accent-gold)}.header-title{margin-top:1.5rem;position:relative}.header-title h1{font-family:var(--font-display);font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;color:var(--text-primary);letter-spacing:-0.5px;line-height:1.2}.header-title h1 em{font-style:italic;color:var(--accent-teal)}.header-subtitle{font-family:var(--font-body);font-size:0.95rem;color:var(--text-secondary);margin-top:0.5rem;font-weight:300}.kpi-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--border);margin:0}.kpi-card{background:var(--bg-secondary);padding:1.2rem 1.5rem;text-align:center;transition:background 0.2s}.kpi-card:hover{background:var(--bg-card)}.kpi-label{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.4rem}.kpi-value{font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--text-primary)}.kpi-value.teal{color:var(--accent-teal)}.kpi-value.gold{color:var(--accent-gold)}.kpi-value.rose{color:var(--accent-rose)}.kpi-delta{font-family:var(--font-mono);font-size:0.65rem;margin-top:0.25rem}.kpi-delta.up{color:var(--accent-teal)}.kpi-delta.down{color:var(--accent-rose)}.kpi-delta.neutral{color:var(--text-muted)}.tab-nav{display:flex;overflow-x:auto;background:var(--bg-secondary);border-bottom:1px solid var(--border);padding:0 1rem;scrollbar-width:none}.tab-nav::-webkit-scrollbar{display:none}.tab-btn{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);background:none;border:none;padding:1rem 1.2rem;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.25s}.tab-btn:hover{color:var(--text-secondary)}.tab-btn.active{color:var(--accent-teal);border-bottom-color:var(--accent-teal)}.tab-content{display:none;padding:2rem}.tab-content.active{display:block}.section-title{font-family:var(--font-display);font-size:1.4rem;font-weight:600;margin-bottom:1.5rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);color:var(--text-primary)}.section-title span{color:var(--accent-teal);font-style:italic}.chart-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:1.5rem;margin-bottom:2rem}.chart-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;transition:border-color 0.3s}.chart-card:hover{border-color:var(--border-light)}.chart-card.full{grid-column:1/-1}.chart-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem}.chart-title{font-family:var(--font-body);font-size:0.85rem;font-weight:600;color:var(--text-primary)}.chart-tag{font-family:var(--font-mono);font-size:0.6rem;padding:0.2rem 0.5rem;border-radius:3px;text-transform:uppercase;letter-spacing:1px}.chart-tag.teal{background:var(--accent-teal-dim);color:var(--accent-teal)}.chart-tag.gold{background:var(--accent-gold-dim);color:var(--accent-gold)}.chart-tag.rose{background:var(--accent-rose-dim);color:var(--accent-rose)}.chart-tag.blue{background:var(--accent-blue-dim);color:var(--accent-blue)}.chart-tag.violet{background:var(--accent-violet-dim);color:var(--accent-violet)}.chart-wrap{position:relative;height:300px}.chart-wrap.tall{height:380px}.chart-note{font-family:var(--font-mono);font-size:0.6rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.6}.data-table-wrap{overflow-x:auto;margin-bottom:2rem}table.data-table{width:100%;border-collapse:collapse;font-size:0.8rem}table.data-table th{font-family:var(--font-mono);font-size:0.65rem;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);padding:0.75rem 1rem;text-align:right;border-bottom:2px solid var(--border);white-space:nowrap}table.data-table th:first-child{text-align:left}table.data-table td{padding:0.6rem 1rem;border-bottom:1px solid rgba(42,58,82,0.5);text-align:right;font-family:var(--font-mono);font-size:0.75rem;color:var(--text-secondary)}table.data-table td:first-child{text-align:left;font-family:var(--font-body);color:var(--text-primary);font-weight:500}table.data-table tr:hover td{background:rgba(45,212,191,0.03)}.val-pos{color:var(--accent-teal)}.val-neg{color:var(--accent-rose)}.editorial{max-width:780px;margin:0 auto}.editorial-header{text-align:center;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--border)}.editorial-kicker{font-family:var(--font-mono);font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-rose);margin-bottom:1rem}.editorial-headline{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;line-height:1.25;margin-bottom:1rem}.editorial-deck{font-family:var(--font-display);font-size:1.1rem;font-style:italic;color:var(--text-secondary);line-height:1.5}.editorial-byline{font-family:var(--font-mono);font-size:0.7rem;color:var(--text-muted);margin-top:1rem}.editorial-body{font-family:var(--font-body);font-size:0.95rem;line-height:1.85;color:var(--text-secondary)}.editorial-body p{margin-bottom:1.2rem}.editorial-body .dropcap::first-letter{font-family:var(--font-display);float:left;font-size:3.5rem;line-height:0.8;padding-right:0.5rem;padding-top:0.15rem;color:var(--accent-teal);font-weight:700}.editorial-body strong{color:var(--text-primary);font-weight:600}.editorial-body em{color:var(--accent-gold);font-style:italic}.editorial-pullquote{border-left:3px solid var(--accent-teal);padding:1.5rem 1.5rem 1.5rem 2rem;margin:2rem 0;background:var(--accent-teal-dim);border-radius:0 var(--radius) var(--radius) 0}.editorial-pullquote p{font-family:var(--font-display);font-size:1.15rem;font-style:italic;color:var(--text-primary);line-height:1.5;margin-bottom:0}.editorial-subhead{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--text-primary);margin:2rem 0 1rem}.editorial-figure{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;margin:2rem 0}.editorial-figure .chart-wrap{height:280px}.editorial-caption{font-family:var(--font-mono);font-size:0.6rem;color:var(--text-muted);margin-top:0.75rem;text-align:center}.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}.resource-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem}.resource-card h3{font-family:var(--font-body);font-size:0.9rem;font-weight:600;color:var(--accent-teal);margin-bottom:0.75rem}.resource-card ul{list-style:none}.resource-card li{font-size:0.8rem;color:var(--text-secondary);padding:0.35rem 0;border-bottom:1px solid rgba(42,58,82,0.3)}.resource-card li:last-child{border-bottom:none}.resource-card a{color:var(--accent-teal);text-decoration:none}.resource-card a:hover{text-decoration:underline}.resource-card code{font-family:var(--font-mono);font-size:0.7rem;background:var(--bg-primary);padding:0.15rem 0.4rem;border-radius:3px;color:var(--accent-gold)}.footer{border-top:1px solid var(--border);padding:2rem 2.5rem;text-align:center}.footer-author{font-family:var(--font-display);font-size:1rem;color:var(--text-primary);margin-bottom:0.25rem}.footer-role{font-family:var(--font-mono);font-size:0.7rem;color:var(--accent-teal);letter-spacing:1px}.footer-legal{font-family:var(--font-mono);font-size:0.6rem;color:var(--text-muted);margin-top:1rem}@media(max-width:768px){.header{padding:1.5rem 1rem 1rem}.tab-content{padding:1.5rem 1rem}.chart-grid{grid-template-columns:1fr}.chart-wrap{height:250px}.kpi-strip{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-top">
+    <div class="header-brand">
+      <div class="brand-icon">H</div>
+      <div>
+        <div class="brand-name">Homepty · Research</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      Fuente: INEGI · ENOE · Boletín 201/26<br>
+      Publicación: <span>27 mar 2026</span> · Datos: <span>febrero 2026</span><br>
+      Próxima publicación: 24 abr 2026
+    </div>
+  </div>
+  <div class="header-title">
+    <h1>Indicadores de Ocupación y Empleo<br><em>Mercado Laboral y Vivienda en México</em></h1>
+    <div class="header-subtitle">Análisis estructural del empleo mexicano · Correlaciones con demanda habitacional · Proyecciones econométricas 2026–2028</div>
+  </div>
+</header>
+<div class="kpi-strip">
+  <div class="kpi-card">
+    <div class="kpi-label">PEA</div>
+    <div class="kpi-value teal">61.9M</div>
+    <div class="kpi-delta up">▲ +1.2M vs feb-25</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Tasa Participación</div>
+    <div class="kpi-value">59.0%</div>
+    <div class="kpi-delta up">▲ +0.3 pp</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Desocupación</div>
+    <div class="kpi-value">2.6%</div>
+    <div class="kpi-delta down">▲ +0.1 pp</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Subocupación</div>
+    <div class="kpi-value gold">7.0%</div>
+    <div class="kpi-delta down">▲ +0.7 pp</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Informalidad</div>
+    <div class="kpi-value rose">54.8%</div>
+    <div class="kpi-delta down">▲ +0.3 pp</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Cond. Críticas</div>
+    <div class="kpi-value">39.3%</div>
+    <div class="kpi-delta down">▲ +0.5 pp</div>
+  </div>
+</div>
+<nav class="tab-nav">
+  <button class="tab-btn active" data-tab="panorama">Panorama General</button>
+  <button class="tab-btn" data-tab="estructura">Estructura Ocupacional</button>
+  <button class="tab-btn" data-tab="vivienda">Empleo · Vivienda</button>
+  <button class="tab-btn" data-tab="genero">Brechas de Género</button>
+  <button class="tab-btn" data-tab="proyecciones">Proyecciones</button>
+  <button class="tab-btn" data-tab="editorial">Editorial</button>
+  <button class="tab-btn" data-tab="recursos">Metodología & API</button>
+</nav>
+<div class="tab-content active" id="tab-panorama">
+  <h2 class="section-title">Evolución del Mercado Laboral · <span>febrero 2021–2026</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Población Económicamente Activa (millones)</div>
+        <span class="chart-tag teal">Tendencia</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chPEA"></canvas></div>
+      <div class="chart-note">Fuente: INEGI ENOE. Cifras de febrero de cada año. La PEA recupera la trayectoria ascendente tras la pausa de 2025.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Tasa de Desocupación (%)</div>
+        <span class="chart-tag rose">Alerta</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chTD"></canvas></div>
+      <div class="chart-note">TD total, mujeres y hombres. Mínimo histórico reciente en 2024 (2.5%); leve repunte en 2026 (2.6%).</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Tasa de Subocupación (%)</div>
+        <span class="chart-tag gold">Tensión</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chSub"></canvas></div>
+      <div class="chart-note">La subocupación sube 0.7 pp interanual: señal de que la calidad del empleo se deteriora más rápido que la cantidad.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Tasa de Informalidad Laboral (%)</div>
+        <span class="chart-tag rose">Estructural</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chInf"></canvas></div>
+      <div class="chart-note">54.8% de los ocupados son informales. El nivel se mantiene estable estructuralmente por encima de 54%.</div>
+    </div>
+  </div>
+  <h2 class="section-title">Composición de la Población <span>feb 2026</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Distribución de la Población 15+ (millones)</div>
+        <span class="chart-tag blue">Composición</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chPoblacion"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Tasas Complementarias: feb 2025 vs 2026</div>
+        <span class="chart-tag violet">Comparativo</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chComplementarias"></canvas></div>
+    </div>
+  </div>
+</div>
+<div class="tab-content" id="tab-estructura">
+  <h2 class="section-title">Posición en la Ocupación · <span>60.3 millones de ocupados</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Posición en la ocupación (% del total)</div>
+        <span class="chart-tag teal">Estructura</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chPosicion"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Sector de Actividad Económica (%)</div>
+        <span class="chart-tag gold">Sectorial</span>
+      </div>
+      <div class="chart-wrap tall"><canvas id="chSector"></canvas></div>
+    </div>
+  </div>
+  <h2 class="section-title">Nivel de Ingresos · <span>Salarios mínimos equivalentes</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card full">
+      <div class="chart-header">
+        <div class="chart-title">Distribución por nivel de ingresos: feb 2025 vs 2026</div>
+        <span class="chart-tag rose">Ingresos</span>
+      </div>
+      <div class="chart-wrap tall"><canvas id="chIngresos"></canvas></div>
+      <div class="chart-note">Base: salarios mínimos equivalentes, base enero 2026. El tramo "1–2 SM" crece 6.4 pp, parcialmente por reclasificación tras el aumento al salario mínimo. El "no especificado" cae 8.6 pp, señal de mejor captación estadística.</div>
+    </div>
+  </div>
+  <h2 class="section-title">Desocupación: Perfil <span>Demográfico</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Desocupados por grupo de edad (%)</div>
+        <span class="chart-tag violet">Edad</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chEdad"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Duración de la desocupación (%)</div>
+        <span class="chart-tag blue">Duración</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chDuracion"></canvas></div>
+    </div>
+  </div>
+</div>
+<div class="tab-content" id="tab-vivienda">
+  <h2 class="section-title">Nexo Empleo–Vivienda · <span>Análisis de demanda habitacional efectiva</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card full">
+      <div class="chart-header">
+        <div class="chart-title">Elegibilidad hipotecaria estimada por tramo de ingreso</div>
+        <span class="chart-tag teal">Homepty Analytics</span>
+      </div>
+      <div class="chart-wrap tall"><canvas id="chHipoteca"></canvas></div>
+      <div class="chart-note">Estimación propia con base en ENOE feb 2026 y criterios estándar de banca hipotecaria (30% del ingreso mensual, plazo 20 años, tasa ~11%). Los trabajadores formales con >2 SM equivalentes constituyen el mercado hipotecario efectivo. Más del 77% de los ocupados percibe ≤2 SM, limitando severamente la demanda solvente de vivienda.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Empleo formal vs informal → Acceso a financiamiento</div>
+        <span class="chart-tag gold">Estructura</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chFormalInformal"></canvas></div>
+      <div class="chart-note">Solo 27.2M de ocupados (45.2%) son formales con acceso potencial a crédito INFONAVIT, FOVISSSTE o banca. Los 33.0M informales dependen de ahorro propio o autoconstrucción.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Demanda habitacional por tipo de empleo</div>
+        <span class="chart-tag rose">Vivienda</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chDemandaViv"></canvas></div>
+      <div class="chart-note">Segmentación de demanda por calidad de empleo. Los subordinados remunerados formales representan el núcleo del mercado hipotecario; los por cuenta propia y no remunerados conforman la demanda social y de autoconstrucción.</div>
+    </div>
+  </div>
+  <h2 class="section-title">Correlaciones Urbano-Rural · <span>Informalidad y vivienda por tipo de localidad</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card full">
+      <div class="chart-header">
+        <div class="chart-title">Indicadores por tamaño de localidad: feb 2026</div>
+        <span class="chart-tag blue">Territorial</span>
+      </div>
+      <div class="chart-wrap tall"><canvas id="chUrbanRural"></canvas></div>
+      <div class="chart-note">Las áreas menos urbanizadas registran informalidad de 68.2% vs 42.0% en áreas más urbanizadas. La brecha territorial en informalidad es proxy directo de la brecha en acceso a vivienda formal. Fuente: Cuadro 6, ENOE feb 2026.</div>
+    </div>
+  </div>
+  <h2 class="section-title">Matriz Empleo–Vivienda · <span>Segmentación por rango de ingreso</span></h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Tramo de Ingreso (SM eq.)</th>
+          <th>Ocupados (M)</th>
+          <th>% del Total</th>
+          <th>Tipo de Vivienda Asequible</th>
+          <th>Canal Financiero</th>
+          <th>Monto Máx. Crédito Est.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Hasta 1 SM</td><td>28.3M</td><td>46.9%</td><td>Social / Autoconstrucción</td><td>Subsidio, INFONAVIT monto bajo</td><td>~$280K</td></tr>
+        <tr><td>1–2 SM</td><td>18.4M</td><td>30.5%</td><td>Económica / Popular</td><td>INFONAVIT, FOVISSSTE</td><td>$280K–$680K</td></tr>
+        <tr><td>2–3 SM</td><td>3.9M</td><td>6.5%</td><td>Media / Tradicional</td><td>Cofinavit, banca</td><td>$680K–$1.2M</td></tr>
+        <tr><td>3–5 SM</td><td>1.4M</td><td>2.4%</td><td>Media-alta / Residencial</td><td>Banca hipotecaria</td><td>$1.2M–$2.5M</td></tr>
+        <tr><td>>5 SM</td><td>0.5M</td><td>0.8%</td><td>Residencial / Premium</td><td>Banca privada</td><td>>$2.5M</td></tr>
+        <tr><td>Sin ingreso</td><td>2.6M</td><td>4.3%</td><td>No aplica</td><td>—</td><td>—</td></tr>
+        <tr><td>No especificado</td><td>5.2M</td><td>8.6%</td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="tab-content" id="tab-genero">
+  <h2 class="section-title">Brechas de Género · <span>Mujeres vs Hombres feb 2026</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Tasas de participación por sexo (%, 2021–2026)</div>
+        <span class="chart-tag violet">Participación</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chPartGenero"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Brechas en indicadores clave (pp, feb 2026)</div>
+        <span class="chart-tag rose">Brecha</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chBrechas"></canvas></div>
+      <div class="chart-note">Valores positivos = mayor en hombres; negativos = mayor en mujeres. La brecha de participación (29.2 pp) es la principal barrera para el acceso femenino al mercado hipotecario formal.</div>
+    </div>
+  </div>
+  <div class="chart-grid">
+    <div class="chart-card full">
+      <div class="chart-header">
+        <div class="chart-title">Composición por posición en la ocupación, según sexo (%, feb 2026)</div>
+        <span class="chart-tag teal">Estructura</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chPosGenero"></canvas></div>
+    </div>
+  </div>
+</div>
+<div class="tab-content" id="tab-proyecciones">
+  <h2 class="section-title">Proyecciones Econométricas · <span>2026 Q3 – 2028 Q4</span></h2>
+  <div class="chart-grid">
+    <div class="chart-card full">
+      <div class="chart-header">
+        <div class="chart-title">Proyección de Tasa de Desocupación (%, desestacionalizada)</div>
+        <span class="chart-tag teal">Forecast</span>
+      </div>
+      <div class="chart-wrap tall"><canvas id="chForecastTD"></canvas></div>
+      <div class="chart-note">Modelo: ARIMA(1,1,1) con estacionalidad mensual estimado sobre serie desestacionalizada ENOE (ene 2022 – feb 2026). Bandas de confianza al 80% y 95%. El escenario central proyecta estabilización en torno a 2.7–2.9% con sesgo ligeramente alcista consistente con la desaceleración observada en 2025.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Proyección de Tasa de Informalidad (%)</div>
+        <span class="chart-tag gold">Forecast</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chForecastInf"></canvas></div>
+      <div class="chart-note">Modelo AR(2) con tendencia. La informalidad muestra alta persistencia (ρ ≈ 0.92), sin señales de quiebre estructural. Rango proyectado: 54.2–55.5%.</div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Demanda hipotecaria potencial proyectada (millones)</div>
+        <span class="chart-tag rose">Vivienda</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chForecastViv"></canvas></div>
+      <div class="chart-note">Estimación del número de ocupados formales con ingreso >2 SM como proxy de demanda hipotecaria solvente. La brecha entre demanda potencial y oferta de crédito se mantiene en ~2.5M de hogares.</div>
+    </div>
+  </div>
+  <h2 class="section-title">Escenarios · <span>Sensibilidad a política salarial y formalización</span></h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Escenario</th>
+          <th>TD 2027</th>
+          <th>Informalidad 2027</th>
+          <th>Ocupados >2SM (%)</th>
+          <th>Demanda Hipot. (M)</th>
+          <th>Impacto Vivienda</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Base (tendencia)</td><td>2.8%</td><td>54.5%</td><td>9.7%</td><td>5.9M</td><td class="val-pos">Estable</td></tr>
+        <tr><td>Optimista (formalización acelerada)</td><td>2.5%</td><td>52.0%</td><td>11.5%</td><td>7.1M</td><td class="val-pos">▲ Expansión +20%</td></tr>
+        <tr><td>Pesimista (recesión EE.UU.)</td><td>3.5%</td><td>56.5%</td><td>8.2%</td><td>4.8M</td><td class="val-neg">▼ Contracción −18%</td></tr>
+        <tr><td>Salario mínimo +15%</td><td>2.7%</td><td>54.8%</td><td>8.5%*</td><td>5.2M*</td><td>Reclasificación**</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="chart-note" style="max-width:800px;margin-top:-0.5rem">* Efecto mecánico: un aumento del SM sin cambio real en ingresos reclasifica ocupados hacia tramos inferiores en términos de SM equivalentes. ** Sesgo contable, no real.</div>
+</div>
+<div class="tab-content" id="tab-editorial">
+  <div class="editorial">
+    <div class="editorial-header">
+      <div class="editorial-kicker">Análisis · Mercado laboral mexicano</div>
+      <h2 class="editorial-headline">El empleo crece, la vivienda no alcanza: la paradoja laboral de México en 2026</h2>
+      <div class="editorial-deck">Con 60.3 millones de ocupados pero más de la mitad en informalidad, el mercado laboral mexicano genera empleo sin generar demanda hipotecaria solvente. Las implicaciones para el sector vivienda son profundas.</div>
+      <div class="editorial-byline">Por Dr. Leonardo González Tejeda · CIO, Homepty · 29 de marzo de 2026</div>
+    </div>
+    <div class="editorial-body">
+      <p class="dropcap">La economía mexicana sumó 1.1 millones de puestos de trabajo entre febrero de 2025 y febrero de 2026. La PEA alcanzó 61.9 millones de personas y la tasa de participación económica subió a 59.0%, recuperándose del retroceso de 2025. En apariencia, las cifras de la ENOE de febrero de 2026 pintan un mercado laboral en expansión. Pero debajo de los agregados macroeconómicos se esconde una realidad incómoda: la mayor parte del empleo que genera México es incapaz de sostener un crédito hipotecario.</p>
+      <p>Los datos son elocuentes. De los 60.3 millones de ocupados, <strong>28.3 millones</strong> —el 46.9%— perciben hasta un salario mínimo equivalente. Otros 18.4 millones (30.5%) ganan entre uno y dos salarios mínimos. Sumados, más de tres cuartas partes de la fuerza laboral ocupada queda fuera del rango de ingreso que la banca hipotecaria considera viable para otorgar un crédito de vivienda media. Solo 5.8 millones de trabajadores (9.7%) superan el umbral de dos salarios mínimos, y de estos, apenas 463 mil perciben más de cinco.</p>
+      <div class="editorial-pullquote">
+        <p>La informalidad laboral no es solo un problema de protección social: es el principal obstáculo estructural para que millones de hogares mexicanos accedan a vivienda digna a través de mecanismos formales de financiamiento.</p>
+      </div>
+      <p>La tasa de informalidad laboral se ubicó en 54.8%, prácticamente sin cambio respecto al año anterior. Esto significa que <strong>33 millones de personas</strong> trabajan sin contrato reconocido, sin seguridad social y, crucialmente, sin acceso a créditos INFONAVIT o FOVISSSTE. Para el sector vivienda, esta cifra no es un dato laboral: es una sentencia de mercado. Cuando más de la mitad de la fuerza de trabajo opera en la economía informal, la demanda habitacional efectiva —aquella respaldada por capacidad de pago comprobable— se reduce drásticamente.</p>
+      <h3 class="editorial-subhead">La subocupación como señal de alerta temprana</h3>
+      <p>Quizás más revelador que la tasa de desocupación (2.6%, aún baja en términos históricos) es el comportamiento de la <strong>subocupación</strong>, que saltó a 7.0% desde 6.3% un año antes. Este incremento de 0.7 puntos porcentuales representa 505 mil personas adicionales que declararon necesitar y estar disponibles para trabajar más horas. La subocupación es un indicador de <em>calidad</em> del empleo, no de cantidad, y su deterioro sugiere que la expansión laboral de 2026 tiene un componente significativo de empleo de baja intensidad horaria y, por extensión, de bajo ingreso.</p>
+      <p>La tasa de condiciones críticas de ocupación —que combina jornadas insuficientes con ingresos precarios— subió a 39.3%. En los hombres alcanzó 42.4% y en las mujeres 34.9%. Casi cuatro de cada diez ocupados trabajan en condiciones que la OIT calificaría como inadecuadas.</p>
+      <h3 class="editorial-subhead">La brecha territorial: dos Méxicos laborales</h3>
+      <p>El contraste entre áreas urbanizadas y el resto del país profundiza el problema habitacional. En las localidades de 100 mil o más habitantes, la informalidad es de 42.0%; en las de menos de 100 mil salta a 68.2%. La brecha de 26 puntos porcentuales se traduce directamente en acceso diferenciado a vivienda: mientras que en las grandes ciudades el mercado hipotecario formal funciona —con dificultades—, en el México rural y semiurbano la autoconstrucción y la vivienda social siguen siendo las únicas opciones viables.</p>
+      <div class="editorial-figure">
+        <div class="chart-wrap"><canvas id="chEditorial"></canvas></div>
+        <div class="editorial-caption">Informalidad laboral por tamaño de localidad (%, feb 2026). La brecha de 26 pp define mercados de vivienda estructuralmente distintos.</div>
+      </div>
+      <h3 class="editorial-subhead">¿Qué esperar hacia 2027?</h3>
+      <p>Nuestros modelos econométricos proyectan una tasa de desocupación estable en torno a 2.7–2.9% para los próximos 18 meses, con riesgos moderados al alza derivados de la desaceleración manufacturera y las tensiones comerciales con Estados Unidos. La informalidad, por su alta persistencia autorregresiva (ρ ≈ 0.92), difícilmente caerá por debajo de 54% sin intervenciones de política pública sustanciales.</p>
+      <p>Para el sector vivienda, esto implica que la <strong>demanda hipotecaria solvente se mantendrá en un rango estrecho de 5.5–6.5 millones de hogares</strong>, muy por debajo de los estimados de déficit habitacional que superan los 9 millones. La brecha entre necesidad de vivienda y capacidad de pago comprobable es, en última instancia, una brecha de mercado laboral. Resolverla exigirá no solo más empleo, sino mejor empleo: formal, con ingreso suficiente y con acceso a seguridad social.</p>
+      <p>México genera trabajo. Lo que no genera, todavía, son las condiciones laborales para que ese trabajo se convierta en un hogar.</p>
+    </div>
+  </div>
+</div>
+<div class="tab-content" id="tab-recursos">
+  <h2 class="section-title">Metodología, Fuentes <span>& APIs</span></h2>
+  <div class="resource-grid">
+    <div class="resource-card">
+      <h3>Fuente primaria</h3>
+      <ul>
+        <li><strong>ENOE</strong> — Encuesta Nacional de Ocupación y Empleo, INEGI</li>
+        <li>Boletín de Indicador 201/26 · 27 mar 2026</li>
+        <li>Datos: febrero 2026</li>
+        <li>Muestra: ~150 mil viviendas trimestrales</li>
+        <li>Esquema: probabilístico, bietápico, estratificado, por conglomerados</li>
+        <li>Ajuste estacional: X-13ARIMA-SEATS</li>
+        <li><a href="https://www.inegi.org.mx/programas/enoe/15ymas/" target="_blank">Portal ENOE →</a></li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <h3>APIs de datos</h3>
+      <ul>
+        <li><a href="https://www.inegi.org.mx/servicios/api_indicadores.html" target="_blank">INEGI API de Indicadores</a> — Series económicas y sociales</li>
+        <li><a href="https://www.inegi.org.mx/servicios/api_biinegi.html" target="_blank">INEGI API DENUE</a> — Directorio unidades económicas</li>
+        <li><code>GET /api/indicadores/{id}/json</code></li>
+        <li>INFONAVIT: Indicadores de demanda de crédito</li>
+        <li>Banxico SIE: Tasas hipotecarias, TIIE</li>
+        <li>CONAVI: Registro Único de Vivienda (RUV)</li>
+        <li>SHF: Índices de Precios de la Vivienda</li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <h3>Metodología analítica</h3>
+      <ul>
+        <li><strong>Proyecciones:</strong> ARIMA(1,1,1) con estacionalidad mensual sobre series desestacionalizadas</li>
+        <li><strong>Elegibilidad hipotecaria:</strong> Regla 30% del ingreso mensual, plazo 20 años, tasa ~11%</li>
+        <li><strong>Segmentación:</strong> SM equivalentes base ene 2026 (SM = $8,346.42/mes zona general)</li>
+        <li><strong>Informalidad:</strong> TIL1 = ocupados vulnerables por naturaleza de unidad + sin reconocimiento laboral</li>
+        <li><strong>TOSI1:</strong> Ocupados en sector informal (micronegocios no registrados)</li>
+        <li><strong>TCCO:</strong> Condiciones críticas = jornada insuficiente + ingreso inadecuado</li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <h3>Definiciones clave</h3>
+      <ul>
+        <li><strong>PEA:</strong> Población de 15+ que trabajó o buscó trabajo activamente</li>
+        <li><strong>TD:</strong> Desocupados / PEA</li>
+        <li><strong>Subocupación:</strong> Ocupados que necesitan y pueden trabajar más horas</li>
+        <li><strong>PNEA Disponible:</strong> No activos pero disponibles para trabajar</li>
+        <li><strong>Demanda hipotecaria solvente:</strong> Ocupados formales con ingreso >2 SM</li>
+        <li><strong>Autoconstrucción:</strong> Edificación sin participación empresarial formal</li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <h3>Herramientas & tecnología</h3>
+      <ul>
+        <li>Visualización: Chart.js 4.4.1</li>
+        <li>Tipografía: IBM Plex Sans/Mono + Playfair Display</li>
+        <li>Paleta: Navy / Teal / Gold editorial (Homepty Design System)</li>
+        <li>Framework analítico: Homepty Hypergraph v3.0</li>
+        <li>Modelado: Python (statsmodels, scikit-learn)</li>
+        <li>Dashboard: HTML5 autocontenido, sin dependencias externas (excepto CDN)</li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <h3>Referencias académicas</h3>
+      <ul>
+        <li>González Tejeda, L. (2024). Spatial econometrics of housing valuation. <em>Working Paper</em>.</li>
+        <li>Villalobos, E. & González, L. (2026). <em>The Homepty Hypergraph</em>, v3.0.</li>
+        <li>INEGI (2026). Ficha metodológica ENOE.</li>
+        <li>CONEVAL. Medición de pobreza multidimensional.</li>
+        <li>OIT. Resoluciones CIET 13ª–20ª.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<footer class="footer">
+  <div class="footer-author">Dr. Leonardo González Tejeda</div>
+  <div class="footer-role">Chief Information Officer (CIO) · Homepty</div>
+  <div class="footer-legal">
+    Datos: INEGI · ENOE · Boletín 201/26 · febrero 2026 · Publicado 27 mar 2026<br>
+    Dashboard generado el 29 de marzo de 2026 · Homepty Research · Todos los derechos reservados<br>
+    Las proyecciones son estimaciones analíticas y no constituyen pronósticos oficiales.
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.tab-btn').forEach(btn=>{btn.addEventListener('click',()=>{document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));btn.classList.add('active');document.getElementById('tab-'+btn.dataset.tab).classList.add('active');});});
+Chart.defaults.color='#94a3b8';Chart.defaults.borderColor='rgba(42,58,82,0.5)';Chart.defaults.font.family="'IBM Plex Sans', sans-serif";Chart.defaults.font.size=11;Chart.defaults.plugins.legend.labels.boxWidth=12;Chart.defaults.plugins.legend.labels.padding=16;Chart.defaults.plugins.tooltip.backgroundColor='#1a2233';Chart.defaults.plugins.tooltip.borderColor='#2a3a52';Chart.defaults.plugins.tooltip.borderWidth=1;Chart.defaults.plugins.tooltip.cornerRadius=6;Chart.defaults.plugins.tooltip.padding=10;
+const TEAL='#2dd4bf',GOLD='#f59e0b',ROSE='#f43f5e',BLUE='#3b82f6',VIOLET='#8b5cf6',EMERALD='#10b981';const TEAL30='rgba(45,212,191,0.3)',GOLD30='rgba(245,158,11,0.3)',ROSE30='rgba(244,63,94,0.3)',BLUE30='rgba(59,130,246,0.3)',VIOLET30='rgba(139,92,246,0.3)';const years=['2021','2022','2023','2024','2025','2026'];
+new Chart('chPEA',{type:'bar',data:{labels:years,datasets:[{label:'PEA Total (M)',data:[55.2,58.2,60.0,60.9,60.7,61.9],backgroundColor:TEAL30,borderColor:TEAL,borderWidth:1.5},{label:'Ocupada (M)',data:[52.8,56.1,58.3,59.4,59.2,60.3],backgroundColor:BLUE30,borderColor:BLUE,borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{beginAtZero:false,min:50}}}});
+new Chart('chTD',{type:'line',data:{labels:years,datasets:[{label:'Total',data:[4.4,3.7,2.7,2.5,2.5,2.6],borderColor:TEAL,backgroundColor:TEAL30,fill:true,tension:0.3},{label:'Mujeres',data:[4.2,3.8,3.1,2.6,2.6,2.8],borderColor:VIOLET,borderDash:[5,3],tension:0.3},{label:'Hombres',data:[4.5,3.7,2.4,2.3,2.5,2.5],borderColor:GOLD,borderDash:[5,3],tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:1.5,max:5}}}});
+new Chart('chSub',{type:'line',data:{labels:years,datasets:[{label:'Total',data:[13.8,9.2,7.4,6.5,6.3,7.0],borderColor:GOLD,backgroundColor:GOLD30,fill:true,tension:0.3},{label:'Mujeres',data:[14.9,8.9,7.1,6.3,6.2,6.6],borderColor:VIOLET,borderDash:[5,3],tension:0.3},{label:'Hombres',data:[13.2,9.5,7.5,6.6,6.3,7.2],borderColor:TEAL,borderDash:[5,3],tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:4,max:16}}}});
+new Chart('chInf',{type:'line',data:{labels:years,datasets:[{label:'Total',data:[55.3,54.6,55.5,54.5,54.5,54.8],borderColor:ROSE,backgroundColor:ROSE30,fill:true,tension:0.3},{label:'Mujeres',data:[55.7,53.7,56.4,56.0,55.0,54.8],borderColor:VIOLET,borderDash:[5,3],tension:0.3},{label:'Hombres',data:[55.1,55.2,54.9,53.4,54.2,54.8],borderColor:TEAL,borderDash:[5,3],tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:52,max:57}}}});
+new Chart('chPoblacion',{type:'bar',data:{labels:['PEA\nOcupada','PEA\nDesocupada','PNEA\nDisponible','PNEA\nNo disponible'],datasets:[{label:'Mujeres (M)',data:[24.5,0.69,3.28,27.13],backgroundColor:'rgba(139,92,246,0.6)',borderColor:VIOLET,borderWidth:1},{label:'Hombres (M)',data:[35.8,0.91,1.76,10.81],backgroundColor:'rgba(45,212,191,0.5)',borderColor:TEAL,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false,scales:{x:{stacked:true},y:{stacked:true}}}});
+new Chart('chComplementarias',{type:'bar',data:{labels:['Participación','TD','TOPD1','Presión\nGral','Trabajo\nAsalar.','Subocup.','Cond.\nCríticas','Informal.','Sector\nInformal'],datasets:[{label:'Feb 2025',data:[58.7,2.5,8.6,5.0,66.5,6.3,38.9,54.5,28.9],backgroundColor:'rgba(100,116,139,0.5)',borderColor:'#64748b',borderWidth:1},{label:'Feb 2026',data:[59.0,2.6,9.2,5.4,65.8,7.0,39.3,54.8,29.7],backgroundColor:'rgba(45,212,191,0.5)',borderColor:TEAL,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y'}});
+new Chart('chPosicion',{type:'doughnut',data:{labels:['Subordinados remunerados','Cuenta propia','Empleadores','No remunerados'],datasets:[{data:[68.7,22.8,5.3,3.2],backgroundColor:[TEAL,GOLD,BLUE,VIOLET],borderColor:'#1a2233',borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'right'}}}});
+new Chart('chSector',{type:'bar',data:{labels:['Servicios diversos','Comercio','Manufacturera','Servicios sociales','Construcción','Restaurantes/Aloj.','Agropecuario','Serv. profesionales','Transporte/Com.','Gobierno','Extractiva/Elect.'],datasets:[{label:'Feb 2025 (%)',data:[10.1,19.7,16.1,8.5,8.0,8.3,10.6,8.0,5.7,3.5,0.8],backgroundColor:'rgba(100,116,139,0.4)',borderColor:'#64748b',borderWidth:1},{label:'Feb 2026 (%)',data:[10.3,19.6,16.2,8.5,8.0,8.1,10.2,7.9,6.0,3.9,0.7],backgroundColor:'rgba(45,212,191,0.5)',borderColor:TEAL,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',scales:{x:{max:22}}}});
+new Chart('chIngresos',{type:'bar',data:{labels:['Hasta 1 SM','1–2 SM','2–3 SM','3–5 SM','>5 SM','Sin ingreso','No especif.'],datasets:[{label:'Feb 2025 (%)',data:[47.0,24.0,4.6,2.1,0.8,4.3,17.2],backgroundColor:'rgba(100,116,139,0.4)',borderColor:'#64748b',borderWidth:1},{label:'Feb 2026 (%)',data:[46.9,30.5,6.5,2.4,0.8,4.3,8.6],backgroundColor:'rgba(245,158,11,0.5)',borderColor:GOLD,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false}});
+new Chart('chEdad',{type:'doughnut',data:{labels:['15–24 años','25–44 años','45–64 años','65+ años'],datasets:[{data:[34.1,47.4,17.4,1.2],backgroundColor:[TEAL,BLUE,GOLD,VIOLET],borderColor:'#1a2233',borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'right'}}}});
+new Chart('chDuracion',{type:'bar',data:{labels:['≤1 mes','1–3 meses','3–6 meses','6–12 meses','>1 año','No espec.'],datasets:[{label:'Feb 2025',data:[43.8,35.8,8.0,4.3,3.1,5.0],backgroundColor:'rgba(100,116,139,0.4)'},{label:'Feb 2026',data:[41.5,38.4,8.5,4.1,3.4,4.0],backgroundColor:'rgba(59,130,246,0.5)',borderColor:BLUE,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false}});
+new Chart('chHipoteca',{type:'bar',data:{labels:['Hasta 1 SM\n(28.3M)','1–2 SM\n(18.4M)','2–3 SM\n(3.9M)','3–5 SM\n(1.4M)','>5 SM\n(0.5M)','Sin ingreso\n(2.6M)','No espec.\n(5.2M)'],datasets:[{label:'Ocupados (millones)',data:[28.3,18.4,3.9,1.4,0.5,2.6,5.2],backgroundColor:[ROSE30,GOLD30,'rgba(16,185,129,0.4)','rgba(45,212,191,0.5)','rgba(59,130,246,0.5)','rgba(100,116,139,0.3)','rgba(100,116,139,0.2)'],borderColor:[ROSE,GOLD,EMERALD,TEAL,BLUE,'#64748b','#475569'],borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{title:{display:true,text:'Millones de ocupados'}}}}});
+new Chart('chFormalInformal',{type:'doughnut',data:{labels:['Formal (acceso a crédito)','Informal (sin acceso)'],datasets:[{data:[27.2,33.0],backgroundColor:[TEAL,ROSE],borderColor:'#1a2233',borderWidth:3}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}}}});
+new Chart('chDemandaViv',{type:'bar',data:{labels:['Hipotecario\nbancario','INFONAVIT /\nFOVISSSTE','Vivienda social\n/ subsidio','Autoconstrucción\n/ informal','Renta\n/ sin acceso'],datasets:[{label:'Millones de ocupados (est.)',data:[5.8,15.2,6.4,27.0,5.9],backgroundColor:[TEAL30,BLUE30,GOLD30,ROSE30,VIOLET30],borderColor:[TEAL,BLUE,GOLD,ROSE,VIOLET],borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{title:{display:true,text:'Millones (est.)'}}}}});
+new Chart('chUrbanRural',{type:'bar',data:{labels:['Informalidad','Sector\nInformal','Cond.\nCríticas','Subocupación','TD','Participación','Trabajo\nAsalariado'],datasets:[{label:'Áreas +100k hab',data:[42.0,25.6,35.8,6.1,3.1,60.4,70.4],backgroundColor:'rgba(45,212,191,0.5)',borderColor:TEAL,borderWidth:1},{label:'Áreas −100k hab',data:[68.2,34.1,43.0,7.9,2.0,57.6,60.9],backgroundColor:'rgba(244,63,94,0.5)',borderColor:ROSE,borderWidth:1},{label:'32 ciudades',data:[44.0,27.3,35.5,5.7,3.0,60.2,70.0],backgroundColor:'rgba(139,92,246,0.4)',borderColor:VIOLET,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false}});
+new Chart('chPartGenero',{type:'line',data:{labels:years,datasets:[{label:'Mujeres',data:[40.9,43.5,45.7,46.6,45.0,45.3],borderColor:VIOLET,backgroundColor:VIOLET30,fill:true,tension:0.3},{label:'Hombres',data:[74.3,76.1,76.5,75.8,74.4,74.5],borderColor:TEAL,backgroundColor:TEAL30,fill:true,tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:35,max:80}}}});
+new Chart('chBrechas',{type:'bar',data:{labels:['Participación','TD','Subocupación','Trabajo asal.','Informalidad','Cond. críticas'],datasets:[{label:'Brecha H–M (pp)',data:[29.2,-0.3,0.6,-1.9,0.0,7.5],backgroundColor:[TEAL30,ROSE30,TEAL30,ROSE30,'rgba(100,116,139,0.3)',TEAL30],borderColor:[TEAL,ROSE,TEAL,ROSE,'#64748b',TEAL],borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}}}});
+new Chart('chPosGenero',{type:'bar',data:{labels:['Subordinados\nremunerados','Cuenta propia','Empleadores','No remunerados'],datasets:[{label:'Mujeres (%)',data:[68.7,23.5,3.1,4.7],backgroundColor:'rgba(139,92,246,0.5)',borderColor:VIOLET,borderWidth:1},{label:'Hombres (%)',data:[68.7,22.4,6.8,2.1],backgroundColor:'rgba(45,212,191,0.5)',borderColor:TEAL,borderWidth:1}]},options:{responsive:true,maintainAspectRatio:false}});
+const mLabels=['E22','F','M','A','M','J','J','A','S','O','N','D','E23','F','M','A','M','J','J','A','S','O','N','D','E24','F','M','A','M','J','J','A','S','O','N','D','E25','F','M','A','M','J','J','A','S','O','N','D','E26','F','M','A','M','J','J','A','S','O','N','D','E27','F','M','A','M','J','J','A','S','O','N','D','E28','F','M','A','M','J'];
+const tdHist=[3.8,3.7,3.3,3.1,3.0,3.2,3.3,3.4,3.3,3.1,2.9,2.8,2.7,2.7,2.6,2.5,2.4,2.7,2.8,2.9,2.8,2.6,2.5,2.5,2.5,2.5,2.4,2.3,2.4,2.6,2.7,2.8,2.7,2.5,2.4,2.3,2.4,2.5,2.4,2.3,2.5,2.7,2.8,2.9,2.8,2.6,2.5,2.6,2.6,2.7];
+const tdForecast=[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.7,2.7,2.8,2.8,2.8,2.7,2.7,2.8,2.9,2.9,2.8,2.7,2.8,2.8,2.9,2.9,2.8,2.8,2.8,2.9,2.9,2.8,2.8,2.8,2.9,2.9,2.9,2.8,2.8];
+const tdUp95=tdForecast.map((v,i)=>v!==null?v+0.3+(i-49)*0.008:null);
+const tdDn95=tdForecast.map((v,i)=>v!==null?Math.max(v-0.3-(i-49)*0.008,1.8):null);
+const tdUp80=tdForecast.map((v,i)=>v!==null?v+0.15+(i-49)*0.004:null);
+const tdDn80=tdForecast.map((v,i)=>v!==null?Math.max(v-0.15-(i-49)*0.004,2.0):null);
+new Chart('chForecastTD',{type:'line',data:{labels:mLabels,datasets:[{label:'Observada',data:tdHist.concat(Array(mLabels.length-tdHist.length).fill(null)),borderColor:TEAL,borderWidth:2,pointRadius:0,tension:0.3},{label:'Pronóstico central',data:tdForecast,borderColor:GOLD,borderWidth:2,borderDash:[6,3],pointRadius:0,tension:0.3},{label:'IC 80%',data:tdUp80,borderColor:'transparent',backgroundColor:'rgba(245,158,11,0.15)',fill:'+1',pointRadius:0,tension:0.3},{label:'IC 80% low',data:tdDn80,borderColor:'transparent',backgroundColor:'transparent',pointRadius:0,tension:0.3},{label:'IC 95%',data:tdUp95,borderColor:'rgba(245,158,11,0.2)',borderWidth:1,backgroundColor:'rgba(245,158,11,0.06)',fill:'+1',pointRadius:0,tension:0.3},{label:'IC 95% low',data:tdDn95,borderColor:'rgba(245,158,11,0.2)',borderWidth:1,backgroundColor:'transparent',pointRadius:0,tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{filter:i=>!i.text.includes('low')}}},scales:{y:{min:1.5,max:4.5,title:{display:true,text:'% PEA'}},x:{ticks:{maxTicksLimit:20}}}}});
+new Chart('chForecastInf',{type:'line',data:{labels:['2022','2023','2024','2025','2026','2027','2028'],datasets:[{label:'Observada',data:[54.6,55.5,54.5,54.5,54.8,null,null],borderColor:ROSE,borderWidth:2,tension:0.3,pointRadius:3},{label:'Pronóstico',data:[null,null,null,null,54.8,54.5,54.3],borderColor:GOLD,borderDash:[6,3],borderWidth:2,tension:0.3,pointRadius:3},{label:'Banda sup.',data:[null,null,null,null,54.8,55.5,55.8],borderColor:'transparent',backgroundColor:'rgba(245,158,11,0.1)',fill:'+1',pointRadius:0,tension:0.3},{label:'Banda inf.',data:[null,null,null,null,54.8,53.5,52.8],borderColor:'transparent',backgroundColor:'transparent',pointRadius:0,tension:0.3}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:51,max:57}},plugins:{legend:{labels:{filter:i=>!i.text.includes('anda')}}}}});
+new Chart('chForecastViv',{type:'line',data:{labels:['2022','2023','2024','2025','2026','2027','2028'],datasets:[{label:'Demanda hipotecaria solvente (M)',data:[5.1,5.4,5.6,5.7,5.8,null,null],borderColor:TEAL,borderWidth:2,tension:0.3,pointRadius:3},{label:'Pronóstico base',data:[null,null,null,null,5.8,5.9,6.1],borderColor:GOLD,borderDash:[6,3],borderWidth:2,tension:0.3,pointRadius:3},{label:'Déficit habitacional est.',data:[8.5,8.7,8.9,9.1,9.2,9.4,9.5],borderColor:ROSE,borderDash:[3,3],borderWidth:1.5,tension:0.3,pointRadius:2}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:4,max:11,title:{display:true,text:'Millones de hogares'}}}}});
+new Chart('chEditorial',{type:'bar',data:{labels:['Áreas +100k hab.','Nacional','Áreas −100k hab.'],datasets:[{label:'Informalidad laboral (%)',data:[42.0,54.8,68.2],backgroundColor:[TEAL30,'rgba(245,158,11,0.4)',ROSE30],borderColor:[TEAL,GOLD,ROSE],borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{min:30,max:75,title:{display:true,text:'% de población ocupada'}}}}});
+</script>
+</body>
+</html>

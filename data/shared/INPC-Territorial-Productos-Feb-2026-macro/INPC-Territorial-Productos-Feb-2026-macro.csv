@@ -1,0 +1,51 @@
+tipo,nombre,var_pct_mensual,incidencia_pp,categoria,desv_vs_promedio,is_real
+ciudad_alta,"Veracruz, Ver.",1.04,,,0.54,1
+ciudad_alta,"Atlacomulco, Méx.",0.92,,,0.42000000000000004,1
+ciudad_alta,"Izúcar de Mat., Pue.",0.84,,,0.33999999999999997,1
+ciudad_alta,"Chetumal, Q. Roo",0.83,,,0.32999999999999996,1
+ciudad_alta,"Tlaxcala, Tlax.",0.79,,,0.29000000000000004,1
+ciudad_alta,"Puebla, Pue.",0.78,,,0.28,1
+ciudad_alta,"Jacona, Mich.",0.72,,,0.21999999999999997,1
+ciudad_alta,"Campeche, Camp.",0.71,,,0.20999999999999996,1
+ciudad_alta,"Pachuca, Hgo.",0.69,,,0.18999999999999995,1
+ciudad_alta,"Tepic, Nay.",0.66,,,0.16000000000000003,1
+ciudad_baja,"Matamoros, Tamps.",-0.04,,,-0.54,1
+ciudad_baja,"Cd. Jiménez, Chih.",-0.02,,,-0.52,1
+ciudad_baja,"Oaxaca, Oax.",0.11,,,-0.39,1
+ciudad_baja,"Tijuana, B.C.",0.12,,,-0.38,1
+ciudad_baja,"Tapachula, Chis.",0.18,,,-0.32,1
+ciudad_baja,"Acapulco, Gro.",0.19,,,-0.31,1
+ciudad_baja,"Córdoba, Ver.",0.28,,,-0.21999999999999997,1
+ciudad_baja,"Monterrey, N.L.",0.29,,,-0.21000000000000002,1
+ciudad_baja,"La Paz, B.C.S.",0.29,,,-0.21000000000000002,1
+ciudad_baja,"Tampico, Tamps.",0.3,,,-0.2,1
+entidad_alta,Veracruz,0.8,,,0.3,1
+entidad_alta,Tlaxcala,0.79,,,0.29,1
+entidad_alta,Puebla,0.79,,,0.29,1
+entidad_alta,Campeche,0.71,,,0.21,1
+entidad_alta,Quintana Roo,0.68,,,0.18,1
+entidad_baja,Tamaulipas,0.12,,,-0.38,1
+entidad_baja,Oaxaca,0.21,,,-0.29,1
+entidad_baja,Baja California,0.24,,,-0.26,1
+entidad_baja,Nuevo León,0.29,,,-0.21,1
+entidad_baja,Baja California Sur,0.29,,,-0.21,1
+producto_alza,Jitomate,22.51,0.115,Agropecuario,,1
+producto_alza,Papa y tubérculos,20.86,0.048,Agropecuario,,1
+producto_alza,Loncherías fondas taquerías,0.8,0.043,Servicio,,1
+producto_alza,Vivienda propia,0.28,0.039,Vivienda,,1
+producto_alza,Tomate verde,18.89,0.034,Agropecuario,,1
+producto_alza,Limón,25.97,0.026,Agropecuario,,1
+producto_alza,Plátanos,10.79,0.022,Agropecuario,,1
+producto_alza,Otros alimentos cocinados,0.86,0.019,Servicio,,1
+producto_alza,Cigarrillos,2.27,0.017,Mercancía,,1
+producto_alza,Restaurantes y similares,0.53,0.016,Servicio,,1
+producto_baja,Gas doméstico LP,-1.84,-0.025,Energético,,1
+producto_baja,Huevo,-2.63,-0.024,Pecuario,,1
+producto_baja,Pollo,-1.29,-0.022,Pecuario,,1
+producto_baja,Cebolla,-8.4,-0.017,Agropecuario,,1
+producto_baja,Carne de cerdo,-1.38,-0.013,Pecuario,,1
+producto_baja,Desodorantes personales,-1.41,-0.007,Mercancía,,1
+producto_baja,Gasolina bajo octanaje,-0.15,-0.007,Energético,,1
+producto_baja,Chile serrano,-6.76,-0.007,Agropecuario,,1
+producto_baja,Frijol,-1.81,-0.006,Agropecuario,,1
+producto_baja,Calabacita,-4.7,-0.006,Agropecuario,,1

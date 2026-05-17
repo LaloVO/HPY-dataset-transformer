@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGPERSE · Remuneraciones & Vivienda en México · Homepty Intelligence</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root {
+  --navy: #0a1628;
+  --navy-mid: #0f2140;
+  --navy-light: #162d50;
+  --teal: #00bfa5;
+  --teal-dim: rgba(0,191,165,0.15);
+  --gold: #f5a623;
+  --gold-dim: rgba(245,166,35,0.15);
+  --coral: #ff6b6b;
+  --coral-dim: rgba(255,107,107,0.12);
+  --blue-acc: #4fc3f7;
+  --lavender: #b388ff;
+  --white: #f0f4f8;
+  --gray: #8899aa;
+  --gray-light: #c0cdd8;
+  --border: rgba(255,255,255,0.06);
+  --glass: rgba(15,33,64,0.65);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:'IBM Plex Sans',sans-serif;
+  background:var(--navy);
+  color:var(--white);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+body::before {
+  content:'';
+  position:fixed; top:0; left:0; width:100%; height:100%;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(0,191,165,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 85% 80%, rgba(245,166,35,0.05) 0%, transparent 50%),
+    radial-gradient(ellipse 40% 40% at 50% 50%, rgba(79,195,247,0.03) 0%, transparent 50%);
+  pointer-events:none; z-index:0;
+}
+.masthead {
+  position:relative; z-index:1;
+  padding:32px 48px 24px;
+  border-bottom:1px solid var(--border);
+  display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:16px;
+}
+.masthead-brand { display:flex; align-items:center; gap:14px; }
+.brand-mark {
+  width:44px; height:44px;
+  background:linear-gradient(135deg,var(--teal),var(--blue-acc));
+  border-radius:10px;
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Playfair Display',serif; font-weight:900; font-size:22px; color:var(--navy);
+}
+.brand-text h1 { font-family:'Playfair Display',serif; font-size:26px; font-weight:700; letter-spacing:-0.5px; line-height:1.15; }
+.brand-text h1 span { color:var(--teal); }
+.brand-text p { font-size:12px; color:var(--gray); text-transform:uppercase; letter-spacing:2.5px; margin-top:2px; }
+.masthead-meta { text-align:right; font-size:12px; color:var(--gray); }
+.masthead-meta .date { font-family:'IBM Plex Mono',monospace; color:var(--teal); font-size:13px; }
+.masthead-meta .author { margin-top:4px; }
+.masthead-meta .author strong { color:var(--gold); font-weight:600; }
+.hero-strip {
+  position:relative; z-index:1;
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:1px; background:var(--border);
+  border-bottom:1px solid var(--border);
+}
+.hero-card { background:var(--navy); padding:28px 32px; display:flex; flex-direction:column; gap:6px; transition:background .25s; }
+.hero-card:hover { background:var(--navy-mid); }
+.hero-card .label { font-size:11px; text-transform:uppercase; letter-spacing:2px; color:var(--gray); }
+.hero-card .value { font-family:'Playfair Display',serif; font-size:36px; font-weight:700; line-height:1; }
+.hero-card .sub { font-family:'IBM Plex Mono',monospace; font-size:13px; display:flex; gap:14px; }
+.hero-card .sub .pos { color:var(--teal); }
+.hero-card .sub .neg { color:var(--coral); }
+.hero-card .sub .flat { color:var(--gray); }
+.tab-bar { position:sticky; top:0; z-index:100; display:flex; gap:0; background:var(--navy-mid); border-bottom:2px solid var(--teal); overflow-x:auto; }
+.tab-btn { border:none; background:none; color:var(--gray); font-family:'IBM Plex Sans',sans-serif; font-size:13px; font-weight:500; padding:14px 28px; cursor:pointer; text-transform:uppercase; letter-spacing:1.5px; white-space:nowrap; border-bottom:3px solid transparent; transition:all .2s; }
+.tab-btn:hover { color:var(--white); background:rgba(0,191,165,0.05); }
+.tab-btn.active { color:var(--teal); border-bottom-color:var(--teal); background:rgba(0,191,165,0.08); }
+.tab-panel { display:none; position:relative; z-index:1; }
+.tab-panel.active { display:block; }
+.section { padding:40px 48px; }
+.section-title { font-family:'Playfair Display',serif; font-size:22px; font-weight:700; margin-bottom:6px; }
+.section-sub { font-size:13px; color:var(--gray); margin-bottom:28px; max-width:720px; line-height:1.6; }
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.grid-3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; }
+.card { background:var(--navy-mid); border:1px solid var(--border); border-radius:14px; padding:28px; position:relative; overflow:hidden; }
+.card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,var(--teal),var(--blue-acc)); opacity:0; transition:opacity .3s; }
+.card:hover::before { opacity:1; }
+.card-title { font-size:13px; text-transform:uppercase; letter-spacing:1.8px; color:var(--gray); margin-bottom:16px; }
+.chart-wrap { position:relative; height:320px; }
+.chart-wrap.tall { height:420px; }
+.chart-wrap.short { height:260px; }
+.editorial { max-width:780px; margin:0 auto; font-size:16.5px; line-height:1.85; color:var(--gray-light); }
+.editorial h2 { font-family:'Playfair Display',serif; font-size:30px; font-weight:700; color:var(--white); margin:48px 0 18px; line-height:1.25; }
+.editorial h2:first-child { margin-top:0; }
+.editorial h3 { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--teal); margin:36px 0 12px; }
+.editorial p { margin-bottom:18px; }
+.editorial .pullquote { border-left:4px solid var(--gold); padding:16px 24px; margin:32px 0; font-family:'Playfair Display',serif; font-size:20px; font-style:italic; color:var(--white); line-height:1.5; background:var(--gold-dim); border-radius:0 10px 10px 0; }
+.editorial .stat-inline { display:inline-block; font-family:'IBM Plex Mono',monospace; background:var(--teal-dim); color:var(--teal); padding:2px 8px; border-radius:4px; font-size:14px; font-weight:500; }
+.editorial .kicker { font-size:12px; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:8px; }
+.data-table-wrap { overflow-x:auto; }
+table.dt { width:100%; border-collapse:collapse; font-size:13px; }
+table.dt th { text-align:left; padding:10px 14px; font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:var(--gray); border-bottom:2px solid var(--teal); position:sticky; top:0; background:var(--navy-mid); }
+table.dt td { padding:9px 14px; border-bottom:1px solid var(--border); font-family:'IBM Plex Mono',monospace; font-size:12.5px; }
+table.dt tr:hover td { background:rgba(0,191,165,0.04); }
+.v-pos { color:var(--teal); }
+.v-neg { color:var(--coral); }
+.resource-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+.resource-card { background:var(--navy-mid); border:1px solid var(--border); border-radius:12px; padding:24px; transition:border-color .3s; }
+.resource-card:hover { border-color:var(--teal); }
+.resource-card h4 { font-size:14px; font-weight:600; margin-bottom:8px; color:var(--white); }
+.resource-card p { font-size:13px; color:var(--gray); line-height:1.6; }
+.resource-card a { color:var(--teal); text-decoration:none; font-size:12px; font-family:'IBM Plex Mono',monospace; }
+.foot { border-top:1px solid var(--border); padding:28px 48px; display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--gray); position:relative; z-index:1; }
+.foot a { color:var(--teal); text-decoration:none; }
+.proj-box { background:linear-gradient(135deg, rgba(0,191,165,0.08), rgba(79,195,247,0.06)); border:1px solid rgba(0,191,165,0.2); border-radius:12px; padding:24px; margin-top:12px; }
+.proj-box h4 { font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:var(--teal); margin-bottom:12px; }
+.proj-row { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border); font-family:'IBM Plex Mono',monospace; font-size:13px; }
+.proj-row:last-child { border:none; }
+.corr-grid { display:grid; grid-template-columns:auto repeat(5,1fr); gap:2px; font-size:11px; font-family:'IBM Plex Mono',monospace; }
+.corr-cell { padding:12px 8px; text-align:center; border-radius:4px; font-weight:500; }
+.corr-header { color:var(--gray); font-size:10px; text-transform:uppercase; letter-spacing:0.5px; padding:8px 6px; }
+@media(max-width:900px){ .grid-2,.grid-3 { grid-template-columns:1fr; } .section { padding:24px 20px; } .masthead { padding:20px; } .editorial { font-size:15px; } }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-brand">
+    <div class="brand-mark">H</div>
+    <div class="brand-text">
+      <h1>IGPERSE <span>·</span> Remuneraciones & Vivienda</h1>
+      <p>Homepty Market Intelligence · Análisis Científico Avanzado</p>
+    </div>
+  </div>
+  <div class="masthead-meta">
+    <div class="date">31 de marzo de 2026 · Boletín 203/26</div>
+    <div class="author"><strong>Dr. Leonardo González Tejeda</strong> · CIO, Homepty</div>
+  </div>
+</header>
+<div class="hero-strip">
+  <div class="hero-card">
+    <div class="label">IGPOSE · Personal Ocupado</div>
+    <div class="value">97.9</div>
+    <div class="sub"><span class="flat">mensual 0.0%</span><span class="neg">anual ▼1.3%</span></div>
+  </div>
+  <div class="hero-card">
+    <div class="label">IGRESE · Remuneraciones Reales</div>
+    <div class="value" style="color:var(--teal)">124.8</div>
+    <div class="sub"><span class="pos">mensual ▲0.8%</span><span class="pos">anual ▲2.7%</span></div>
+  </div>
+  <div class="hero-card">
+    <div class="label">IGREMSE · Rem. Medias Reales</div>
+    <div class="value" style="color:var(--gold)">127.3</div>
+    <div class="sub"><span class="pos">mensual ▲0.7%</span><span class="pos">anual ▲4.0%</span></div>
+  </div>
+  <div class="hero-card">
+    <div class="label">Brecha Ingreso-Vivienda</div>
+    <div class="value" style="color:var(--coral)">~7.2x</div>
+    <div class="sub"><span class="neg">Precio/Ingreso anual</span><span class="neg">▲ vs 6.8x (2024)</span></div>
+  </div>
+</div>
+<nav class="tab-bar">
+  <button class="tab-btn active" onclick="switchTab('panorama')">Panorama</button>
+  <button class="tab-btn" onclick="switchTab('series')">Series & Tendencia</button>
+  <button class="tab-btn" onclick="switchTab('correlaciones')">Correlaciones</button>
+  <button class="tab-btn" onclick="switchTab('brecha')">Brecha Vivienda</button>
+  <button class="tab-btn" onclick="switchTab('proyecciones')">Proyecciones</button>
+  <button class="tab-btn" onclick="switchTab('editorial')">Editorial</button>
+  <button class="tab-btn" onclick="switchTab('recursos')">Metodología & APIs</button>
+</nav>
+<script>
+const DATA = [
+  {p:'Ene 2024',y:2024,m:1,igpose:99.07,ig_m:-0.41,ig_a:0.01,dep:116.60,dep_m:-0.47,dep_a:0.76,ndep:18.68,ndep_m:-0.94,ndep_a:-16.25,igrese:115.77,ir_m:-0.10,ir_a:6.52,igremse:116.86,irm_m:0.38,irm_a:6.46},
+  {p:'Feb 2024',y:2024,m:2,igpose:98.96,ig_m:-0.11,ig_a:-0.13,dep:116.59,dep_m:-0.01,dep_a:0.64,ndep:18.29,ndep_m:-2.10,ndep_a:-17.55,igrese:116.63,ir_m:0.74,ir_a:6.87,igremse:117.95,irm_m:0.94,irm_a:7.02},
+  {p:'Mar 2024',y:2024,m:3,igpose:98.75,ig_m:-0.22,ig_a:-0.13,dep:116.33,dep_m:-0.22,dep_a:0.58,ndep:18.42,ndep_m:0.68,ndep_a:-15.46,igrese:117.42,ir_m:0.68,ir_a:7.09,igremse:118.95,irm_m:0.84,irm_a:7.25},
+  {p:'Abr 2024',y:2024,m:4,igpose:99.11,ig_m:0.36,ig_a:0.20,dep:116.77,dep_m:0.38,dep_a:0.80,ndep:18.67,ndep_m:1.36,ndep_a:-12.67,igrese:116.58,ir_m:-0.72,ir_a:5.53,igremse:117.51,irm_m:-1.21,irm_a:5.30},
+  {p:'May 2024',y:2024,m:5,igpose:99.04,ig_m:-0.07,ig_a:-0.11,dep:116.78,dep_m:0.01,dep_a:0.47,ndep:18.21,ndep_m:-2.45,ndep_a:-12.92,igrese:118.23,ir_m:1.41,ir_a:5.76,igremse:119.48,irm_m:1.68,irm_a:5.89},
+  {p:'Jun 2024',y:2024,m:6,igpose:98.97,ig_m:-0.06,ig_a:-0.43,dep:116.77,dep_m:-0.01,dep_a:0.20,ndep:18.05,ndep_m:-0.86,ndep_a:-13.56,igrese:118.38,ir_m:0.12,ir_a:5.16,igremse:119.57,irm_m:0.08,irm_a:5.49},
+  {p:'Jul 2024',y:2024,m:7,igpose:98.99,ig_m:0.02,ig_a:-0.64,dep:116.83,dep_m:0.05,dep_a:-0.16,ndep:17.97,ndep_m:-0.44,ndep_a:-12.12,igrese:118.10,ir_m:-0.23,ir_a:4.59,igremse:119.32,irm_m:-0.21,irm_a:5.40},
+  {p:'Ago 2024',y:2024,m:8,igpose:98.90,ig_m:-0.09,ig_a:-0.99,dep:116.74,dep_m:-0.07,dep_a:-0.56,ndep:17.96,ndep_m:-0.10,ndep_a:-10.77,igrese:119.68,ir_m:1.33,ir_a:5.30,igremse:121.00,irm_m:1.40,irm_a:6.33},
+  {p:'Sep 2024',y:2024,m:9,igpose:98.72,ig_m:-0.18,ig_a:-0.91,dep:116.53,dep_m:-0.18,dep_a:-0.53,ndep:17.86,ndep_m:-0.52,ndep_a:-10.04,igrese:119.63,ir_m:-0.04,ir_a:4.47,igremse:121.14,irm_m:0.12,irm_a:5.42},
+  {p:'Oct 2024',y:2024,m:10,igpose:98.72,ig_m:0.00,ig_a:-0.88,dep:116.55,dep_m:0.01,dep_a:-0.59,ndep:17.82,ndep_m:-0.25,ndep_a:-7.70,igrese:120.24,ir_m:0.51,ir_a:5.67,igremse:121.81,irm_m:0.55,irm_a:6.62},
+  {p:'Nov 2024',y:2024,m:11,igpose:98.80,ig_m:0.08,ig_a:-0.78,dep:116.62,dep_m:0.07,dep_a:-0.52,ndep:17.83,ndep_m:0.06,ndep_a:-6.93,igrese:121.33,ir_m:0.91,ir_a:5.54,igremse:122.83,irm_m:0.84,irm_a:6.38},
+  {p:'Dic 2024',y:2024,m:12,igpose:98.80,ig_m:0.00,ig_a:-0.68,dep:116.61,dep_m:-0.01,dep_a:-0.47,ndep:17.82,ndep_m:-0.06,ndep_a:-5.54,igrese:120.15,ir_m:-0.98,ir_a:3.68,igremse:121.61,irm_m:-0.99,irm_a:4.47},
+  {p:'Ene 2025',y:2025,m:1,igpose:99.19,ig_m:0.40,ig_a:0.12,dep:117.15,dep_m:0.47,dep_a:0.48,ndep:17.89,ndep_m:0.37,ndep_a:-4.28,igrese:121.48,ir_m:1.11,ir_a:4.94,igremse:122.44,irm_m:0.68,irm_a:4.78},
+  {p:'Feb 2025',y:2025,m:2,igpose:99.08,ig_m:-0.11,ig_a:0.11,dep:117.02,dep_m:-0.12,dep_a:0.37,ndep:17.70,ndep_m:-1.02,ndep_a:-3.22,igrese:121.86,ir_m:0.31,ir_a:4.49,igremse:123.04,irm_m:0.49,irm_a:4.31},
+  {p:'Mar 2025',y:2025,m:3,igpose:99.12,ig_m:0.05,ig_a:0.38,dep:117.12,dep_m:0.08,dep_a:0.68,ndep:17.64,ndep_m:-0.38,ndep_a:-4.24,igrese:121.53,ir_m:-0.27,ir_a:3.50,igremse:122.62,irm_m:-0.34,irm_a:3.09},
+  {p:'Abr 2025',y:2025,m:4,igpose:98.96,ig_m:-0.16,ig_a:-0.15,dep:117.03,dep_m:-0.08,dep_a:0.22,ndep:17.53,ndep_m:-0.61,ndep_a:-6.11,igrese:123.02,ir_m:1.23,ir_a:5.53,igremse:124.12,irm_m:1.22,irm_a:5.62},
+  {p:'May 2025',y:2025,m:5,igpose:98.77,ig_m:-0.20,ig_a:-0.28,dep:116.80,dep_m:-0.20,dep_a:0.02,ndep:17.56,ndep_m:0.17,ndep_a:-3.59,igrese:122.44,ir_m:-0.47,ir_a:3.56,igremse:124.01,irm_m:-0.08,irm_a:3.80},
+  {p:'Jun 2025',y:2025,m:6,igpose:98.54,ig_m:-0.23,ig_a:-0.44,dep:116.57,dep_m:-0.19,dep_a:-0.16,ndep:17.41,ndep_m:-0.85,ndep_a:-3.58,igrese:122.42,ir_m:-0.02,ir_a:3.41,igremse:124.26,irm_m:0.20,irm_a:3.92},
+  {p:'Jul 2025',y:2025,m:7,igpose:98.20,ig_m:-0.35,ig_a:-0.80,dep:116.13,dep_m:-0.38,dep_a:-0.60,ndep:17.35,ndep_m:-0.31,ndep_a:-3.46,igrese:122.76,ir_m:0.28,ir_a:3.95,igremse:124.99,irm_m:0.58,irm_a:4.75},
+  {p:'Ago 2025',y:2025,m:8,igpose:97.94,ig_m:-0.26,ig_a:-0.97,dep:115.88,dep_m:-0.22,dep_a:-0.74,ndep:17.15,ndep_m:-1.16,ndep_a:-4.48,igrese:123.04,ir_m:0.22,ir_a:2.81,igremse:125.61,irm_m:0.50,irm_a:3.82},
+  {p:'Sep 2025',y:2025,m:9,igpose:98.03,ig_m:0.08,ig_a:-0.70,dep:115.96,dep_m:0.07,dep_a:-0.49,ndep:17.16,ndep_m:0.06,ndep_a:-3.93,igrese:122.61,ir_m:-0.35,ir_a:2.49,igremse:125.08,irm_m:-0.42,irm_a:3.25},
+  {p:'Oct 2025',y:2025,m:10,igpose:98.01,ig_m:-0.02,ig_a:-0.72,dep:115.94,dep_m:-0.02,dep_a:-0.52,ndep:17.24,ndep_m:0.45,ndep_a:-3.26,igrese:123.96,ir_m:1.10,ir_a:3.10,igremse:126.58,irm_m:1.20,irm_a:3.92},
+  {p:'Nov 2025',y:2025,m:11,igpose:97.90,ig_m:-0.11,ig_a:-0.91,dep:115.82,dep_m:-0.11,dep_a:-0.69,ndep:17.15,ndep_m:-0.48,ndep_a:-3.79,igrese:123.27,ir_m:-0.56,ir_a:1.60,igremse:125.92,irm_m:-0.52,irm_a:2.52},
+  {p:'Dic 2025',y:2025,m:12,igpose:97.92,ig_m:0.01,ig_a:-0.89,dep:115.81,dep_m:0.00,dep_a:-0.68,ndep:17.20,ndep_m:0.24,ndep_a:-3.50,igrese:123.82,ir_m:0.45,ir_a:3.06,igremse:126.50,irm_m:0.46,irm_a:4.01},
+  {p:'Ene 2026',y:2026,m:1,igpose:97.87,ig_m:-0.05,ig_a:-1.33,dep:115.78,dep_m:-0.03,dep_a:-1.17,ndep:17.03,ndep_m:-0.93,ndep_a:-4.75,igrese:124.81,ir_m:0.80,ir_a:2.74,igremse:127.33,irm_m:0.66,irm_a:3.99}
+];
+const labels = DATA.map(d=>d.p);
+function switchTab(id) { document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active')); document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active')); document.getElementById('tab-'+id).classList.add('active'); event.target.classList.add('active'); }
+</script>
+</body>
+</html>

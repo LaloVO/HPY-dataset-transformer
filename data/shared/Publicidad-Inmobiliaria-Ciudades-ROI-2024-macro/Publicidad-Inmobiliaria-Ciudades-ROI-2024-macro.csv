@@ -1,0 +1,9 @@
+city,cityFull,investmentMxnM,roiPct,cplMxn,conversionPct,priceM2Mxn,txnVolumeK,leadsK,digitalSharePct,is_real
+CDMX,CDMX,1245,175,5842,3.41,42000,18.2,406,60,1
+GDL,Guadalajara,485,188,5842,3.41,35000,12.5,158,60,1
+MTY,Monterrey,628,195,5842,3.41,38000,14.8,204,60,1
+PUE,Puebla,195,168,5842,3.41,28000,6.2,64,60,1
+QRO,Querétaro,215,212,5842,5.2,32000,7.8,70,60,1
+CUN,Cancún,248,205,5842,3.41,65000,9.5,81,60,1
+TIJ,Tijuana,168,158,5842,3.41,30000,5.8,55,60,1
+MID,Mérida,145,198,3200,3.41,29000,4.2,47,60,1

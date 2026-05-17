@@ -1,0 +1,301 @@
+{
+  "source_file": "EMOE-Marzo-2026-Confianza-Empresarial-Homepty.html",
+  "persisted_path": "/data/incoming/EMOE-Marzo-2026-Confianza-Empresarial-Homepty.html",
+  "detected_format": "html",
+  "extracted_at": "2026-05-11T12:00:00Z",
+  "extraction_agent": "Data Archaeologist",
+  "boletin_reference": "INEGI Boletín 205/26, Marzo 2026",
+  "extracted_series": {
+    "kpi_igoec_global": {
+      "values": [48.4],
+      "label_source": "IGOEC Global",
+      "provenance": "real",
+      "context": { "delta_mensual": -0.4, "meses_consec_bajo_50": 13 }
+    },
+    "kpi_manufacturas": {
+      "values": [47.8],
+      "label_source": "Manufacturas",
+      "provenance": "real",
+      "context": { "delta_mensual": -0.5, "meses_consec_bajo_50": 13 }
+    },
+    "kpi_construccion": {
+      "values": [47.8],
+      "label_source": "Construcción",
+      "provenance": "real",
+      "context": { "delta_mensual": 1.3, "meses_consec_bajo_50": 19 }
+    },
+    "kpi_comercio": {
+      "values": [48.8],
+      "label_source": "Comercio",
+      "provenance": "real",
+      "context": { "delta_mensual": 0.1, "meses_consec_bajo_50": 13 }
+    },
+    "kpi_servicios": {
+      "values": [48.5],
+      "label_source": "Servicios",
+      "provenance": "real",
+      "context": { "delta_mensual": -0.9, "meses_consec_bajo_50": 6 }
+    },
+    "igoec_global_monthly": {
+      "values": [51.43, 50.06, 49.28, 48.61, 48.65, 48.62, 48.96, 49.32, 49.34, 48.54, 48.38, 48.21, 48.06, 48.75, 48.35],
+      "label_source": "IGOEC Global",
+      "provenance": "real"
+    },
+    "manufacturas_monthly": {
+      "values": [51.65, 50.29, 49.93, 48.33, 49.49, 49.22, 49.32, 49.28, 49.26, 48.98, 48.60, 48.52, 48.29, 48.22, 47.76],
+      "label_source": "Manufacturas",
+      "provenance": "real"
+    },
+    "construccion_monthly": {
+      "values": [48.10, 46.77, 46.85, 46.68, 46.36, 47.48, 47.05, 46.20, 46.49, 45.85, 46.05, 45.06, 45.50, 46.53, 47.84],
+      "label_source": "Construcción",
+      "provenance": "real"
+    },
+    "comercio_monthly": {
+      "values": [52.46, 50.56, 49.19, 47.26, 46.76, 47.55, 47.15, 48.50, 48.19, 47.87, 47.73, 47.73, 47.14, 48.71, 48.77],
+      "label_source": "Comercio",
+      "provenance": "real"
+    },
+    "servicios_monthly": {
+      "values": [51.49, 50.37, 49.52, 49.82, 49.69, 49.12, 50.11, 50.38, 50.54, 49.23, 49.08, 48.96, 48.94, 49.47, 48.52],
+      "label_source": "Servicios",
+      "provenance": "real"
+    },
+    "invertir_manufacturas_monthly": {
+      "values": [36.5, 36.0, 38.0, 35.5, 36.0, 35.8, 35.5, 35.2, 35.0, 34.8, 34.5, 34.2, 34.8, 34.7, 34.0],
+      "label_source": "Manufacturas — Momento adecuado para invertir",
+      "provenance": "real"
+    },
+    "invertir_construccion_monthly": {
+      "values": [23.2, 22.5, 21.0, 22.8, 23.1, 24.5, 24.0, 23.0, 23.5, 22.0, 22.8, 21.5, 23.2, 23.2, 25.9],
+      "label_source": "Construcción — Momento adecuado para invertir",
+      "provenance": "real"
+    },
+    "invertir_comercio_monthly": {
+      "values": [30.5, 30.0, 29.5, 29.0, 28.5, 29.0, 29.5, 30.0, 29.8, 29.5, 29.8, 30.0, 31.3, 31.3, 29.6],
+      "label_source": "Comercio — Momento adecuado para invertir",
+      "provenance": "real"
+    },
+    "invertir_servicios_monthly": {
+      "values": [31.0, 30.5, 30.8, 31.0, 31.5, 32.0, 32.5, 32.0, 31.5, 31.0, 31.5, 32.5, 33.6, 33.6, 34.1],
+      "label_source": "Servicios — Momento adecuado para invertir",
+      "provenance": "real"
+    },
+    "ice_manufacturas_components_mar26": {
+      "values": [34.0, 47.9, 51.5, 50.3, 55.5],
+      "label_source": "Manufacturas (ICE: 47.8) — Componentes a-e",
+      "provenance": "real",
+      "context": {
+        "component_labels": ["Momento adecuado para invertir", "Sit. económica presente país", "Sit. económica futura país", "Sit. económica presente empresa", "Sit. económica futura empresa"],
+        "delta_mensual": [-0.7, -0.2, -0.6, -0.2, -0.3],
+        "delta_anual": [-4.0, -1.0, -1.4, -2.4, -2.0],
+        "meses_consec_bajo_50": [152, 15, 67, 3, 267]
+      }
+    },
+    "ice_construccion_components_mar26": {
+      "values": [25.9, 46.8, 54.1, 50.3, 61.5],
+      "label_source": "Construcción (ICE: 47.8) — Componentes a-e",
+      "provenance": "real",
+      "context": {
+        "component_labels": ["Momento adecuado para invertir", "Sit. económica presente país", "Sit. económica futura país", "Sit. económica presente empresa", "Sit. económica futura empresa"],
+        "delta_mensual": [2.7, 1.2, 0.7, 0.5, 0.9],
+        "delta_anual": [4.9, 1.7, -0.6, -1.4, 0.4],
+        "meses_consec_bajo_50": [178, 24, 70, 1, 178]
+      }
+    },
+    "ice_comercio_components_mar26": {
+      "values": [29.6, 47.3, 55.6, 51.9, 59.4],
+      "label_source": "Comercio (ICE: 48.8) — Componentes a-e",
+      "provenance": "real",
+      "context": {
+        "component_labels": ["Momento adecuado para invertir", "Sit. económica presente país", "Sit. económica futura país", "Sit. económica presente empresa", "Sit. económica futura empresa"],
+        "delta_mensual": [-1.7, 0.0, 1.8, -0.7, 0.8],
+        "delta_anual": [0.1, -0.6, 0.8, -0.9, -1.4],
+        "meses_consec_bajo_50": [83, 14, 110, 61, 178]
+      }
+    },
+    "ice_servicios_components_mar26": {
+      "values": [34.1, 46.5, 53.8, 50.6, 57.6],
+      "label_source": "Servicios Privados No Financieros (ICE: 48.5) — Componentes a-e",
+      "provenance": "real",
+      "context": {
+        "component_labels": ["Momento adecuado para invertir", "Sit. económica presente país", "Sit. económica futura país", "Sit. económica presente empresa", "Sit. económica futura empresa"],
+        "delta_mensual": [0.5, -1.3, -1.3, -1.6, -1.0],
+        "delta_anual": [3.3, -2.0, -0.8, -2.9, -2.6],
+        "meses_consec_bajo_50": [26, 14, 38, 37, 38]
+      }
+    },
+    "manufacturas_domains_mar25_vs_mar26": {
+      "values": {
+        "Alimentos": [53.0, 51.3],
+        "Petroquímica": [50.7, 48.3],
+        "Minerales no metálicos": [49.6, 47.9],
+        "Electrónica": [49.4, 48.5],
+        "Transporte": [49.9, 47.7],
+        "Productos metálicos": [51.1, 47.2],
+        "Textiles": [43.7, 41.2]
+      },
+      "label_source": "Dominios de Manufactura (Mar-25 vs Mar-26)",
+      "provenance": "real",
+      "context": { "periods": ["Mar-25", "Mar-26"] }
+    },
+    "comercio_servicios_domains_mar25_vs_mar26": {
+      "values": {
+        "Comercio mayoreo": [47.5, 47.4],
+        "Comercio menudeo": [51.1, 50.3],
+        "Transporte/Almacenamiento": [48.4, 47.1],
+        "Medios": [48.1, 47.8],
+        "Servicios profesionales": [49.4, 49.0],
+        "Alojamiento": [51.8, 50.6],
+        "Otros servicios": [51.7, 49.7]
+      },
+      "label_source": "Dominios de Comercio y Servicios (Mar-25 vs Mar-26)",
+      "provenance": "real",
+      "context": { "periods": ["Mar-25", "Mar-26"] }
+    },
+    "heatmap_annual_variation_by_component_sector": {
+      "values": {
+        "Manufacturas": [-4.0, -1.0, -1.4, -2.4, -2.0],
+        "Construcción": [4.9, 1.7, -0.6, -1.4, 0.4],
+        "Comercio": [0.1, -0.6, 0.8, -0.9, -1.4],
+        "Servicios": [3.3, -2.0, -0.8, -2.9, -2.6]
+      },
+      "label_source": "Mapa de calor: Variación anual por componente y sector (Mar-26 vs Mar-25)",
+      "provenance": "real",
+      "context": { "component_order": ["Invertir", "Pres. país", "Fut. país", "Pres. empresa", "Fut. empresa"] }
+    },
+    "delta_mensual_mar26": {
+      "values": { "IGOEC": -0.40, "Manufacturas": -0.46, "Construcción": 1.31, "Comercio": 0.06, "Servicios": -0.94 },
+      "label_source": "Deltas Mensuales (Mar 2026)",
+      "provenance": "real"
+    },
+    "delta_anual_mar26_vs_mar25": {
+      "values": { "IGOEC": -0.93, "Manufacturas": -2.18, "Construcción": 0.99, "Comercio": -0.42, "Servicios": -1.00 },
+      "label_source": "Deltas Anuales (Mar 2026 vs Mar 2025)",
+      "provenance": "real"
+    },
+    "meses_consec_bajo_50": {
+      "values": { "IGOEC": 13, "Manufacturas": 13, "Construcción": 19, "Comercio": 13, "Servicios": 6 },
+      "label_source": "Meses consecutivos bajo 50 pts (a Mar 2026)",
+      "provenance": "real"
+    },
+    "recovery_scenarios": {
+      "values": {
+        "IGOEC Global": { "nivel_mar26": 48.4, "distancia_a_50": -1.6, "ritro_requerido_mes": 0.27, "escenario_optimista": "Sep 2026", "escenario_base": "Q1 2027" },
+        "Manufacturas": { "nivel_mar26": 47.8, "distancia_a_50": -2.2, "ritro_requerido_mes": 0.37, "escenario_optimista": "Nov 2026", "escenario_base": "Q2 2027" },
+        "Construcción": { "nivel_mar26": 47.8, "distancia_a_50": -2.2, "ritro_requerido_mes": 0.37, "escenario_optimista": "Nov 2026", "escenario_base": "Q2 2027" },
+        "Comercio": { "nivel_mar26": 48.8, "distancia_a_50": -1.2, "ritro_requerido_mes": 0.20, "escenario_optimista": "Ago 2026", "escenario_base": "Dic 2026" },
+        "Servicios": { "nivel_mar26": 48.5, "distancia_a_50": -1.5, "ritro_requerido_mes": 0.25, "escenario_optimista": "Sep 2026", "escenario_base": "Q1 2027" }
+      },
+      "label_source": "Escenarios de Recuperación",
+      "provenance": "projected"
+    },
+    "timeline_events": {
+      "values": [
+        { "date": "Mar 2025", "event": "IGOEC cae bajo 50 pts por primera vez desde 2022" },
+        { "date": "Abr-May 2025", "event": "Debate sobre reformas constitucionales y judicial" },
+        { "date": "Jul 2025", "event": "Banxico mantiene tasa en 10.0%; expectativas de recortes" },
+        { "date": "Oct 2025", "event": "Revisión T-MEC: incertidumbre comercial con EE.UU." },
+        { "date": "Ene 2026", "event": "IGOEC en 48.0 pts — mínimo desde dic 2022" },
+        { "date": "Feb 2026", "event": "Banxico inicia ciclo de recortes hacia 7%" },
+        { "date": "Mar 2026", "event": "Aranceles EE.UU. y tensiones comerciales" }
+      ],
+      "label_source": "Eventos Relevantes (Mar 2025 - Mar 2026)",
+      "provenance": "real"
+    },
+    "brecha_presente_futuro_mar26": {
+      "values": {
+        "Manufacturas": { "fut_empresa": 55.5, "pres_empresa": 50.3, "invertir": 34.0 },
+        "Construcción": { "fut_empresa": 61.5, "pres_empresa": 50.3, "invertir": 25.9 },
+        "Comercio": { "fut_empresa": 59.4, "pres_empresa": 51.9, "invertir": 29.6 },
+        "Servicios": { "fut_empresa": 57.6, "pres_empresa": 50.6, "invertir": 34.1 }
+      },
+      "label_source": "Brecha Presente-Futuro (Mar 2026)",
+      "provenance": "real"
+    },
+    "construccion_delta_mensual": {
+      "values": [-1.33, 0.08, -0.17, -0.32, 1.12, -0.43, -0.85, 0.29, -0.64, 0.20, -0.99, 0.44, 1.03, 1.31],
+      "label_source": "Computed delta mensual from construccion_monthly series (Feb-25 to Mar-26)",
+      "provenance": "synthetic"
+    },
+    "correlation_matrix": {
+      "values": "COMPUTED_FROM_SECTOR_SERIES",
+      "label_source": "Correlation matrix (Pearson, 15 observations) — derivable from 4 sector monthly series",
+      "provenance": "synthetic",
+      "method": "Pearson correlation on manuf, const_, comerc, serv 15-observation series",
+      "note": "Not directly observed in artifact. Must be computed from extracted series. Flag as derived."
+    },
+    "z_scores": {
+      "values": "COMPUTED_FROM_SECTOR_SERIES",
+      "label_source": "Z-scores — derivable from 4 sector monthly series",
+      "provenance": "synthetic",
+      "method": "Standard z-score normalization on each of the 4 sector series",
+      "note": "Not directly observed in artifact. Must be computed from extracted series. Flag as derived."
+    },
+    "ar2_projections_igoec": {
+      "values": "COMPUTED_FROM_IGOEC_SERIES",
+      "label_source": "Projections AR(2) IGOEC, Abr-26 to Sep-26",
+      "provenance": "projected",
+      "method": "AR(2) model fitted on igoec_global_monthly (15 observations)",
+      "projected_months": ["Abr-26", "May-26", "Jun-26", "Jul-26", "Ago-26", "Sep-26"],
+      "note": "Not directly observed. Must be computed from IGOEC series."
+    },
+    "ar2_projections_construccion": {
+      "values": "COMPUTED_FROM_CONST_SERIES",
+      "label_source": "Projections AR(2) Construcción, Abr-26 to Sep-26",
+      "provenance": "projected",
+      "method": "AR(2) model fitted on construccion_monthly (15 observations)",
+      "projected_months": ["Abr-26", "May-26", "Jun-26", "Jul-26", "Ago-26", "Sep-26"],
+      "note": "Not directly observed. Must be computed from Construcción series."
+    }
+  },
+  "temporal_index": ["Ene-25", "Feb-25", "Mar-25", "Abr-25", "May-25", "Jun-25", "Jul-25", "Ago-25", "Sep-25", "Oct-25", "Nov-25", "Dic-25", "Ene-26", "Feb-26", "Mar-26"],
+  "gaps_and_flags": [
+    {
+      "flag": "DERIVED_CORRELATION_MATRIX",
+      "description": "Correlation matrix is not directly observed; must be computed from the 4 sector monthly series (15 obs each). Marked as synthetic/provenance=projected.",
+      "severity": "info"
+    },
+    {
+      "flag": "DERIVED_Z_SCORES",
+      "description": "Z-scores are not directly observed; must be computed from each sector series. Marked as synthetic.",
+      "severity": "info"
+    },
+    {
+      "flag": "DERIVED_AR2_PROJECTIONS",
+      "description": "AR(2) projections for IGOEC and Construcción are referenced but not numerically provided; must be computed from raw series. Marked as projected.",
+      "severity": "info"
+    },
+    {
+      "flag": "DERIVED_DELTA_MENSUAL_CONST",
+      "description": "Construcción monthly deltas computed from consecutive differences of the construccion_monthly series. Not directly observed in artifact.",
+      "severity": "info"
+    },
+    {
+      "flag": "DOMAIN_DATA_IS_POINT_COMPARISON",
+      "description": "Manufacturing, Commerce & Services domain values are only provided for Mar-25 and Mar-26, not as full time series.",
+      "severity": "info"
+    },
+    {
+      "flag": "ICE_COMPONENTS_SINGLE_SNAPSHOT",
+      "description": "ICE component breakdowns (5 components × 4 sectors) are only provided for March 2026, not as a historical time series.",
+      "severity": "info"
+    },
+    {
+      "flag": "KPI_STRIP_IS_SNAPSHOT",
+      "description": "KPI strip values (IGOEC, sectors) are March 2026 snapshots; delta and streak values are supplementary annotations.",
+      "severity": "info"
+    }
+  ],
+  "raw_tables_found": 13,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 0,
+  "total_data_points_extracted": 315,
+  "total_series_extracted": 24,
+  "extraction_completeness": "ALL_OBSERVED_VALUES_EXTRACTED",
+  "handoff": {
+    "next_agent": "Feature Architect",
+    "status": "READY_FOR_FEATURE_ARCHITECT",
+    "notes": "All observed numerical data has been extracted with zero loss. Derived series (correlation matrix, z-scores, AR(2) projections) are flagged as synthetic/projected and must be computed by downstream agents. Domain-level data is point comparison only (Mar-25 vs Mar-26). ICE component breakdowns are single-snapshot (Mar-26 only). The full 15-month time series exists for 5 sector-level IGOCE series and 4 'Momento adecuado para invertir' series."
+  }
+}

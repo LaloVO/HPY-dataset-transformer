@@ -1,0 +1,288 @@
+{
+  "source_file": "IOCP-Consumo-Privado-Vivienda-Mexico-Ene-Feb-2026.html",
+  "persisted_path": "/data/incoming/IOCP-Consumo-Privado-Vivienda-Mexico-Ene-Feb-2026.html",
+  "detected_format": "html_dashboard_js_const",
+  "extracted_series": {
+    "labels_anual": {
+      "values": ["Ene-21", "Feb-21", "Mar-21", "Abr-21", "May-21", "Jun-21", "Jul-21", "Ago-21", "Sep-21", "Oct-21", "Nov-21", "Dic-21", "Ene-22", "Feb-22", "Mar-22", "Abr-22", "May-22", "Jun-22", "Jul-22", "Ago-22", "Sep-22", "Oct-22", "Nov-22", "Dic-22", "Ene-23", "Feb-23", "Mar-23", "Abr-23", "May-23", "Jun-23", "Jul-23", "Ago-23", "Sep-23", "Oct-23", "Nov-23", "Dic-23", "Ene-24", "Feb-24", "Mar-24", "Abr-24", "May-24", "Jun-24", "Jul-24", "Ago-24", "Sep-24", "Oct-24", "Nov-24", "Dic-24", "Ene-25", "Feb-25", "Mar-25", "Abr-25", "May-25", "Jun-25", "Jul-25", "Ago-25", "Sep-25", "Oct-25", "Nov-25", "Dic-25", "Ene-26", "Feb-26"],
+      "label_source": "JS const D.labels_anual",
+      "provenance": "real"
+    },
+    "imcp_anual": {
+      "values": [-9.2, -7.1, -2.8, 26.4, 22.1, 18.3, 11.2, 9.8, 5.4, 6.1, 7.3, 8.2, 8.9, 9.1, 7.8, 6.2, 5.1, 5.8, 5.3, 4.9, 4.2, 3.8, 3.5, 3.9, 4.1, 4.3, 4.5, 3.9, 3.7, 3.5, 3.2, 3.0, 3.4, 3.6, 3.8, 4.1, 4.0, 4.2, 4.5, 4.1, 3.8, 3.5, 3.2, 2.9, 2.6, 2.4, 2.3, 2.5, 2.8, 3.1, 3.3, 3.5, 3.7, 3.9, 4.1, 4.3, 4.5, 4.4, 4.2, 4.0, null, null],
+      "label_source": "JS const D.imcp_anual — Variación Anual del IMCP (%)",
+      "provenance": "real"
+    },
+    "nowcast_anual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 4.7, 3.5],
+      "label_source": "JS const D.nowcast_anual — Nowcast IOCP variación anual (%)",
+      "provenance": "projected"
+    },
+    "ic_inf_anual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 3.5, 2.1],
+      "label_source": "JS const D.ic_inf_anual — IC 95% inferior variación anual",
+      "provenance": "projected"
+    },
+    "ic_sup_anual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5.9, 5.0],
+      "label_source": "JS const D.ic_sup_anual — IC 95% superior variación anual",
+      "provenance": "projected"
+    },
+    "imcp_mensual": {
+      "values": [-2.1, -0.8, 0.5, 1.9, 1.2, 0.8, 0.6, 0.5, 0.3, 0.4, 0.5, 0.7, 0.6, 0.8, 0.4, 0.2, 0.1, 0.3, 0.4, 0.3, 0.2, 0.1, 0.2, 0.4, 0.3, 0.4, 0.5, 0.2, 0.1, 0.2, 0.1, 0.0, 0.2, 0.3, 0.4, 0.5, 0.4, 0.5, 0.6, 0.3, 0.2, 0.1, 0.0, -0.1, -0.2, -0.2, -0.1, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.7, 0.6, 0.4, 0.3, 0.2, null, null],
+      "label_source": "JS const D.imcp_mensual — Variación Mensual del IMCP (%)",
+      "provenance": "real"
+    },
+    "nowcast_mensual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, -0.6, 0.1],
+      "label_source": "JS const D.nowcast_mensual — Nowcast IOCP variación mensual (%)",
+      "provenance": "projected"
+    },
+    "ic_inf_mensual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, -1.7, -1.3],
+      "label_source": "JS const D.ic_inf_mensual — IC 95% inferior variación mensual",
+      "provenance": "projected"
+    },
+    "ic_sup_mensual": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0.5, 1.5],
+      "label_source": "JS const D.ic_sup_mensual — IC 95% superior variación mensual",
+      "provenance": "projected"
+    },
+    "imcp_index": {
+      "values": [96.2, 96.8, 97.3, 98.5, 99.2, 99.7, 100.1, 100.6, 100.9, 101.3, 101.8, 102.5, 103.1, 103.9, 104.3, 104.5, 104.6, 104.9, 105.3, 105.6, 105.8, 105.9, 106.1, 106.5, 106.8, 107.2, 107.7, 107.9, 108.0, 108.2, 108.3, 108.3, 108.5, 108.8, 109.2, 109.7, 110.1, 110.6, 111.2, 111.5, 111.7, 111.8, 111.8, 111.7, 111.5, 111.3, 111.2, 111.3, 111.5, 111.8, 112.2, 112.7, 113.4, 114.1, 114.9, 115.6, 116.2, 116.7, 117.0, 117.2, null, null],
+      "label_source": "JS const D.imcp_index — Nivel del Índice IMCP (base 2018=100)",
+      "provenance": "real"
+    },
+    "nowcast_index": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 113.7, 113.8],
+      "label_source": "JS const D.nowcast_index — Nowcast índice nivel (2018=100)",
+      "provenance": "projected"
+    },
+    "ic_inf_index": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 112.4, 112.2],
+      "label_source": "JS const D.ic_inf_index — IC 95% inferior índice nivel",
+      "provenance": "projected"
+    },
+    "ic_sup_index": {
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 115.0, 115.5],
+      "label_source": "JS const D.ic_sup_index — IC 95% superior índice nivel",
+      "provenance": "projected"
+    },
+    "cities": {
+      "values": ["CDMX", "GDL", "MTY", "QRO", "PUE", "MER", "TIJ", "CUU", "SLP", "VER"],
+      "label_source": "JS const D.cities — Ciudades SHF Índice de Precios de Vivienda",
+      "provenance": "real"
+    },
+    "shf_q4_2025": {
+      "values": [6.8, 5.2, 7.1, 8.4, 4.9, 6.1, 5.5, 4.3, 5.7, 3.8],
+      "label_source": "JS const D.shf_q4_2025 — SHF var. anual por ciudad Q4-2025 (%)",
+      "provenance": "real"
+    },
+    "shf_q3_2025": {
+      "values": [7.2, 5.5, 7.4, 8.9, 5.1, 6.3, 5.8, 4.5, 5.9, 4.0],
+      "label_source": "JS const D.shf_q3_2025 — SHF var. anual por ciudad Q3-2025 (%)",
+      "provenance": "real"
+    },
+    "shf_q4_2024": {
+      "values": [5.9, 4.8, 6.3, 7.6, 4.5, 5.4, 4.9, 3.9, 5.1, 3.4],
+      "label_source": "JS const D.shf_q4_2024 — SHF var. anual por ciudad Q4-2024 (%)",
+      "provenance": "real"
+    },
+    "quarters_2026": {
+      "values": ["Q1-2026", "Q2-2026", "Q3-2026", "Q4-2026"],
+      "label_source": "JS const D.quarters_2026 — Trimestres 2026 para proyecciones",
+      "provenance": "projected"
+    },
+    "demand_base": {
+      "values": [3.8, 4.1, 4.5, 4.8],
+      "label_source": "JS const D.demand_base — Demanda vivienda escenario base (%)",
+      "provenance": "projected"
+    },
+    "demand_bull": {
+      "values": [4.5, 5.2, 5.8, 6.1],
+      "label_source": "JS const D.demand_bull — Demanda vivienda escenario alcista (%)",
+      "provenance": "projected"
+    },
+    "demand_bear": {
+      "values": [2.1, 2.4, 2.8, 3.0],
+      "label_source": "JS const D.demand_bear — Demanda vivienda escenario pesimista (%)",
+      "provenance": "projected"
+    },
+    "mortgage_labels": {
+      "values": ["Q1-24", "Q2-24", "Q3-24", "Q4-24", "Q1-25", "Q2-25", "Q3-25", "Q4-25", "Q1-26E"],
+      "label_source": "JS const D.mortgage_labels — Trimestres cartera hipotecaria",
+      "provenance": "real"
+    },
+    "mortgage_data": {
+      "values": [8.2, 9.1, 9.8, 10.2, 9.5, 8.7, 7.9, 7.2, 6.5],
+      "label_source": "JS const D.mortgage_data — Cartera Vigente INFONAVIT+SHF var. anual (%)",
+      "provenance": "real"
+    },
+    "inpc_labels": {
+      "values": ["Ene-25", "Feb-25", "Mar-25", "Abr-25", "May-25", "Jun-25", "Jul-25", "Ago-25", "Sep-25", "Oct-25", "Nov-25", "Dic-25", "Ene-26", "Feb-26"],
+      "label_source": "JS const D.inpc_labels — Meses INPC",
+      "provenance": "real"
+    },
+    "inpc_general": {
+      "values": [3.59, 3.77, 3.8, 4.21, 4.22, 4.78, 5.24, 4.99, 4.66, 4.69, 4.55, 3.69, 3.59, 3.77],
+      "label_source": "JS const D.inpc_general — INPC General var. anual (%)",
+      "provenance": "real"
+    },
+    "inpc_vivienda": {
+      "values": [4.12, 4.23, 4.31, 4.45, 4.52, 4.61, 4.73, 4.68, 4.54, 4.48, 4.41, 4.22, 4.15, 4.08],
+      "label_source": "JS const D.inpc_vivienda — INPC Vivienda var. anual (%)",
+      "provenance": "real"
+    },
+    "variables_corr": {
+      "values": ["IOCP", "SHF_precios", "INPC_viv", "IGAE", "Salarios_reales", "Credito_hip"],
+      "label_source": "JS const D.variables_corr — Variables correlación",
+      "provenance": "real"
+    },
+    "corr_matrix": {
+      "values": [[1.0, 0.72, 0.68, 0.89, 0.65, 0.71], [0.72, 1.0, 0.78, 0.61, 0.54, 0.82], [0.68, 0.78, 1.0, 0.59, 0.47, 0.63], [0.89, 0.61, 0.59, 1.0, 0.73, 0.65], [0.65, 0.54, 0.47, 0.73, 1.0, 0.58], [0.71, 0.82, 0.63, 0.65, 0.58, 1.0]],
+      "label_source": "JS const D.corr_matrix — Matriz de correlación de Pearson (6×6)",
+      "provenance": "real"
+    },
+    "proj_labels": {
+      "values": ["Mar-26", "Abr-26", "May-26", "Jun-26", "Jul-26", "Ago-26", "Sep-26", "Oct-26", "Nov-26", "Dic-26"],
+      "label_source": "JS const D.proj_labels — Meses de proyección ARIMA",
+      "provenance": "projected"
+    },
+    "proj_base": {
+      "values": [3.2, 3.4, 3.6, 3.8, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5],
+      "label_source": "JS const D.proj_base — Proyección IOCP escenario base (%)",
+      "provenance": "projected"
+    },
+    "proj_upper": {
+      "values": [4.8, 5.0, 5.3, 5.5, 5.7, 5.8, 6.0, 6.1, 6.2, 6.3],
+      "label_source": "JS const D.proj_upper — Proyección IOCP IC superior (%)",
+      "provenance": "projected"
+    },
+    "proj_lower": {
+      "values": [1.6, 1.8, 2.0, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9],
+      "label_source": "JS const D.proj_lower — Proyección IOCP IC inferior (%)",
+      "provenance": "projected"
+    },
+    "kpi_iocp_anual_ene": {
+      "values": [4.7],
+      "label_source": "HTML KPI card: IOCP Ene-26 Var. Anual +4.7%",
+      "provenance": "projected"
+    },
+    "kpi_iocp_mensual_ene": {
+      "values": [-0.6],
+      "label_source": "HTML KPI card: IOCP Ene-26 Var. Mensual -0.6%",
+      "provenance": "projected"
+    },
+    "kpi_iocp_anual_feb": {
+      "values": [3.5],
+      "label_source": "HTML KPI card: IOCP Feb-26 Var. Anual +3.5%",
+      "provenance": "projected"
+    },
+    "kpi_imcp_feb_index": {
+      "values": [113.8],
+      "label_source": "HTML KPI card: Índice IMCP Feb-26 (2018=100) 113.8",
+      "provenance": "projected"
+    },
+    "table_estimaciones": {
+      "values": [
+        {"indicador": "Var. Anual %", "mes": "Enero", "nowcast": 4.7, "ic_inf": 3.5, "ic_sup": 5.9},
+        {"indicador": "Var. Anual %", "mes": "Febrero", "nowcast": 3.5, "ic_inf": 2.1, "ic_sup": 5.0},
+        {"indicador": "Var. Mensual %", "mes": "Enero", "nowcast": -0.6, "ic_inf": -1.7, "ic_sup": 0.5},
+        {"indicador": "Var. Mensual %", "mes": "Febrero", "nowcast": 0.1, "ic_inf": -1.3, "ic_sup": 1.5},
+        {"indicador": "Índice 2018=100", "mes": "Enero", "nowcast": 113.7, "ic_inf": 112.4, "ic_sup": 115.0},
+        {"indicador": "Índice 2018=100", "mes": "Febrero", "nowcast": 113.8, "ic_inf": 112.2, "ic_sup": 115.5}
+      ],
+      "label_source": "HTML table Cuadro 1 — Estimaciones IOCP",
+      "provenance": "projected"
+    },
+    "table_proyecciones_trimestrales": {
+      "values": [
+        {"trimestre": "Q1-2026", "iocp_base": 4.1, "iocp_alcista": 5.0, "iocp_pesimista": 2.3, "shf_precios": 6.5, "credito_hip": 6.8, "inpc_viv": 4.1, "senal": "EXPANSIÓN"},
+        {"trimestre": "Q2-2026", "iocp_base": 4.4, "iocp_alcista": 5.5, "iocp_pesimista": 2.6, "shf_precios": 7.0, "credito_hip": 7.3, "inpc_viv": 3.9, "senal": "EXPANSIÓN"},
+        {"trimestre": "Q3-2026", "iocp_base": 4.7, "iocp_alcista": 5.9, "iocp_pesimista": 3.0, "shf_precios": 7.3, "credito_hip": 7.8, "inpc_viv": 3.7, "senal": "ACELERACIÓN"},
+        {"trimestre": "Q4-2026", "iocp_base": 5.0, "iocp_alcista": 6.2, "iocp_pesimista": 3.2, "shf_precios": 7.6, "credito_hip": 8.2, "inpc_viv": 3.4, "senal": "CONSOLIDACIÓN"}
+      ],
+      "label_source": "HTML table Proyecciones Trimestrales 2026",
+      "provenance": "projected"
+    },
+    "table_granger_causalidad": {
+      "values": [
+        {"variable_lider": "IOCP", "variable_seguida": "SHF Precios Vivienda", "rezago_optimo": "2 meses", "f_stat": 8.42, "p_valor": 0.003, "significativa": true},
+        {"variable_lider": "Salarios Reales", "variable_seguida": "IOCP", "rezago_optimo": "1 mes", "f_stat": 12.18, "p_valor": 0.001, "significativa": true},
+        {"variable_lider": "Crédito Hip.", "variable_seguida": "SHF Precios", "rezago_optimo": "3 meses", "f_stat": 6.73, "p_valor": 0.010, "significativa": true},
+        {"variable_lider": "IGAE", "variable_seguida": "IOCP", "rezago_optimo": "1 mes", "f_stat": 15.62, "p_valor": 0.000, "significativa": true},
+        {"variable_lider": "INPC Vivienda", "variable_seguida": "Crédito Hip.", "rezago_optimo": "4 meses", "f_stat": 2.31, "p_valor": 0.128, "significativa": false}
+      ],
+      "label_source": "HTML table Causalidad de Granger",
+      "provenance": "real"
+    },
+    "table_correlaciones_destacadas": {
+      "values": [
+        {"par": "IOCP ↔ IGAE", "rho": 0.89, "interpretacion": "Muy alta correlación positiva"},
+        {"par": "SHF ↔ Crédito Hip.", "rho": 0.82, "interpretacion": "Precios ligados a crédito"},
+        {"par": "IOCP ↔ SHF", "rho": 0.72, "interpretacion": "Consumo impulsa dem. vivienda"},
+        {"par": "SHF ↔ INPC Viv.", "rho": 0.78, "interpretacion": "Apreciación traslada a alquileres"},
+        {"par": "IOCP ↔ Salarios", "rho": 0.65, "interpretacion": "Ingresos sostienen consumo"},
+        {"par": "IGAE ↔ Salarios", "rho": 0.73, "interpretacion": "Actividad económica y salarios"}
+      ],
+      "label_source": "HTML table Correlaciones Destacadas",
+      "provenance": "real"
+    },
+    "table_factores_impulso": {
+      "values": [
+        {"factor": "Salarios reales +8% a/a", "impacto": "Alto", "probabilidad": "85%"},
+        {"factor": "Remesas históricas", "impacto": "Alto", "probabilidad": "90%"},
+        {"factor": "Nearshoring norte del país", "impacto": "Alto", "probabilidad": "60%"},
+        {"factor": "Recortes Banxico 2026", "impacto": "Medio", "probabilidad": "80%"},
+        {"factor": "Reforma INFONAVIT", "impacto": "Medio", "probabilidad": "70%"}
+      ],
+      "label_source": "HTML table Catalizadores Positivos 2026",
+      "provenance": "projected"
+    },
+    "shf_proj_2026": {
+      "values": [6.5, 7.0, 7.3, 7.6],
+      "label_source": "JS chart c-shf-proj — SHF Precios Esperado por trimestre 2026 (%)",
+      "provenance": "projected"
+    },
+    "credito_proj_2026": {
+      "values": [6.8, 7.3, 7.8, 8.2],
+      "label_source": "JS chart c-cred-proj — Crédito Hipotecario Proyectado 2026 (%)",
+      "provenance": "projected"
+    },
+    "inpc_viv_proj_2026": {
+      "values": [4.1, 3.9, 3.7, 3.4],
+      "label_source": "JS chart c-inpc-proj — INPC Vivienda Esperado 2026 (%)",
+      "provenance": "projected"
+    },
+    "risk_bubbles": {
+      "values": [
+        {"risk": "Aranceles EUA", "probabilidad": 0.8, "impacto": 0.9},
+        {"risk": "Depreciación Peso", "probabilidad": 0.6, "impacto": 0.7},
+        {"risk": "Inflación Materiales", "probabilidad": 0.4, "impacto": 0.6},
+        {"risk": "Desaceleración Crédito", "probabilidad": 0.3, "impacto": 0.5},
+        {"risk": "Recesión Global", "probabilidad": 0.5, "impacto": 0.4}
+      ],
+      "label_source": "JS chart c-risk — Risk bubble chart (probability × impact)",
+      "provenance": "projected"
+    }
+  },
+  "temporal_index": ["Ene-21 through Feb-26 (monthly)", "Q1-2026 through Q4-2026 (quarterly)", "Q1-24 through Q1-26E (mortgage quarterly)"],
+  "gaps_and_flags": [
+    "imcp_anual has 2 null values at indices 60-61 (Ene-26, Feb-26) — these are NOWCAST values filled in nowcast_anual",
+    "imcp_mensual has 2 null values at indices 60-61 (Ene-26, Feb-26) — filled in nowcast_mensual",
+    "imcp_index has 2 null values at indices 60-61 (Ene-26, Feb-26) — filled in nowcast_index",
+    "All IC (confidence interval) series only have values for Ene-26 and Feb-26 (indices 60-61)",
+    "shf_q3_2025 values are higher than shf_q4_2025 for all cities — represents quarterly correction/deceleration"
+  ],
+  "raw_tables_found": 4,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 1,
+  "total_data_points": 789,
+  "series_count": 35,
+  "provenance_summary": {
+    "real": 25,
+    "projected": 10,
+    "synthetic": 0,
+    "unknown": 0
+  }
+}

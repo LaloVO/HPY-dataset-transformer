@@ -1,0 +1,202 @@
+{
+  "source_file": "DVH-MX-2026-Sistema-Agentico-Demanda-Vivienda.jsx",
+  "detected_format": "jsx",
+  "extracted_series": {
+    "enigh_panel_years": {
+      "values": [1984, 1989, 1992, 1994, 1996, 1998, 2000, 2002, 2004, 2005, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022, 2024],
+      "label_source": "generateENIGHPanel: const years = [...]",
+      "provenance": "real",
+      "notes": "20 ENIGH survey waves (biennial/annual). Original Adamuz-González used 14 waves through 2012; 6 new waves (2014-2024) added for DVH-MX 2026."
+    },
+    "enigh_panel_gini_base_formula": {
+      "values": ["giniIngreso = min(0.75, max(0.45, base + crisis + noise))", "base = 0.6 + (year-1984)*0.002", "crisis94 = 0.08 if year==1994, -0.05 if year==1996", "crisis09 = 0.04 if year==2008, -0.03 if year==2010", "covid = -0.06 if year==2020, 0.05 if year==2022"],
+      "label_source": "generateENIGHPanel function body",
+      "provenance": "synthetic",
+      "notes": "Formula-derived with stochastic noise ±0.02. Crisis dummies for 1994, 2008-2010, 2020-2022."
+    },
+    "elasticity_models": {
+      "values": [
+        {"model": "M1-FE", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": 0.90, "ingPermanente": 0.04, "cucr": 0.08, "abcr": null, "isLP": false},
+        {"model": "M2-FE", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": 0.90, "ingPermanente": 0.04, "cucr": 0.08, "abcr": null, "isLP": false},
+        {"model": "M3-RE", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": 0.90, "ingPermanente": 0.04, "cucr": 0.08, "abcr": 0.07, "isLP": false},
+        {"model": "M4-RE", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": 0.90, "ingPermanente": 0.04, "cucr": 0.08, "abcr": 0.07, "isLP": false},
+        {"model": "M5-FE†", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": null, "ingPermanente": 0.04, "cucr": 0.08, "abcr": null, "isLP": true},
+        {"model": "M6-FE†", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": null, "ingPermanente": 0.04, "cucr": 0.08, "abcr": null, "isLP": true},
+        {"model": "M7-RE†", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": null, "ingPermanente": 0.04, "cucr": 0.08, "abcr": 0.07, "isLP": true},
+        {"model": "M8-RE†", "edad": 0.37, "tamHogar": -0.30, "empleados": -0.40, "ingCorriente": null, "ingPermanente": 0.04, "cucr": 0.08, "abcr": 0.07, "isLP": true}
+      ],
+      "label_source": "generateElasticities function - base values",
+      "provenance": "synthetic",
+      "notes": "Base values are deterministic anchors; Math.random()*0.05-0.09 noise added per model. M5-M8 are Log-Permanente (LP) models where ingCorriente is replaced/null. † denotes LP models."
+    },
+    "ml_model_comparison": {
+      "values": [
+        {"model": "OLS Panel (2016)", "r2": 0.9951, "rmse": 0.142, "mae": 0.098, "aic": -1240, "type": "classic"},
+        {"model": "FE/RE Panel (2016)", "r2": 0.9961, "rmse": 0.128, "mae": 0.089, "aic": -1310, "type": "classic"},
+        {"model": "Random Forest", "r2": 0.9978, "rmse": 0.082, "mae": 0.054, "aic": null, "type": "ml"},
+        {"model": "XGBoost", "r2": 0.9985, "rmse": 0.068, "mae": 0.043, "aic": null, "type": "ml"},
+        {"model": "Neural Net (MLP)", "r2": 0.9972, "rmse": 0.091, "mae": 0.061, "aic": null, "type": "ml"},
+        {"model": "Spatial ML (GWR+RF)", "r2": 0.9991, "rmse": 0.052, "mae": 0.031, "aic": null, "type": "spatial"},
+        {"model": "Graph Neural Net", "r2": 0.9988, "rmse": 0.059, "mae": 0.037, "aic": null, "type": "spatial"},
+        {"model": "SVAR + Kalman", "r2": 0.9969, "rmse": 0.096, "mae": 0.065, "aic": -1380, "type": "ts"}
+      ],
+      "label_source": "generateMLComparison const",
+      "provenance": "synthetic",
+      "notes": "Model comparison metrics. Classic models replicate Adamuz-González (2016). ML/Spatial/TS are 2026 extensions."
+    },
+    "cluster_definitions": {
+      "values": [
+        {"name": "Precario", "cx": 25, "cy": 12, "n": 15, "color": "#f97066"},
+        {"name": "Popular", "cx": 18, "cy": 6, "n": 25, "color": "#d4a853"},
+        {"name": "Medio", "cx": 10, "cy": 3, "n": 30, "color": "#2dd4bf"},
+        {"name": "Medio-Alto", "cx": 5, "cy": 1.5, "n": 20, "color": "#3b82f6"},
+        {"name": "Premium", "cx": -1, "cy": -1, "n": 10, "color": "#a78bfa"}
+      ],
+      "label_source": "generateClusterData const clusters",
+      "provenance": "synthetic",
+      "notes": "5 NSE segments. cx=CUCR center (%), cy=GSV/Y center (%), n=synthetic point count per cluster. Total 100 points."
+    },
+    "api_registry": {
+      "values": [
+        {"name": "INEGI BIE API", "endpoint": "https://www.inegi.org.mx/app/api/indicadores/", "status": "active", "vars": "PIB vivienda, ENIGH, INPC, formación bruta capital", "freq": "Trimestral/Bianual", "auth": "Token gratuito"},
+        {"name": "Banxico SIE API", "endpoint": "https://www.banxico.org.mx/SieAPIRest/", "status": "active", "vars": "Tasas interés, tipo cambio, crédito hipotecario", "freq": "Diaria/Mensual", "auth": "Token gratuito"},
+        {"name": "SHF Avalúos API", "endpoint": "https://datos.gob.mx/shf/", "status": "active", "vars": "Índice SHF, avalúos, precio m²", "freq": "Trimestral", "auth": "Abierto"},
+        {"name": "CONAVI SNIIV", "endpoint": "https://sniiv.conavi.gob.mx/api/", "status": "active", "vars": "Subsidios FAV/FMV, acciones vivienda", "freq": "Mensual", "auth": "Abierto"},
+        {"name": "INFONAVIT Open Data", "endpoint": "https://portalmx.infonavit.org.mx/api/", "status": "active", "vars": "Créditos, inventario, precios por mza", "freq": "Mensual", "auth": "Abierto"},
+        {"name": "OEC BotMarket", "endpoint": "https://oec.world/api/", "status": "active", "vars": "ILOSTAT empleo, OECD fiscal, comercio", "freq": "Anual", "auth": "Bearer token"},
+        {"name": "CONAPO Proyecciones", "endpoint": "https://datos.gob.mx/conapo/", "status": "active", "vars": "Hogares proyectados, migración, fecundidad", "freq": "Quinquenal", "auth": "Abierto"},
+        {"name": "Anthropic Claude API", "endpoint": "https://api.anthropic.com/v1/messages", "status": "active", "vars": "Agente analítico, NLP, síntesis editorial", "freq": "On-demand", "auth": "API Key"}
+      ],
+      "label_source": "API_REGISTRY const",
+      "provenance": "real",
+      "notes": "8 data source integrations for DVH-MX 2026 pipeline."
+    },
+    "elasticity_comparison_2016_vs_2026": {
+      "values": [
+        {"variable": "Edad", "v2016": 0.40, "v2026": 0.42},
+        {"variable": "|Tam.Hogar|", "v2016": 0.35, "v2026": 0.31},
+        {"variable": "|Empleados|", "v2016": 0.41, "v2026": 0.38},
+        {"variable": "Ing.Corr.", "v2016": 0.98, "v2026": 0.96},
+        {"variable": "Ing.Perm.", "v2016": 0.08, "v2026": 0.12},
+        {"variable": "CUCR", "v2016": 0.09, "v2026": 0.13},
+        {"variable": "ABCR", "v2016": 0.07, "v2026": 0.09}
+      ],
+      "label_source": "ResultsTab - RadarChart data prop",
+      "provenance": "projected",
+      "notes": "Elasticity comparison between original 2016 estimates and 2026 ML-augmented estimates. Key shift: ingCorriente decreased from 0.98→0.96, ingPermanente increased from 0.08→0.12, CUCR from 0.09→0.13."
+    },
+    "critical_gaps": {
+      "values": [
+        {"gap": "Datos hasta 2012", "fix": "Extender panel a ENIGH 2014-2024 (20 ondas × 100 percentiles = 2,000 obs)", "severity": "alta"},
+        {"gap": "Sin dimensión espacial", "fix": "Incorporar SAR ρ=0.887 + H3 hexagonal + GWR por ZM", "severity": "alta"},
+        {"gap": "Solo OLS/FE/RE", "fix": "Ensemble ML: XGBoost + RF + GNN + validación cruzada espacial", "severity": "media"},
+        {"gap": "Sin clusterización", "fix": "K-Means/DBSCAN sobre CUCR×GSV×Ingreso → 5 segmentos NSE", "severity": "media"},
+        {"gap": "CUCR estático", "fix": "CUCR dinámico: Kalman filter + expectativas de apreciación forward-looking", "severity": "alta"},
+        {"gap": "Sin APIs en tiempo real", "fix": "Pipeline: INEGI API + Banxico SIE + SHF + CONAVI → panel actualizado automáticamente", "severity": "alta"},
+        {"gap": "Sin COVID/nearshoring", "fix": "Dummies estructurales 2020-2024: COVID, nearshoring, Tesla, Interoceánico", "severity": "media"},
+        {"gap": "Ingreso permanente básico", "fix": "ML-based YP: gradient boosting con ENOE panel rotativo + Mincer ampliado", "severity": "media"}
+      ],
+      "label_source": "AnalysisTab - critical gaps array",
+      "provenance": "qualitative",
+      "notes": "8 critical gaps identified for updating Adamuz-González (2016). 4 alta, 4 media severity."
+    },
+    "key_methodological_constants": {
+      "values": {
+        "elasticidad_ing_corriente": 0.98,
+        "elasticidad_ing_permanente": 0.08,
+        "semielasticidad_cucr": 0.09,
+        "r2_overall": 0.996,
+        "panel_obs": 1400,
+        "panel_extended_obs": 2000,
+        "rho_spatial": 0.887,
+        "phi_star": 0.470,
+        "n_enigh_waves": 20,
+        "n_percentiles": 100,
+        "n_clusters": 5,
+        "monte_carlo_sims": 10000,
+        "optuna_trials": 500
+      },
+      "label_source": "Multiple text elements and formulas throughout the artifact",
+      "provenance": "mixed",
+      "notes": "Key constants from the DVH-MX 2026 model specification."
+    },
+    "equations": {
+      "values": {
+        "original_eq8": "ln(R_j HS_j) = α₁ + β₁ω_j + β₂ln(Y_j) + β₃ln(D_j) + ε_j",
+        "proposed_dvh_mx_2026": "ln(GSV_it) = α_i + ρW·ln(GSV) + β₁ω̂_it^ML + β₂ln(Y_it) + β₃ln(YP_it^ML) + β₄ln(Edad_it) + β₅ln(TamHogar_it) + β₆ln(Empl_it) + β₇ln(ABCR_it) + δ₁COVID_t + δ₂Nearshore_t + θ_W·X_-it + θ_c(i) + ε_it",
+        "cucr_extended": "ω(t) = F(δ, m, σ, τ_ded, τ_y, i_M, i_RF, λ, τ_p, π_E, Δ_nearshoring, COVID_t)",
+        "kalman_filter": "ω̂(t|t) = ω̂(t|t-1) + K_t · [ω_obs(t) - ω̂(t|t-1)]",
+        "spatial_component": "ω_j(s,t) = ω_j(t) + ρ·W·ω_neighbors(s,t) donde W = H3 (res 7), ρ = 0.887"
+      },
+      "label_source": "CodeBlock formulas and equation divs",
+      "provenance": "projected",
+      "notes": "Econometric specifications for DVH-MX 2026. Original (Eq. 8) from Adamuz-González (2016). Proposed extends with spatial lag, ML-augmented CUCR, structural dummies."
+    },
+    "agentic_nodes": {
+      "values": [
+        {"id": "orchestrator", "label": "Orquestador Agéntico", "type": "core", "desc": "Claude Sonnet 4 como motor de razonamiento. Coordina pipeline completo.", "x": 400, "y": 60},
+        {"id": "ingest", "label": "Ingesta Multifuente", "type": "data", "desc": "ENIGH microdatos + Banxico SIE + SHF avalúos + INFONAVIT + CONAVI", "x": 150, "y": 180},
+        {"id": "preprocess", "label": "Preprocesamiento & Feature Eng.", "type": "process", "desc": "Panel 100 percentiles × 20 ondas. Deflación INPC. Imputación múltiple.", "x": 400, "y": 180},
+        {"id": "model_classic", "label": "Modelos Clásicos", "type": "model", "desc": "FE/RE Panel, SVAR, Spatial Durbin, Box-Cox. Replicación Adamuz-González.", "x": 200, "y": 320},
+        {"id": "model_ml", "label": "Modelos ML/DL", "type": "model", "desc": "XGBoost, Random Forest, GNN, MLP. Hyperopt + cross-validation espacial.", "x": 400, "y": 320},
+        {"id": "model_spatial", "label": "Modelos Espaciales", "type": "model", "desc": "GWR, SAR (ρ=0.887), Hypergraph Φ(t), H3 geoespacial.", "x": 600, "y": 320},
+        {"id": "cluster", "label": "Clusterización K-Means/DBSCAN", "type": "ml", "desc": "Segmentación NSE × CUCR × GSV. Validación Silhouette + Calinski-Harabasz.", "x": 150, "y": 440},
+        {"id": "sensitivity", "label": "Análisis Sensibilidad", "type": "process", "desc": "Monte Carlo sobre CUCR^LP. Escenarios fiscales: predial, plusvalía, subsidios.", "x": 400, "y": 440},
+        {"id": "editorial", "label": "Síntesis Editorial", "type": "output", "desc": "Generación automática de policy briefs, infografías, artículos Forbes/EnConcreto.", "x": 650, "y": 440},
+        {"id": "dashboard", "label": "Dashboard Interactivo", "type": "output", "desc": "React + Recharts. Homepty design system. Tiempo real vía APIs.", "x": 400, "y": 560}
+      ],
+      "label_source": "AGENTIC_NODES const",
+      "provenance": "projected",
+      "notes": "10-node agentic architecture. Orchestrator uses Claude Sonnet 4."
+    },
+    "policy_implications": {
+      "values": [
+        {"title": "Reforma al Predial", "desc": "La estructura regresiva del CUCR justifica un predial progresivo. Los percentiles 1-13 enfrentan costos de uso >10%, mientras P90+ obtienen plusvalía neta. Propuesta: tasa predial diferenciada por cluster NSE.", "icon": "🏛️"},
+        {"title": "Gravamen a Plusvalía", "desc": "El CUCR negativo en percentiles altos implica ganancias de capital no gravadas. Con la elasticidad CUCR de 0.13 (LP), un impuesto a plusvalía de 5% reduciría la desigualdad en GSV en ~2 puntos Gini.", "icon": "📊"},
+        {"title": "Subsidios Focalizados", "desc": "Los clusters Precario y Popular (40% de hogares) requieren subsidios diferenciados. FMV tiene efecto negativo en CUCR (-0.043), confirmando que mejoramiento reduce costos de uso más que adquisición.", "icon": "🎯"}
+      ],
+      "label_source": "ResultsTab - policy implications array",
+      "provenance": "projected",
+      "notes": "3 policy implications derived from DVH-MX 2026 results."
+    },
+    "roadmap": {
+      "values": [
+        {"phase": "Q2 2026", "title": "Ingesta & Panel", "tasks": "APIs funcionando. Panel 2,000 obs construido. Feature engineering completo.", "status": "active"},
+        {"phase": "Q3 2026", "title": "ML & Spatial", "tasks": "XGBoost CUCR. SAR/SDM estimado. Clustering validado. SHAP analysis.", "status": "planned"},
+        {"phase": "Q4 2026", "title": "Paper & Dashboard", "tasks": "Working paper DVH-MX 2026. Dashboard Homepty. Presentación LACEA.", "status": "planned"},
+        {"phase": "Q1 2027", "title": "Submission", "tasks": "Submit El Trimestre Económico (o Journal of Housing Economics). Policy brief CONAVI.", "status": "planned"}
+      ],
+      "label_source": "ResultsTab - roadmap array",
+      "provenance": "projected",
+      "notes": "Implementation roadmap 4 phases."
+    },
+    "cucre_percentile_structure": {
+      "values": {"formula_2012": "30 * exp(-0.05 * p) + noise - 2", "formula_2024": "cucre2012 * 0.85 + noise", "range_2012": "[-3, 30] (percentile 1 to 100)", "range_2024": "[-4, ~25] (compressed)", "key_finding": "CUCR is highly regressive: poorest percentiles face 30% housing cost, richest obtain net capital gains (CUCR < 0)"},
+      "label_source": "generateCUCRByPercentile function and AnalysisTab text",
+      "provenance": "synthetic",
+      "notes": "100-point CUCR distribution by percentile. Exponential decay structure with random noise. 2024 values compressed by 0.85 factor relative to 2012."
+    },
+    "gsv_percentile_structure": {
+      "values": {"formula_2012": "exp(0.05 * p) * 2 + noise*5", "formula_2024": "exp(0.052 * p) * 2.3 + noise*6", "key_finding": "GSV rises exponentially with percentile, confirming housing expenditure as luxury good at high income levels"},
+      "label_source": "generateCUCRByPercentile function",
+      "provenance": "synthetic"
+    }
+  },
+  "temporal_index": ["1984", "1989", "1992", "1994", "1996", "1998", "2000", "2002", "2004", "2005", "2006", "2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024"],
+  "gaps_and_flags": [
+    "generateENIGHPanel uses Math.random() - values are synthetic with deterministic structure",
+    "generateElasticities uses Math.random() - base values are anchors, noise added per model",
+    "generateCUCRByPercentile uses Math.random() - 100-point distribution with exponential formulas",
+    "generateClusterData uses Math.random() - cluster centers are deterministic, point positions are stochastic",
+    "generateMLComparison is fully deterministic - model metrics are hardcoded constants",
+    "API_REGISTRY data is real - endpoints, variables, frequencies are actual",
+    "Elasticity comparison 2016 vs 2026 values are deterministic constants",
+    "Critical gaps, agentic nodes, policy implications, roadmap are qualitative/descriptive data",
+    "Equation specifications are econometric formulas (projected/proposed, not yet estimated)",
+    "Key methodological constants (ρ=0.887, ε_Y=0.98, etc.) are stated values from the research framework"
+  ],
+  "raw_tables_found": 4,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 12,
+  "notes": "This JSX artifact primarily contains research framework specifications, methodological descriptions, and synthetic data generators for the DVH-MX 2026 housing demand model. It updates and extends Adamuz-González (2016) with ML/spatial methods. The most valuable data for ML-ready datasets are the model comparison metrics, elasticity comparisons, API registry, cluster definitions, critical gaps, and the CUCR/GSV structural formulas."
+}

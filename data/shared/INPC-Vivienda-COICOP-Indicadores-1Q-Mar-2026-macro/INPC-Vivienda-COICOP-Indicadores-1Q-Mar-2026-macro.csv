@@ -1,0 +1,44 @@
+indicador,valor,unidad,is_real
+inflacionGeneralAnual,4.63,%,1
+inflacionQuincenal,0.62,%,1
+subyacenteAnual,4.46,%,1
+noSubyacenteAnual,5.18,%,1
+viviendaAnual,3.52,%,1
+viviendaQuincenal,0.19,%,1
+coicopViviendaAguElecGasAnual,3.02,%,1
+incidenciaViviendaPp,0.635,pp,1
+viviendaPropiaQuincenal,0.18,%,1
+viviendaPropiaIncidenciaPp,0.024,pp,1
+rentaViviendaAnualEst,3.8,%,1
+servicioDomesticoAnualEst,5.5,%,1
+electricidadIncidenciaPp,0.035,pp,1
+serviciosAnual,4.49,%,1
+educacionAnual,5.96,%,1
+otrosServiciosAnual,5.22,%,1
+---COICOP_CATEGORIES_START---,,,1
+Alim y Beb_quincenal,1.85,%,1
+Alim y Beb_anual,7.42,%,1
+Beb Alcoh_quincenal,0.41,%,1
+Beb Alcoh_anual,7.96,%,1
+Ropa_quincenal,0.15,%,1
+Ropa_anual,2.61,%,1
+Vivienda+Energ_quincenal,0.35,%,1
+Vivienda+Energ_anual,3.02,%,1
+Mobiliario_quincenal,0.14,%,1
+Mobiliario_anual,2.96,%,1
+Salud_quincenal,0.34,%,1
+Salud_anual,5.32,%,1
+Transporte_quincenal,0.56,%,1
+Transporte_anual,2.37,%,1
+Info y Com_quincenal,-1.05,%,1
+Info y Com_anual,-0.92,%,1
+Recreación_quincenal,0.59,%,1
+Recreación_anual,4.1,%,1
+Educación_quincenal,0.0,%,1
+Educación_anual,5.94,%,1
+Restaurantes_quincenal,0.38,%,1
+Restaurantes_anual,7.21,%,1
+Seguros_quincenal,0.49,%,1
+Seguros_anual,3.71,%,1
+Cuidado Pers_quincenal,0.29,%,1
+Cuidado Pers_anual,5.47,%,1

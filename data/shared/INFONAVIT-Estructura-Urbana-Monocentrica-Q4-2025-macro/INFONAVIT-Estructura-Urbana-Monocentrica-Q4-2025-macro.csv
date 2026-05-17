@@ -1,0 +1,9 @@
+ciudad,poblacion_m,cbd,densidad_centro_hab_km2,precio_vs_prom,percentil_salarial_centro,extension_radio_km,puntuacion_modelo,tipo_modelo,densidad_gradiente,precio_gradiente,ingreso_gradiente,is_real
+CDMX,20.7,"Tlaxpana, Miguel Hidalgo",12660,2.5x en primeros 18 km,P95,60,1/3,Policentrica,1,0,0,1
+GDL,5.0,zona industrial,6300,2.5x caida gradual,,18,2/3,Mixta,0,1,1,1
+MTY,4.9,zona industrial norte,3165,2.5x con reversiones,P95 to P70 en 9 km,50,1/3,Policentrica,0,0,1,1
+PUE,3.2,centro historico,,2.5x con reversiones,,36,1/3,Policentrica,1,0,0,1
+TIJ,2.2,zona centro-norte,,2.0x caida gradual,,,3/3,Monocentrica,1,1,1,1
+TOL,2.3,corredor Toluca-Lerma,,<1.5x pendiente baja,,30,2/3,Mixta,1,1,0,1
+LEON,1.8,zona industrial,,<1.5x homogeneo,,,0/3,Policentrica,0,0,0,1
+JUAREZ,1.5,maquiladoras,,<1.5x con altibajos,,,0.5/3,Policentrica,0,0,0.5,1

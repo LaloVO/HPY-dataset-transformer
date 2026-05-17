@@ -1,0 +1,6 @@
+quintile,incomeMXN,perception14,incomeNormQ1,perceptionNormQ1,incomeChangePctVsQ1,perceptionChangePctVsQ1,elasticityVsQ1,isReal,source
+Q1,20946,1.59,1.00,1.000,0,0,0.00,1,ENIGH-2024
+Q2,42318,1.87,2.02,1.176,102,18,0.30,1,ENIGH-2024
+Q3,68745,2.14,3.28,1.346,228,35,0.28,1,ENIGH-2024
+Q4,105430,2.47,5.03,1.553,403,55,0.25,1,ENIGH-2024
+Q5,165025,2.83,7.88,1.780,688,78,0.21,1,ENIGH-2024

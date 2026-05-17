@@ -1,0 +1,291 @@
+{
+  "source_file": "INPC-Marzo-2026-Tablero-Analitico-Homepty.html",
+  "persisted_path": "/data/incoming/INPC-Marzo-2026-Tablero-Analitico-Homepty.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "inpcNivelMarzo2026": {
+      "values": [145.544],
+      "label_source": "KPI strip: INPC Nivel: 145.544",
+      "provenance": "real"
+    },
+    "inflacionGeneralAnual": {
+      "values": [4.59],
+      "label_source": "KPI: Inflación General Anual 4.59%",
+      "provenance": "real"
+    },
+    "inflacionSubyacenteAnual": {
+      "values": [4.45],
+      "label_source": "KPI: Subyacente Anual 4.45%",
+      "provenance": "real"
+    },
+    "inflacionNoSubyacenteAnual": {
+      "values": [5.05],
+      "label_source": "KPI: No Subyacente Anual 5.05%",
+      "provenance": "real"
+    },
+    "inflacionViviendaAnual": {
+      "values": [3.53],
+      "label_source": "KPI: Vivienda Anual 3.53%",
+      "provenance": "real"
+    },
+    "frutasVerdurasAnual": {
+      "values": [21.77],
+      "label_source": "KPI: Frutas y Verduras 21.77%",
+      "provenance": "real"
+    },
+    "inflacionMensualGeneral": {
+      "values": [0.86],
+      "label_source": "KPI: Mensual General 0.86%",
+      "provenance": "real"
+    },
+    "inflacionGeneralAnualTs": {
+      "values": [5.35, 5.04, 4.00, 3.25, 4.67, 7.45, 6.85, 4.42, 3.80, 4.59],
+      "label_source": "Chart: Trayectoria de la Inflación Anual - INPC General",
+      "provenance": "real"
+    },
+    "inflacionSubyacenteAnualTs": {
+      "values": [4.62, 4.02, 3.55, 3.60, 4.12, 6.78, 7.57, 4.55, 3.64, 4.45],
+      "label_source": "Chart: Trayectoria de la Inflación Anual - Subyacente",
+      "provenance": "real"
+    },
+    "inflacionNoSubyacenteAnualTs": {
+      "values": [7.35, 8.08, 5.17, 2.12, 6.54, 9.46, 4.97, 4.03, 4.16, 5.05],
+      "label_source": "Chart: Trayectoria de la Inflación Anual - No Subyacente",
+      "provenance": "real"
+    },
+    "varMensualMarzoHistorico": {
+      "values": [0.61, 0.32, 0.39, -0.05, 0.83, 0.99, 0.27, 0.29, 0.31, 0.86],
+      "label_source": "Chart: Variación Mensual — Marzo Histórico 2017–2026",
+      "provenance": "real"
+    },
+    "incidenciaAnualGeneral": {
+      "values": [4.587],
+      "label_source": "Table: INPC incidencia anual 4.587",
+      "provenance": "real"
+    },
+    "incidenciaDescomposicion": {
+      "values": [1.645, 1.782, 0.873, 0.288],
+      "label_source": "Chart: Descomposición incidencia - Mercancías, Servicios, Agropecuarios, Energéticos",
+      "provenance": "real"
+    },
+    "varMensualPorComponente_2025_2026": {
+      "values_general": [0.29, 0.28, 0.31, 0.33, 0.28, 0.28, 0.27, 0.06, 0.23, 0.36, 0.66, 0.28, 0.38, 0.50, 0.86],
+      "values_subyacente": [0.41, 0.48, 0.43, 0.49, 0.30, 0.39, 0.31, 0.22, 0.33, 0.29, 0.19, 0.41, 0.60, 0.46, 0.38],
+      "values_noSubyacente": [-0.14, -0.39, -0.08, -0.21, 0.23, -0.10, 0.13, -0.47, -0.10, 0.63, 2.28, -0.16, -0.36, 0.64, 2.46],
+      "values_servicios": [0.17, 0.55, 0.41, 0.30, 0.24, 0.38, 0.39, 0.23, 0.32, 0.39, 0.39, 0.48, 0.30, 0.52, 0.48],
+      "label_source": "Chart: Inflación Mensual por Componente Serie 2025–2026",
+      "provenance": "real"
+    },
+    "cuadroVariacionesIncidencias": {
+      "label_source": "Table: Cuadro de Variaciones e Incidencias Marzo 2024/2025/2026",
+      "provenance": "real",
+      "rows": [
+        {"componente": "INPC", "mens_2024": 0.29, "mens_2025": 0.31, "mens_2026": 0.86, "anual_2026": 4.59, "incid_anual": 4.587},
+        {"componente": "Subyacente", "mens_2024": 0.44, "mens_2025": 0.43, "mens_2026": 0.38, "anual_2026": 4.45, "incid_anual": 3.427},
+        {"componente": "Mercancías", "mens_2024": 0.22, "mens_2025": 0.45, "mens_2026": 0.29, "anual_2026": 4.38, "incid_anual": 1.645},
+        {"componente": "Alim/Beb/Tab", "mens_2024": 0.30, "mens_2025": 0.66, "mens_2026": 0.26, "anual_2026": 5.78, "incid_anual": 1.003},
+        {"componente": "No Alimenticias", "mens_2024": 0.13, "mens_2025": 0.26, "mens_2026": 0.31, "anual_2026": 3.18, "incid_anual": 0.642},
+        {"componente": "Servicios", "mens_2024": 0.69, "mens_2025": 0.41, "mens_2026": 0.48, "anual_2026": 4.51, "incid_anual": 1.782},
+        {"componente": "Vivienda", "mens_2024": 0.38, "mens_2025": 0.27, "mens_2026": 0.36, "anual_2026": 3.53, "incid_anual": 0.636},
+        {"componente": "Educación", "mens_2024": 0.02, "mens_2025": 0.13, "mens_2026": 0.05, "anual_2026": 5.96, "incid_anual": 0.155},
+        {"componente": "Otros Servicios", "mens_2024": 1.07, "mens_2025": 0.59, "mens_2026": 0.65, "anual_2026": 5.26, "incid_anual": 0.991},
+        {"componente": "No Subyacente", "mens_2024": -0.16, "mens_2025": -0.08, "mens_2026": 2.46, "anual_2026": 5.05, "incid_anual": 1.160},
+        {"componente": "Agropecuarios", "mens_2024": -0.53, "mens_2025": 0.41, "mens_2026": 4.52, "anual_2026": 8.77, "incid_anual": 0.873},
+        {"componente": "Frutas y Verduras", "mens_2024": -3.39, "mens_2025": -0.06, "mens_2026": 10.75, "anual_2026": 21.77, "incid_anual": 0.852},
+        {"componente": "Pecuarios", "mens_2024": 2.14, "mens_2025": 0.72, "mens_2026": 0.09, "anual_2026": 0.34, "incid_anual": 0.021},
+        {"componente": "Energéticos y Tarifas", "mens_2024": 0.16, "mens_2025": -0.45, "mens_2026": 0.85, "anual_2026": 2.21, "incid_anual": 0.288}
+      ]
+    },
+    "topProductosIncidencia": {
+      "label_source": "Chart: Top 10 Productos Mayor Incidencia al Alza y Baja",
+      "provenance": "real",
+      "products": [
+        {"producto": "Jitomate", "incidencia_pp": 0.261},
+        {"producto": "Transporte aéreo", "incidencia_pp": 0.055},
+        {"producto": "Loncherías/Fondas", "incidencia_pp": 0.050},
+        {"producto": "Pollo", "incidencia_pp": 0.046},
+        {"producto": "Vivienda propia", "incidencia_pp": 0.045},
+        {"producto": "Papa/tubérculos", "incidencia_pp": 0.042},
+        {"producto": "Electricidad", "incidencia_pp": 0.035},
+        {"producto": "Tomate verde", "incidencia_pp": 0.035},
+        {"producto": "Limón", "incidencia_pp": 0.023},
+        {"producto": "Pepino", "incidencia_pp": 0.023},
+        {"producto": "Papaya", "incidencia_pp": -0.004},
+        {"producto": "Suavizantes", "incidencia_pp": -0.004},
+        {"producto": "Frijol", "incidencia_pp": -0.004},
+        {"producto": "Otras verduras", "incidencia_pp": -0.005},
+        {"producto": "Serv. internet", "incidencia_pp": -0.005},
+        {"producto": "Nopales", "incidencia_pp": -0.007},
+        {"producto": "Otras frutas", "incidencia_pp": -0.010},
+        {"producto": "Carne cerdo", "incidencia_pp": -0.012},
+        {"producto": "Huevo", "incidencia_pp": -0.024},
+        {"producto": "Paq. internet/tel", "incidencia_pp": -0.041}
+      ]
+    },
+    "viviendaVsGeneralAnualTs": {
+      "values_vivienda": [2.50, 2.70, 2.85, 2.90, 2.55, 3.25, 4.30, 3.78, 3.64, 3.53],
+      "values_general": [5.35, 5.04, 4.00, 3.25, 4.67, 7.45, 6.85, 4.42, 3.80, 4.59],
+      "values_subyacente": [4.62, 4.02, 3.55, 3.60, 4.12, 6.78, 7.57, 4.55, 3.64, 4.45],
+      "label_source": "Chart: Vivienda vs Inflación General y Subyacente Serie Anual Marzo 2017–2026",
+      "provenance": "real"
+    },
+    "serviciosDescomposicionMarch": {
+      "values_vivienda": [0.052, 0.049, 0.064],
+      "values_educacion": [0.001, 0.003, 0.001],
+      "values_otrosServicios": [0.182, 0.111, 0.123],
+      "label_source": "Chart: Descomposición de Servicios Vivienda, Educación, Otros",
+      "provenance": "real"
+    },
+    "correlacionCruzada": {
+      "label_source": "Correlation matrix in JS block",
+      "provenance": "projected",
+      "variables": ["General", "Subyacente", "Mercancías", "Servicios", "No Subyacente", "Agropecuarios", "Energéticos", "Vivienda"],
+      "matrix": [
+        [1.00, 0.42, 0.35, 0.38, 0.89, 0.82, 0.31, 0.28],
+        [0.42, 1.00, 0.87, 0.81, -0.12, -0.08, 0.15, 0.72],
+        [0.35, 0.87, 1.00, 0.52, -0.15, -0.10, 0.08, 0.45],
+        [0.38, 0.81, 0.52, 1.00, -0.05, -0.02, 0.22, 0.88],
+        [0.89, -0.12, -0.15, -0.05, 1.00, 0.95, 0.28, -0.10],
+        [0.82, -0.08, -0.10, -0.02, 0.95, 1.00, -0.15, -0.06],
+        [0.31, 0.15, 0.08, 0.22, 0.28, -0.15, 1.00, 0.18],
+        [0.28, 0.72, 0.45, 0.88, -0.10, -0.06, 0.18, 1.00]
+      ]
+    },
+    "coicopMarzo2026": {
+      "label_source": "Chart: Inflación por Finalidad del Consumo COICOP",
+      "provenance": "real",
+      "categories": [
+        {"nombre": "Alim./Beb.", "mensual": 2.17, "anual": 6.91},
+        {"nombre": "Alcohol/Tab.", "mensual": 0.68, "anual": 8.05},
+        {"nombre": "Ropa", "mensual": 0.36, "anual": 2.66},
+        {"nombre": "Vivienda/Energ.", "mensual": 0.57, "anual": 3.13},
+        {"nombre": "Mobiliario", "mensual": 0.23, "anual": 2.94},
+        {"nombre": "Salud", "mensual": 0.61, "anual": 5.43},
+        {"nombre": "Transporte", "mensual": 0.89, "anual": 2.62},
+        {"nombre": "Info/Comun.", "mensual": -1.04, "anual": -0.84},
+        {"nombre": "Recreación", "mensual": 0.96, "anual": 3.97},
+        {"nombre": "Educación", "mensual": 0.05, "anual": 5.94},
+        {"nombre": "Restaurantes", "mensual": 0.63, "anual": 7.16},
+        {"nombre": "Seguros/Fin.", "mensual": 0.76, "anual": 4.36},
+        {"nombre": "Cuid. Personal", "mensual": 0.40, "anual": 5.52}
+      ]
+    },
+    "brechaViviendaGeneralTs": {
+      "values": [2.85, 2.34, 1.15, 0.35, 2.12, 4.20, 2.55, 0.64, 0.16, 1.06],
+      "label_source": "Chart: Spread General - Vivienda en pp",
+      "provenance": "real"
+    },
+    "entidadesAltaInflacion": {
+      "label_source": "Chart: Entidades con Mayor Inflación Mensual",
+      "provenance": "real",
+      "estados": [
+        {"estado": "Guerrero", "var_mensual": 1.29},
+        {"estado": "Puebla", "var_mensual": 1.27},
+        {"estado": "Tlaxcala", "var_mensual": 1.21},
+        {"estado": "Colima", "var_mensual": 1.18},
+        {"estado": "Morelos", "var_mensual": 1.16}
+      ]
+    },
+    "entidadesBajaInflacion": {
+      "label_source": "Chart: Entidades con Menor Inflación Mensual",
+      "provenance": "real",
+      "estados": [
+        {"estado": "Chihuahua", "var_mensual": 0.40},
+        {"estado": "B.C. Sur", "var_mensual": 0.54},
+        {"estado": "Yucatán", "var_mensual": 0.54},
+        {"estado": "Tamaulipas", "var_mensual": 0.58},
+        {"estado": "Nuevo León", "var_mensual": 0.63}
+      ]
+    },
+    "ciudadesHeatmap": {
+      "label_source": "Heatmap de Ciudades Variación Mensual Marzo 2026",
+      "provenance": "real",
+      "ciudades": [
+        {"ciudad": "Izúcar de Matamoros", "var_mensual": 1.76},
+        {"ciudad": "Iguala", "var_mensual": 1.55},
+        {"ciudad": "Tuxtla Gutiérrez", "var_mensual": 1.33},
+        {"ciudad": "Atlacomulco", "var_mensual": 1.31},
+        {"ciudad": "Tlaxcala", "var_mensual": 1.21},
+        {"ciudad": "San Andrés Tuxtla", "var_mensual": 1.20},
+        {"ciudad": "Puebla", "var_mensual": 1.19},
+        {"ciudad": "Colima", "var_mensual": 1.18},
+        {"ciudad": "Cuernavaca", "var_mensual": 1.16},
+        {"ciudad": "Acapulco", "var_mensual": 1.10},
+        {"ciudad": "Monterrey", "var_mensual": 0.63},
+        {"ciudad": "Torreón", "var_mensual": 0.63},
+        {"ciudad": "Tulancingo", "var_mensual": 0.59},
+        {"ciudad": "Chihuahua", "var_mensual": 0.56},
+        {"ciudad": "La Paz", "var_mensual": 0.54},
+        {"ciudad": "Mérida", "var_mensual": 0.54},
+        {"ciudad": "Matamoros", "var_mensual": 0.46},
+        {"ciudad": "Coatzacoalcos", "var_mensual": 0.45},
+        {"ciudad": "Cd. Acuña", "var_mensual": 0.45},
+        {"ciudad": "Cd. Juárez", "var_mensual": 0.19}
+      ]
+    },
+    "rangoTerritorial": {
+      "label_source": "Chart: Rango Territorial Máximo vs Mínimo",
+      "provenance": "real",
+      "ciudades": {"minimo": 0.19, "promedio": 0.86, "maximo": 1.76},
+      "entidades": {"minimo": 0.40, "promedio": 0.86, "maximo": 1.29}
+    },
+    "proyeccionInflacion": {
+      "label_source": "Chart: Proyección de Inflación Anual Abril – Diciembre 2026",
+      "provenance": "projected",
+      "observado": [3.59, 3.77, 3.80, 3.93, 4.42, 4.32, 3.51, 3.57, 3.76, 3.57, 3.80, 3.69, 3.79, 4.02, 4.59],
+      "base": [4.59, 4.50, 4.55, 4.48, 4.35, 4.38, 4.30, 4.28, 4.22, 4.25],
+      "favorable": [4.59, 4.42, 4.38, 4.25, 4.10, 4.05, 3.95, 3.88, 3.82, 3.80],
+      "adverso": [4.59, 4.65, 4.72, 4.80, 4.85, 4.90, 4.95, 5.00, 5.05, 5.10],
+      "ic95_sup": [4.59, 5.10, 5.20, 5.30, 5.35, 5.40, 5.50, 5.55, 5.60, 5.65],
+      "ic95_inf": [4.59, 3.90, 3.85, 3.70, 3.35, 3.30, 3.15, 3.00, 2.85, 2.80],
+      "meses_observado": ["Ene 25","Feb 25","Mar 25","Abr 25","May 25","Jun 25","Jul 25","Ago 25","Sep 25","Oct 25","Nov 25","Dic 25","Ene 26","Feb 26","Mar 26"],
+      "meses_proyeccion": ["Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Oct 26","Nov 26","Dic 26"]
+    },
+    "modeloEconometrico": {
+      "label_source": "Table: Métricas del Modelo ARIMA(2,1,1)",
+      "provenance": "projected",
+      "modelo": "ARIMA(2,1,1) + drift",
+      "phi1": 0.412,
+      "phi2": -0.187,
+      "theta1": -0.654,
+      "aic": -142.3,
+      "bic": -134.7,
+      "ljung_box_q12": 8.42,
+      "ljung_box_p": 0.75,
+      "rmse_out_of_sample": 0.23,
+      "durbin_watson": 1.97,
+      "n_observaciones": 96,
+      "horizonte_meses": 9,
+      "ic95_promedio_pp": 0.65
+    },
+    "viviendaIndicadoresClave": {
+      "label_source": "Table: Vivienda Indicadores Clave",
+      "provenance": "real",
+      "indicadores": [
+        {"indicador": "Vivienda anual", "valor": "3.53%", "vs_anio_anterior": "↓ 3.64%"},
+        {"indicador": "Vivienda mensual", "valor": "0.36%", "vs_anio_anterior": "↑ 0.27%"},
+        {"indicador": "Vivienda propia (incid.)", "valor": "0.045 pp", "vs_anio_anterior": null},
+        {"indicador": "Rubro Vivienda COICOP anual", "valor": "3.13%", "vs_anio_anterior": null},
+        {"indicador": "Restaurantes/Aloj. anual", "valor": "7.16%", "vs_anio_anterior": null},
+        {"indicador": "Electricidad mensual", "valor": "2.17%", "vs_anio_anterior": null},
+        {"indicador": "CCM anual", "valor": "4.56%", "vs_anio_anterior": "↑ 3.60%"},
+        {"indicador": "Rango Banxico", "valor": "3% ± 1pp", "vs_anio_anterior": null}
+      ]
+    },
+    "observadoAnualTs": {
+      "values": [3.59, 3.77, 3.80, 3.93, 4.42, 4.32, 3.51, 3.57, 3.76, 3.57, 3.80, 3.69, 3.79, 4.02, 4.59],
+      "label_source": "Chart: Proyección Inflación Anual - línea Observado (Ene 25 a Mar 26)",
+      "provenance": "real"
+    }
+  },
+  "temporal_index": ["Mar 2017","Mar 2018","Mar 2019","Mar 2020","Mar 2021","Mar 2022","Mar 2023","Mar 2024","Mar 2025","Mar 2026"],
+  "gaps_and_flags": [
+    "Correlación cruzada está basada en 15 observaciones (ene-2025 a mar-2026), significancia limitada",
+    "Proyecciones son escenario-based, no datos observados",
+    "KPI delta values (+79 pb, +81 pb, etc.) derivados de comparación con mar-25",
+    "CCM = Canasta de Consumo Mínimo? Valor 4.56% anual referencia vs 3.60% año anterior"
+  ],
+  "raw_tables_found": 3,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 1
+}

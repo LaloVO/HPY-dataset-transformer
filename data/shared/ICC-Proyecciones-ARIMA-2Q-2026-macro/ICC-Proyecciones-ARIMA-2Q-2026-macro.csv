@@ -1,0 +1,30 @@
+month,icc_estimado,banda_superior_90,banda_inferior_90,escenario,componente,is_real,escenario_probabilidad,driver
+2026-04,43.4,44.2,42.6,base,ICC Total,0,55,
+2026-05,42.9,44.0,41.8,base,ICC Total,0,55,
+2026-06,42.5,43.8,41.2,base,ICC Total,0,55,
+2026-04,44.8,,,optimista,ICC Total,0,15,
+2026-05,45.2,,,optimista,ICC Total,0,15,
+2026-06,45.6,,,optimista,ICC Total,0,15,
+2026-04,42.2,,,adverso,ICC Total,0,30,
+2026-05,41.0,,,adverso,ICC Total,0,30,
+2026-06,39.8,,,adverso,ICC Total,0,30,
+2026-03,51.0,,,base,Sit. hogar actual,0,,Inercia salarial
+2026-04,50.6,,,base,Sit. hogar actual,0,,Inercia salarial
+2026-05,50.3,,,base,Sit. hogar actual,0,,Inercia salarial
+2026-06,50.0,,,base,Sit. hogar actual,0,,Inercia salarial
+2026-03,56.7,,,base,Expectativa hogar,0,,Incertidumbre fiscal
+2026-04,56.2,,,base,Expectativa hogar,0,,Incertidumbre fiscal
+2026-05,55.8,,,base,Expectativa hogar,0,,Incertidumbre fiscal
+2026-06,55.5,,,base,Expectativa hogar,0,,Incertidumbre fiscal
+2026-03,38.8,,,base,Sit. pais actual,0,,Aranceles / T-MEC
+2026-04,37.8,,,base,Sit. pais actual,0,,Aranceles / T-MEC
+2026-05,37.2,,,base,Sit. pais actual,0,,Aranceles / T-MEC
+2026-06,36.8,,,base,Sit. pais actual,0,,Aranceles / T-MEC
+2026-03,45.1,,,base,Expectativa pais,0,,Deterioro expectativas
+2026-04,44.4,,,base,Expectativa pais,0,,Deterioro expectativas
+2026-05,43.8,,,base,Expectativa pais,0,,Deterioro expectativas
+2026-06,43.3,,,base,Expectativa pais,0,,Deterioro expectativas
+2026-03,29.1,,,base,Durables,0,,Restriccion crediticia
+2026-04,28.4,,,base,Durables,0,,Restriccion crediticia
+2026-05,27.8,,,base,Durables,0,,Restriccion crediticia
+2026-06,27.3,,,base,Durables,0,,Restriccion crediticia

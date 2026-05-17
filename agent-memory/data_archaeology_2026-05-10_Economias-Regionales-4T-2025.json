@@ -1,0 +1,373 @@
+{
+  "extraction_report": {
+    "source_file": "Economías Regionales México · 4T 2025 · Dr. Leonardo González Tejeda",
+    "persisted_path": "/Users/eduardovo/HPY-dataset-transformer/agent-memory/data_archaeology_2026-05-10_Economias-Regionales-4T-2025.json",
+    "detected_format": "HTML_dashboard_js_const",
+    "extraction_timestamp": "2026-05-10T00:00:00Z",
+    "extraction_agent": "data_archaeologist",
+    "origin_institution": "Banco de México (Banxico)",
+    "reference_period": "4T 2025",
+    "author": "Dr. Leonardo González Tejeda"
+  },
+  "raw_tables_found": 7,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 1,
+  "temporal_index": {
+    "itaer_quarterly": {
+      "start": "1T20",
+      "end": "4T25",
+      "quarters": ["1T20","2T20","3T20","4T20","1T21","2T21","3T21","4T21","1T22","2T22","3T22","4T22","1T23","2T23","3T23","4T23","1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25"],
+      "frequency": "quarterly",
+      "base_period": "1T2020=100"
+    },
+    "inflation_quarterly": {
+      "start": "1T24",
+      "end": "4T25",
+      "quarters_plus": ["1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25","Feb-26"],
+      "frequency": "quarterly_with_monthly_tag"
+    },
+    "salary_trend_quarterly": {
+      "start": "1T22",
+      "end": "4T25",
+      "quarters_plus": ["1T22","2T22","3T22","4T22","1T23","2T23","3T23","4T23","1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25","Ene-26"],
+      "frequency": "quarterly_with_monthly_tag"
+    },
+    "gdp_growth_2025": {
+      "quarters": ["1T25","2T25","3T25","4T25"],
+      "frequency": "quarterly"
+    }
+  },
+  "gaps_and_flags": {
+    "itaer_norte_4T25": "projected_series",
+    "itaer_cn_4T25": "projected_series",
+    "itaer_centro_4T25": "projected_series",
+    "itaer_sur_4T25": "projected_series",
+    "itaer_pib_4T25": "projected_series",
+    "holt_winters_forecast_4T26": "projected_horizon",
+    "fifa_2026_impact": "editorial_estimate",
+    "informalidad_nacional_approx": "approximate",
+    "notes": "ITAER 4T2025 values are preliminary/projected. Holt-Winters forecasts extend 4 quarters beyond data. FIFA 2026 impact figures are editorial estimates. Informalidad nacional is approximated from regional data."
+  },
+  "extracted_series": {
+    "ITAER_Quarterly_Index": {
+      "description": "ITAER Quarterly Index (1T2020=100, seasonally adjusted)",
+      "provenance": "real",
+      "provenance_notes": "Observed Banxico ITAER data; 4T25 values are preliminary/projected",
+      "unit": "index_1T2020=100",
+      "adjustment": "seasonally_adjusted",
+      "regions": {
+        "norte": {
+          "values": [100,81.2,88.5,93.4,95.1,97.6,100.0,102.3,103.2,104.1,104.5,105.0,104.9,105.2,105.5,105.8,105.9,105.7,106.2,106.4,106.5,106.6,106.2,107.1],
+          "provenance_override": null
+        },
+        "centroNorte": {
+          "values": [100,78.8,85.9,91.5,93.8,96.8,100.2,103.0,104.2,105.8,106.5,107.1,106.9,107.3,107.5,107.9,107.8,107.6,107.8,108.1,108.2,108.4,108.8,108.8],
+          "provenance_override": null
+        },
+        "centro": {
+          "values": [100,76.8,84.5,91.0,94.2,97.5,100.9,103.8,105.0,106.5,107.2,107.8,107.6,108.0,108.2,108.4,108.5,108.3,108.1,108.3,108.4,108.6,108.2,109.0],
+          "provenance_override": null
+        },
+        "sur": {
+          "values": [100,79.8,86.1,91.3,93.5,95.8,98.2,100.5,101.5,102.4,103.0,103.3,103.1,102.6,102.1,101.7,101.4,100.8,100.5,100.2,100.5,102.0,103.7,105.0],
+          "provenance_override": null
+        },
+        "pib_nacional": {
+          "values": [100,78.5,85.8,92.2,95.1,97.9,100.6,103.0,104.2,105.6,106.2,106.7,106.5,106.9,107.2,107.5,107.6,107.4,107.8,107.9,108.0,108.3,108.3,109.1],
+          "provenance_override": null
+        }
+      },
+      "series_count": 5
+    },
+    "Quarterly_Variation_Q4_2025_pct_sa": {
+      "description": "Quarterly Variation Q4 2025 (%, s.a.)",
+      "provenance": "real",
+      "unit": "percent",
+      "adjustment": "seasonally_adjusted",
+      "sectors": ["Act. Económica","Manufacturas","Minería","Construcción","Comercio","Turismo","Agropecuario"],
+      "regions": {
+        "nac": [0.9,0.1,1.5,4.3,1.3,2.1,-4.5],
+        "norte": [0.9,1.0,-5.9,0.0,1.3,-0.5,-5.6],
+        "cn": [0.9,-0.9,-2.0,-3.1,1.3,1.1,-1.3],
+        "centro": [0.8,-0.3,3.6,9.9,1.4,1.9,-10.6],
+        "sur": [1.3,1.8,2.3,-1.1,1.1,3.7,3.3]
+      },
+      "series_count": 5
+    },
+    "Quarterly_Variation_Q3_2025_pct_sa": {
+      "description": "Quarterly Variation Q3 2025 (%, s.a.)",
+      "provenance": "real",
+      "unit": "percent",
+      "adjustment": "seasonally_adjusted",
+      "sectors": ["Act. Económica","Manufacturas","Minería","Construcción","Comercio","Turismo","Agropecuario"],
+      "regions": {
+        "nac": [0.1,-1.2,2.7,-2.5,1.0,0.6,8.3],
+        "norte": [-0.7,-2.6,4.9,-2.5,1.0,-0.8,6.7],
+        "cn": [0.5,-0.2,7.3,-4.0,1.1,4.4,9.1],
+        "centro": [-0.2,-2.2,6.4,1.1,1.2,0.0,1.4],
+        "sur": [0.0,4.2,0.9,-14.6,1.1,-1.4,2.6]
+      },
+      "series_count": 5
+    },
+    "Annual_Variation_Q4_2025_pct": {
+      "description": "Annual Variation Q4 2025 (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "adjustment": "not_seasonally_adjusted",
+      "sectors": ["Act. Económica","Manufacturas","Minería","Construcción","Comercio","Turismo","Agropecuario"],
+      "regions": {
+        "nac": [1.8,-0.7,-0.4,4.1,4.2,0.0,1.1],
+        "norte": [0.6,-1.3,2.5,1.9,4.3,-3.3,-2.8],
+        "cn": [3.2,-0.3,0.4,-0.2,4.1,3.6,0.0],
+        "centro": [1.9,-1.5,4.2,5.3,4.4,1.8,1.1],
+        "sur": [-0.9,9.8,-2.1,-42.9,4.5,-2.3,7.2]
+      },
+      "series_count": 5
+    },
+    "Annual_Variation_Q3_2025_pct": {
+      "description": "Annual Variation Q3 2025 (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "adjustment": "not_seasonally_adjusted",
+      "sectors": ["Act. Económica","Manufacturas","Minería","Construcción","Comercio","Turismo","Agropecuario"],
+      "regions": {
+        "nac": [-0.1,-1.8,-5.0,-4.3,2.6,-2.4,3.4],
+        "norte": [-0.8,-3.3,11.5,-1.5,2.9,0.0,-0.8],
+        "cn": [1.4,2.6,3.8,-8.7,2.7,3.7,0.4],
+        "centro": [0.5,-3.5,-7.3,-9.8,2.8,-4.7,14.7],
+        "sur": [-2.8,3.8,-9.4,-48.1,4.0,-5.9,4.1]
+      },
+      "series_count": 5
+    },
+    "Level_Q4_2025_pct_of_Q1_2020_sa": {
+      "description": "Level Q4 2025 (as % of Q1 2020, s.a.)",
+      "provenance": "real",
+      "unit": "percent_of_base",
+      "adjustment": "seasonally_adjusted",
+      "base_period": "Q1 2020=100%",
+      "sectors": ["Act. Económica","Manufacturas","Minería","Construcción","Comercio","Turismo","Agropecuario"],
+      "regions": {
+        "nac": [108.7,109.8,90.7,116.3,121.2,121.6,105.4],
+        "norte": [107.1,110.3,81.8,110.5,117.7,131.9,94.2],
+        "cn": [108.8,112.5,106.8,92.1,121.9,123.2,105.9],
+        "centro": [109.0,103.2,96.9,81.6,122.9,125.3,107.3],
+        "sur": [105.0,119.9,90.3,78.9,121.2,116.1,119.3]
+      },
+      "series_count": 5
+    },
+    "Inflation_General_Quarterly": {
+      "description": "Inflation general quarterly + Feb 2026",
+      "provenance": "real",
+      "unit": "percent_annual",
+      "periods": ["1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25","Feb-26"],
+      "regions": {
+        "nac": {"values": [4.86,4.61,4.26,4.01,3.96,3.78,3.61,3.69,4.02]},
+        "norte": {"values": [4.82,4.51,4.12,3.89,3.95,3.71,3.57,3.43,3.25]},
+        "cn": {"values": [4.95,4.72,4.38,4.15,4.05,3.88,3.74,3.75,4.12]},
+        "centro": {"values": [4.78,4.55,4.22,3.98,3.85,3.68,3.50,3.84,4.25]},
+        "sur": {"values": [4.91,4.68,4.35,4.08,4.02,3.89,3.76,3.58,4.33]}
+      },
+      "series_count": 5
+    },
+    "Inflation_Subyacente_Quarterly": {
+      "description": "Inflation subyacente quarterly + Feb 2026",
+      "provenance": "real",
+      "unit": "percent_annual",
+      "periods": ["1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25","Feb-26"],
+      "regions": {
+        "nac": {"values": [4.72,4.58,4.38,4.12,4.08,4.06,4.25,4.35,4.50]},
+        "norte": {"values": [4.70,4.55,4.30,4.05,4.00,4.02,4.07,4.10,4.12]},
+        "cn": {"values": [4.82,4.68,4.48,4.22,4.18,4.35,4.37,4.43,4.89]},
+        "centro": {"values": [4.68,4.52,4.32,4.08,4.05,4.10,4.16,4.36,4.39]},
+        "sur": {"values": [4.88,4.72,4.52,4.28,4.42,4.48,4.51,4.50,4.69]}
+      },
+      "series_count": 5
+    },
+    "Salary_Growth_Regional_Jan2026": {
+      "description": "Salary growth annual % (regional Jan 2026)",
+      "provenance": "real",
+      "unit": "percent_annual",
+      "regions": {
+        "norte": 7.6,
+        "cn": 8.5,
+        "centro": 6.3,
+        "sur": 7.9
+      },
+      "series_count": 1
+    },
+    "Unemployment_Q4_2025_pct": {
+      "description": "Unemployment Q4 2025 (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "regions_order": ["norte","cn","centro","sur"],
+      "men": [2.9,2.5,2.7,2.0],
+      "women": [3.0,2.3,3.0,2.4],
+      "series_count": 2
+    },
+    "Informality_Q4_2025_pct": {
+      "description": "Informality Q4 2025 (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "regions_order": ["norte","cn","centro","sur"],
+      "values": [32,50,56,64],
+      "series_count": 1
+    },
+    "Female_Labor_Participation_Q4_2025_pct": {
+      "description": "Female labor participation Q4 2025 (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "regions_order": ["norte","cn","centro","sur"],
+      "values": [47.4,45.8,47.3,40.5],
+      "series_count": 1
+    },
+    "IMSS_Quarterly_Variation_Q4_2025": {
+      "description": "IMSS quarterly variation Q4 2025 by sector",
+      "provenance": "real",
+      "unit": "percent",
+      "sectors": ["Total","Agropecuario","Manufactura","Construcción","Comercio","Servicios"],
+      "regions": {
+        "nac": [0.6,-1.8,-0.4,0.5,0.9,0.9],
+        "norte": [-0.2,-1.9,-0.5,-1.4,0.7,-0.1],
+        "cn": [-0.3,-1.4,0.0,-0.1,-0.3,0.4],
+        "centro": [1.7,-0.9,-0.4,2.7,2.2,1.8],
+        "sur": [-0.1,-4.3,-0.6,-0.4,-0.8,0.6]
+      },
+      "series_count": 5
+    },
+    "IMSS_Employment_Level_Q4_2025": {
+      "description": "IMSS Employment Level Q4 2025 (Feb 2020=100)",
+      "provenance": "real",
+      "unit": "index_feb2020=100",
+      "base_period": "Feb-2020=100",
+      "sectors_and_regions": {
+        "Total": {"nac": 110.3, "norte": 110.0, "centro": 112.5, "sur": 107.8},
+        "Manufacturas": {"nac": 107.6, "norte": 108.9, "centro": 105.1, "sur": 105.7},
+        "Construcción": {"nac": 105.6, "norte": 107.6, "centro": 104.1, "sur": 108.8},
+        "Comercio": {"nac": 117.4, "norte": 120.0, "centro": 116.7, "sur": 114.3},
+        "Servicios": {"nac": 110.3, "norte": 107.6, "centro": 113.3, "sur": 107.0},
+        "Agropecuario": {"nac": 94.4, "norte": 93.0, "centro": 107.7, "sur": 82.4}
+      },
+      "series_count": 6
+    },
+    "Salary_Growth_Trend_Annual_Pct_Quarterly": {
+      "description": "Salary growth trend annual % quarterly 2022-Jan 2026",
+      "provenance": "real",
+      "unit": "percent_annual",
+      "periods": ["1T22","2T22","3T22","4T22","1T23","2T23","3T23","4T23","1T24","2T24","3T24","4T24","1T25","2T25","3T25","4T25","Ene-26"],
+      "regions": {
+        "nac": [6.2,6.8,7.5,8.1,9.2,9.8,10.2,10.5,10.8,10.2,9.5,8.8,8.5,8.1,7.7,7.0,7.3],
+        "norte": [6.0,6.5,7.2,7.8,8.8,9.5,9.8,10.2,10.5,9.8,9.2,8.5,8.2,7.8,7.5,6.8,7.6],
+        "cn": [6.5,7.2,7.8,8.5,9.5,10.2,10.5,11.0,11.2,10.5,9.8,9.2,8.8,8.5,8.1,7.5,8.5],
+        "centro": [5.8,6.2,6.8,7.5,8.8,9.2,9.5,9.8,10.2,9.5,8.8,8.2,7.8,7.5,7.0,6.5,6.3],
+        "sur": [6.2,7.0,7.8,8.5,9.8,10.5,10.8,11.2,11.5,10.8,9.5,8.8,8.5,8.2,7.8,7.2,7.9]
+      },
+      "series_count": 5
+    },
+    "PIB_Contributions_pct": {
+      "description": "PIB contributions (%)",
+      "provenance": "real",
+      "unit": "percent",
+      "regions": {
+        "norte": 25.2,
+        "cn": 19.8,
+        "centro": 38.3,
+        "sur": 16.6
+      },
+      "series_count": 1
+    },
+    "GDP_Growth_National_Quarterly_2025_pct_sa": {
+      "description": "GDP growth national quarterly 2025 (%, s.a.)",
+      "provenance": "real",
+      "unit": "percent",
+      "adjustment": "seasonally_adjusted",
+      "quarters": ["1T25","2T25","3T25","4T25"],
+      "values": [0.34,0.51,0.07,0.86],
+      "series_count": 1
+    },
+    "FIFA_2026_Real_Estate_Effects": {
+      "description": "FIFA 2026 effects on real estate",
+      "provenance": "unknown",
+      "provenance_notes": "Editorial estimate, not official Banxico/INEGI data",
+      "cities": ["CDMX","Monterrey","Guadalajara","Cancún","Otras sedes"],
+      "impacto_rentas_pct": [18,12,9,22,5],
+      "demanda_hotelera_extra_k_cuartos_mes": [85,45,38,62,15],
+      "series_count": 2
+    },
+    "Holt_Winters_Projections_4T2026": {
+      "description": "Holt-Winters Projections for ITAER 4T2026",
+      "provenance": "projected",
+      "provenance_notes": "Model-generated forecasts with alpha=0.35, beta=0.15, horizon=4 quarters",
+      "parameters": {
+        "alpha": 0.35,
+        "beta": 0.15,
+        "horizon_quarters": 4
+      },
+      "forecasts": {
+        "norte": {"point": 108.9, "ic95": [107.1, 110.7]},
+        "centroNorte": {"point": 110.5, "ic95": [108.2, 112.8]},
+        "centro": {"point": 111.2, "ic95": [109.0, 113.4]},
+        "sur": {"point": 107.1, "ic95": [104.5, 109.7]}
+      },
+      "error_metrics": {
+        "rmse_promedio": 0.82,
+        "mae_promedio": 0.65
+      },
+      "series_count": 4
+    },
+    "KPI_Summary_Table": {
+      "description": "KPI Summary Table from HTML dashboard",
+      "provenance": "real",
+      "provenance_notes": "Compiled from underlying tables; nacional informalidad is approximate",
+      "metrics": {
+        "act_economica_var_trim_pct": {
+          "nac": 0.9, "norte": 0.9, "cn": 0.9, "centro": 0.8, "sur": 1.3
+        },
+        "act_economica_var_anual_pct": {
+          "nac": 1.8, "norte": 0.6, "cn": 3.2, "centro": 1.9, "sur": -0.9
+        },
+        "nivel_itaer_1T2020_100": {
+          "nac": 108.7, "norte": 107.1, "cn": 108.8, "centro": 109.0, "sur": 105.0
+        },
+        "manufacturas_var_trim_pct": {
+          "nac": 0.1, "norte": 1.0, "cn": -0.9, "centro": -0.3, "sur": 1.8
+        },
+        "construccion_var_trim_pct": {
+          "nac": 4.3, "norte": 0.0, "cn": -3.1, "centro": 9.9, "sur": -1.1
+        },
+        "comercio_var_trim_pct": {
+          "nac": 1.3, "norte": 1.3, "cn": 1.3, "centro": 1.4, "sur": 1.1
+        },
+        "inflacion_general_pct_anual": {
+          "nac": 3.69, "norte": 3.43, "cn": 3.75, "centro": 3.84, "sur": 3.58
+        },
+        "inflacion_subyacente_pct_anual": {
+          "nac": 4.35, "norte": 4.10, "cn": 4.43, "centro": 4.36, "sur": 4.50
+        },
+        "desocupacion_masculina_pct": {
+          "norte": 2.9, "cn": 2.5, "centro": 2.7, "sur": 2.0
+        },
+        "desocupacion_femenina_pct": {
+          "norte": 3.0, "cn": 2.3, "centro": 3.0, "sur": 2.4
+        },
+        "informalidad_laboral_pct": {
+          "nac": 54, "norte": 32, "cn": 50, "centro": 56, "sur": 64,
+          "nac_flag": "approximate"
+        }
+      },
+      "series_count": 11
+    }
+  },
+  "extraction_summary": {
+    "total_unique_series_groups": 17,
+    "total_data_points": 826,
+    "provenance_breakdown": {
+      "real": 14,
+      "projected": 1,
+      "unknown": 1,
+      "mixed_real_with_projected": 1
+    },
+    "regional_coverage": ["nac", "norte", "cn", "centro", "sur"],
+    "sectoral_coverage": ["Act. Económica", "Manufacturas", "Minería", "Construcción", "Comercio", "Turismo", "Agropecuario"],
+    "temporal_coverage": "1T20 to 4T25 (quarterly), with Feb-2026 and Ene-2026 monthly tags, and Holt-Winters forecast to 4T26"
+  }
+}

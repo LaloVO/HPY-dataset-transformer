@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEITEF 2026 — Economía Informal &amp; Vivienda · Homepty Analytics</title>
+<style>
+:root{--bg:#0a0e17;--card:#111827;--border:#1e293b;--accent:#f59e0b;--accent2:#10b981;--danger:#ef4444;--text:#e2e8f0;--muted:#94a3b8;--si:#f59e0b;--omi:#10b981;--ei:#6366f1;--pos:#10b981;--neg:#ef4444}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+.header{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);padding:1.5rem 2rem;border-bottom:2px solid var(--accent);display:flex;justify-content:space-between;align-items:center}
+.header h1{font-size:1.5rem;font-weight:700;color:var(--accent)}
+.header h1 span{color:var(--text);font-weight:400}
+.kpi-bar{display:flex;gap:1rem;padding:1rem 2rem;background:var(--card);border-bottom:1px solid var(--border);flex-wrap:wrap}
+.kpi-card{flex:1;min-width:160px;padding:0.75rem 1rem;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02)}
+.kpi-card .label{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em}
+.kpi-card .value{font-size:1.4rem;font-weight:700;color:var(--text)}
+.kpi-card .change{font-size:0.75rem}
+.kpi-card .change.pos{color:var(--pos)}
+.kpi-card .change.neg{color:var(--neg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem 2rem}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;padding:1rem 2rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1rem;position:relative}
+.card h3{font-size:0.85rem;color:var(--muted);margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:0.05em}
+.card canvas{width:100%!important;height:auto!important}
+.tab-bar{display:flex;gap:0;justify-content:center;padding:0.75rem 2rem 0}
+.tab-btn{padding:0.5rem 1.25rem;background:var(--card);color:var(--muted);border:1px solid var(--border);cursor:pointer;font-size:0.8rem;font-weight:600;transition:0.2s}
+.tab-btn:first-child{border-radius:6px 0 0 6px}
+.tab-btn:last-child{border-radius:0 6px 6px 0}
+.tab-btn.active{background:var(--accent);color:#000;border-color:var(--accent)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+table{width:100%;border-collapse:collapse;font-size:0.75rem}
+th{background:rgba(245,158,11,0.1);color:var(--accent);padding:0.4rem 0.6rem;text-align:right;font-weight:600;position:sticky;top:0}
+td{padding:0.35rem 0.6rem;text-align:right;border-bottom:1px solid var(--border)}
+tr:hover{background:rgba(255,255,255,0.03)}
+.state-name{text-align:left!important;font-weight:500}
+td.neg{color:var(--neg)}
+td.pos{color:var(--pos)}
+.footnote{font-size:0.65rem;color:var(--muted);padding:0.75rem 2rem;text-align:center}
+.full-width{grid-column:1/-1}
+@media(max-width:768px){.grid{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.kpi-bar{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>MEITEF 2026 <span>— Economía Informal &amp; Vivienda · Homepty Analytics</span></h1>
+<div style="font-size:0.8rem;color:var(--muted)">Q3 2025 · INEGI/STPS</div>
+</div>
+
+<div class="kpi-bar">
+<div class="kpi-card"><div class="label">VAB Economía Informal</div><div class="value">$5,888,316M</div><div class="change pos">mdp 2018 · var +0.1% anual real</div></div>
+<div class="kpi-card"><div class="label">Sector Informal</div><div class="value">57.1%</div><div class="change neg">var -0.9% anual real</div></div>
+<div class="kpi-card"><div class="label">Otras Modalidades</div><div class="value">42.9%</div><div class="change pos">var +1.3% anual real</div></div>
+<div class="kpi-card"><div class="label">Puestos Remunerados</div><div class="value">16.4M</div><div class="change pos">var +1.8% anual</div></div>
+<div class="kpi-card"><div class="label">Remuneraciones</div><div class="value">+6.9%</div><div class="change">SI +9.7% · OMI +5.0%</div></div>
+<div class="kpi-card"><div class="label">Mayor crecimiento VAB</div><div class="value">BCS +7.8%</div><div class="change pos">↑ sector informal</div></div>
+</div>
+
+<div class="tab-bar">
+<button class="tab-btn active" data-tab="estados">Estados</button>
+<button class="tab-btn" data-tab="proyecciones">Proyecciones</button>
+<button class="tab-btn" data-tab="vivienda">Vivienda</button>
+</div>
+
+<div id="tab-estados" class="tab-content active">
+<div class="grid">
+<div class="card full-width"><h3>Variación Anual por Estado (%)</h3><canvas id="chartEstados"></canvas></div>
+<div class="card"><h3>Correlación Pearson (6 Variables)</h3><canvas id="chartCorrelacion"></canvas></div>
+<div class="card"><h3>Composición Empleo Informal</h3><canvas id="chartComposicion"></canvas></div>
+<div class="card full-width"><h3>Tabla Detallada por Estado</h3>
+<table id="tablaEstados">
+<thead><tr><th class="state-name">Estado</th><th>VAB</th><th>SI</th><th>OMI</th><th>Empleo</th><th>Emp SI</th><th>Emp OMI</th><th>Rem</th><th>Rem SI</th><th>contVAB</th></tr></thead>
+<tbody id="tbodyEstados"></tbody>
+</table>
+</div>
+<div class="card"><h3>PCA — Varianza Explicada</h3><canvas id="chartPCA"></canvas></div>
+<div class="card"><h3>Variación por Componente</h3><canvas id="chartVariacion"></canvas></div>
+</div>
+</div>
+
+<div id="tab-proyecciones" class="tab-content">
+<div class="grid">
+<div class="card full-width"><h3>Proyección VAB Informal (Var % real)</h3><canvas id="chartProyVAB"></canvas></div>
+<div class="card full-width"><h3>Proyección Empleo (Millones)</h3><canvas id="chartProyEmpleo"></canvas></div>
+<div class="card full-width"><h3>Proyección Remuneraciones Reales (Var %)</h3><canvas id="chartProyRem"></canvas></div>
+<div class="card full-width"><h3>Proyección por Estado Seleccionado</h3><canvas id="chartProjEstados"></canvas></div>
+<div class="card full-width"><h3>Tabla de Proyecciones</h3>
+<table id="tablaProy">
+<thead><tr><th>Indicador</th><th>Q3-25</th><th>Q4-25(E)</th><th>Q1-26(E)</th><th>Q2-26(E)</th><th>Q3-26(E)</th><th>2027</th><th>2028</th><th>IC 90%</th></tr></thead>
+<tbody id="tbodyProy"></tbody>
+</table>
+</div>
+</div>
+</div>
+
+<div id="tab-vivienda" class="tab-content">
+<div class="grid">
+<div class="card"><h3>Informalidad → Vivienda (Radar)</h3><canvas id="chartRadar"></canvas></div>
+<div class="card">
+<h3>KPIs Vivienda</h3>
+<div style="padding:1rem">
+<div style="margin-bottom:1rem"><span style="color:var(--accent);font-size:1.3rem;font-weight:700">16.4M</span><div style="font-size:0.75rem;color:var(--muted)">Trabajadores informales sin acceso a crédito IMSS/ISSSTE</div></div>
+<div style="margin-bottom:1rem"><span style="color:var(--danger);font-size:1.3rem;font-weight:700">-2.8pp</span><div style="font-size:0.75rem;color:var(--muted)">Brecha remuneraciones reales</div></div>
+<div style="margin-bottom:1rem"><span style="color:var(--accent2);font-size:1.3rem;font-weight:700">~35%</span><div style="font-size:0.75rem;color:var(--muted)">Demanda vivienda informal</div></div>
+<div><span style="color:var(--danger);font-size:1.3rem;font-weight:700">8</span><div style="font-size:0.75rem;color:var(--muted)">Estados riesgo vivienda (VAB↓ + Empleo↓ = presión sobre vivienda)</div></div>
+</div>
+</div>
+<div class="card full-width"><h3>Proyección Demanda Vivienda Proxy Informal</h3><canvas id="chartProyViv"></canvas></div>
+</div>
+</div>
+
+<div class="footnote">Fuente: MEITEF Q3 2025 · INEGI/STPS · Homepty Analytics · Método: EVA + Modelo de Referencia</div>
+
+<script>
+const MEITEF = {
+  stateData: [
+    {name:'Aguascalientes',vab:0.8,si:4.0,omi:-1.7,emp:2.1,empSI:10.2,empOMI:-1.5,rem:10.3,remSI:23.3,contVAB:0.01},
+    {name:'Baja California',vab:0.3,si:3.4,omi:-3.1,emp:0.4,empSI:5.7,empOMI:-1.7,rem:3.1,remSI:7.0,contVAB:0.01},
+    {name:'Baja California Sur',vab:7.8,si:4.2,omi:11.8,emp:7.1,empSI:11.6,empOMI:5.1,rem:16.1,remSI:17.7,contVAB:0.06},
+    {name:'Campeche',vab:-16.6,si:-26.4,omi:-0.8,emp:-7.0,empSI:-22.9,empOMI:1.9,rem:-5.7,remSI:-16.7,contVAB:-0.15},
+    {name:'Coahuila',vab:-3.5,si:-5.0,omi:-1.5,emp:-0.5,empSI:0.4,empOMI:-1.0,rem:4.7,remSI:8.6,contVAB:-0.09},
+    {name:'Colima',vab:7.0,si:-2.1,omi:15.9,emp:9.4,empSI:1.2,empOMI:11.9,rem:19.4,remSI:11.6,contVAB:0.04},
+    {name:'Chiapas',vab:2.8,si:2.6,omi:3.0,emp:1.8,empSI:10.5,empOMI:-0.2,rem:12.2,remSI:24.6,contVAB:0.07},
+    {name:'Chihuahua',vab:-1.1,si:-5.0,omi:2.2,emp:1.8,empSI:0.1,empOMI:2.3,rem:4.9,remSI:6.2,contVAB:-0.04},
+    {name:'Ciudad de México',vab:1.0,si:-0.7,omi:2.9,emp:1.0,empSI:3.3,empOMI:-0.2,rem:7.9,remSI:11.0,contVAB:0.10},
+    {name:'Durango',vab:-2.3,si:-5.5,omi:0.8,emp:1.3,empSI:-1.9,empOMI:2.5,rem:4.1,remSI:3.6,contVAB:-0.04},
+    {name:'Guanajuato',vab:3.8,si:4.4,omi:3.2,emp:4.4,empSI:4.4,empOMI:4.4,rem:7.8,remSI:5.8,contVAB:0.18},
+    {name:'Guerrero',vab:1.9,si:3.4,omi:-0.3,emp:2.6,empSI:5.0,empOMI:1.9,rem:6.2,remSI:10.6,contVAB:0.04},
+    {name:'Hidalgo',vab:-2.0,si:-2.9,omi:-0.3,emp:5.1,empSI:7.2,empOMI:3.7,rem:10.0,remSI:15.3,contVAB:-0.05},
+    {name:'Jalisco',vab:4.2,si:6.7,omi:2.0,emp:2.3,empSI:10.7,empOMI:-0.9,rem:9.1,remSI:19.1,contVAB:0.30},
+    {name:'México',vab:0.2,si:0.7,omi:-0.5,emp:1.7,empSI:4.2,empOMI:0.0,rem:2.5,remSI:5.4,contVAB:0.03},
+    {name:'Michoacán',vab:-1.3,si:-1.5,omi:-1.0,emp:8.3,empSI:11.1,empOMI:7.3,rem:7.1,remSI:14.6,contVAB:-0.06},
+    {name:'Morelos',vab:-1.5,si:-0.3,omi:-2.9,emp:0.5,empSI:2.0,empOMI:-0.3,rem:8.6,remSI:14.2,contVAB:-0.02},
+    {name:'Nayarit',vab:-4.1,si:-0.4,omi:-9.0,emp:-3.7,empSI:-0.9,empOMI:-4.9,rem:0.6,remSI:7.0,contVAB:-0.04},
+    {name:'Nuevo León',vab:1.6,si:0.5,omi:3.1,emp:2.5,empSI:1.7,empOMI:3.1,rem:9.7,remSI:9.3,contVAB:0.09},
+    {name:'Oaxaca',vab:-5.3,si:-5.6,omi:-4.8,emp:-3.1,empSI:-2.8,empOMI:-3.4,rem:6.1,remSI:7.2,contVAB:-0.16},
+    {name:'Puebla',vab:-1.7,si:-4.6,omi:2.5,emp:2.0,empSI:0.7,empOMI:2.8,rem:7.1,remSI:6.9,contVAB:-0.08},
+    {name:'Querétaro',vab:1.8,si:-2.3,omi:5.8,emp:0.8,empSI:-1.2,empOMI:1.5,rem:7.7,remSI:9.6,contVAB:0.04},
+    {name:'Quintana Roo',vab:-8.1,si:-11.2,omi:-4.1,emp:-6.5,empSI:-13.7,empOMI:-3.0,rem:-3.3,remSI:-11.9,contVAB:-0.11},
+    {name:'San Luis Potosí',vab:3.0,si:-1.9,omi:7.9,emp:2.2,empSI:2.7,empOMI:2.1,rem:7.2,remSI:10.4,contVAB:0.06},
+    {name:'Sinaloa',vab:-4.3,si:-6.9,omi:-0.8,emp:0.9,empSI:0.5,empOMI:1.1,rem:3.9,remSI:4.5,contVAB:-0.10},
+    {name:'Sonora',vab:3.0,si:0.4,omi:5.5,emp:2.8,empSI:-2.0,empOMI:4.5,rem:10.8,remSI:7.8,contVAB:0.08},
+    {name:'Tabasco',vab:1.1,si:0.8,omi:1.7,emp:1.5,empSI:2.9,empOMI:0.5,rem:8.2,remSI:13.2,contVAB:0.02},
+    {name:'Tamaulipas',vab:1.9,si:2.4,omi:1.4,emp:5.4,empSI:9.6,empOMI:3.7,rem:9.7,remSI:15.2,contVAB:0.05},
+    {name:'Tlaxcala',vab:6.0,si:5.4,omi:7.0,emp:5.8,empSI:5.1,empOMI:6.2,rem:12.5,remSI:13.2,contVAB:0.05},
+    {name:'Veracruz',vab:-4.7,si:-6.1,omi:-2.8,emp:-1.7,empSI:1.8,empOMI:-3.3,rem:4.6,remSI:9.9,contVAB:-0.26},
+    {name:'Yucatán',vab:0.9,si:-2.1,omi:5.5,emp:4.6,empSI:5.5,empOMI:4.1,rem:14.9,remSI:18.0,contVAB:0.02},
+    {name:'Zacatecas',vab:1.2,si:4.9,omi:-1.5,emp:2.3,empSI:8.5,empOMI:0.5,rem:4.7,remSI:12.7,contVAB:0.02}
+  ],
+  kpi: {
+    vabEconInformal: {value:5888316,unit:'mdp 2018',var_real:0.1,label:'VAB Economía Informal'},
+    participacionSI: {value:57.1,unit:'%',var_real:-0.9,label:'Sector Informal participación'},
+    participacionOMI: {value:42.9,unit:'%',var_real:1.3,label:'Otras Modalidades participación'},
+    puestosRemunerados: {value:16.4,unit:'M',var:1.8,label:'Puestos Remunerados'},
+    remuneraciones: {value:6.9,unit:'% anual nominal',si:9.7,omi:5.0,label:'Remuneraciones'},
+    mayorCrecimientoVAB: {state:'Baja California Sur',value:7.8,label:'Mayor crecimiento VAB'}
+  },
+  chartVariacion: {
+    labels:['VAB EI','VAB SI','VAB OMI','Puestos','Puestos SI','Puestos OMI','Rem EI','Rem SI','Rem OMI'],
+    values:[0.1,-0.9,1.3,1.8,3.3,1.1,6.9,9.7,5.0]
+  },
+  composicion: {si:57.1,omi:42.9},
+  correlacion: {
+    labels:['VAB EI','SI','OMI','Empleo','Emp SI','Remuner.'],
+    matrix:[[1.00,0.72,0.61,0.58,0.44,0.38],[0.72,1.00,0.14,0.49,0.67,0.54],[0.61,0.14,1.00,0.40,0.13,0.18],[0.58,0.49,0.40,1.00,0.78,0.61],[0.44,0.67,0.13,0.78,1.00,0.72],[0.38,0.54,0.18,0.61,0.72,1.00]]
+  },
+  pca: {
+    components:['CP1','CP2','CP3','CP4','CP5','CP6'],
+    variance:[38.4,22.1,14.7,10.3,8.2,6.3],
+    cumulative:[38.4,60.5,75.2,85.5,93.7,100.0]
+  },
+  proyecciones: [
+    {indicador:'VAB Informal (Var % real)',q3_25:0.1,q4_25_e:0.4,q1_26_e:0.7,q2_26_e:0.9,q3_26_e:1.2,y2027:1.5,y2028:1.9,ic90:'±0.8pp'},
+    {indicador:'VAB Sector Informal (Var %)',q3_25:-0.9,q4_25_e:-0.5,q1_26_e:0.1,q2_26_e:0.4,q3_26_e:0.8,y2027:1.1,y2028:1.4,ic90:'±1.0pp'},
+    {indicador:'VAB Otras Modalidades (Var %)',q3_25:1.3,q4_25_e:1.5,q1_26_e:1.7,q2_26_e:1.9,q3_26_e:2.1,y2027:2.3,y2028:2.5,ic90:'±0.6pp'},
+    {indicador:'Puestos Remunerados (Var %)',q3_25:1.8,q4_25_e:2.0,q1_26_e:2.1,q2_26_e:2.3,q3_26_e:2.4,y2027:2.6,y2028:2.8,ic90:'±0.7pp'},
+    {indicador:'Remuneraciones Nominales (Var %)',q3_25:6.9,q4_25_e:6.5,q1_26_e:6.2,q2_26_e:5.9,q3_26_e:5.7,y2027:5.2,y2028:4.8,ic90:'±1.2pp'},
+    {indicador:'Remuneraciones Reales (Var %)',q3_25:-2.8,q4_25_e:-2.2,q1_26_e:-1.5,q2_26_e:-0.8,q3_26_e:0.2,y2027:1.1,y2028:1.8,ic90:'±1.5pp'},
+    {indicador:'Demanda Vivienda Proxy Informal (Var %)',q3_25:-0.4,q4_25_e:-0.2,q1_26_e:0.1,q2_26_e:0.5,q3_26_e:0.9,y2027:1.3,y2028:1.7,ic90:'±1.8pp'}
+  ],
+  chartVAB: {
+    labels:['Q1·22','Q2·22','Q3·22','Q4·22','Q1·23','Q2·23','Q3·23','Q4·23','Q1·24','Q2·24','Q3·24','Q4·24','Q1·25','Q2·25','Q3·25','Q4·25(E)','Q1·26(E)','Q2·26(E)','Q3·26(E)','Q4·26(E)','Q1·27(E)','Q3·27(E)','Q1·28(E)'],
+    historical:[-1.2,-0.8,0.3,0.9,0.5,-0.3,0.8,1.1,0.7,-0.2,-0.5,0.4,0.6,-0.1,0.1],
+    base:[0.4,0.7,0.9,1.2,1.2,1.5,1.9],
+    optimist:[0.6,1.1,1.5,2.0,2.0,2.5,3.1],
+    pessimist:[0.1,0.2,0.3,0.5,0.5,0.7,0.9]
+  },
+  chartEmpleo: {
+    labels:['Q1·22','Q2·22','Q3·22','Q4·22','Q1·23','Q2·23','Q3·23','Q4·23','Q1·24','Q2·24','Q3·24','Q4·24','Q1·25','Q2·25','Q3·25','Q4·25(E)','Q1·26(E)','Q2·26(E)','Q3·26(E)','Q4·26(E)','Q1·27(E)','Q3·27(E)','Q1·28(E)'],
+    historical:[14.8,14.9,15.2,15.4,15.3,15.5,15.7,15.8,15.9,16.0,16.1,16.2,16.2,16.3,16.4],
+    base:[16.5,16.7,16.8,17.0,17.2,17.5,17.8],
+    optimist:[16.7,16.9,17.2,17.5,17.8,18.1,18.5],
+    pessimist:[16.4,16.5,16.6,16.7,16.8,17.0,17.2]
+  },
+  chartRemReal: {
+    labels:['Q1·22','Q2·22','Q3·22','Q4·22','Q1·23','Q2·23','Q3·23','Q4·23','Q1·24','Q2·24','Q3·24','Q4·24','Q1·25','Q2·25','Q3·25','Q4·25(E)','Q1·26(E)','Q2·26(E)','Q3·26(E)','Q4·26(E)','Q1·27(E)','Q3·27(E)','Q1·28(E)'],
+    historical:[-3.1,-2.5,-1.8,-1.2,-2.0,-1.5,-0.8,-0.3,-1.1,-0.7,-0.2,0.3,-0.5,-1.0,-2.8],
+    base:[-2.2,-1.5,-0.8,0.2,0.2,1.1,1.8],
+    optimist:[-1.5,-0.5,0.5,1.2,1.2,2.0,2.8],
+    pessimist:[-3.0,-2.5,-2.0,-1.0,-1.0,0.2,0.8]
+  },
+  chartProjEstados: {
+    labels:['Q3·25','Q4·25','Q1·26','Q2·26','Q3·26','2027','2028'],
+    jalisco:[4.2,4.5,4.8,5.0,5.3,5.1,4.8],
+    cdmx:[1.0,1.2,1.4,1.6,1.7,1.8,2.0],
+    veracruz:[-4.7,-3.5,-2.2,-1.0,0.3,0.8,1.1],
+    guanajuato:[3.8,3.9,4.1,4.2,4.4,4.3,4.2],
+    quintanaRoo:[-8.1,-5.5,-3.0,-0.5,1.2,2.0,2.5]
+  },
+  radar: {
+    labels:['Acceso Crédito','Aseguridad','Tenencia Segura','Calidad Construcción','Acceso Servicios','Movilidad Residencial'],
+    si:[10,25,30,45,35,20],
+    formal:[75,60,80,78,85,70]
+  },
+  kpiVivienda: {
+    trabajadoresInformales: {value:16.4,unit:'M',note:'sin acceso a crédito IMSS/ISSSTE'},
+    brechaRemuneracionesReales: {value:-2.8,unit:'pp'},
+    demandaViviendaInformal: {value:35,unit:'%',approx:true},
+    estadosRiesgoVivienda: {value:8,note:'VAB↓ + Empleo↓ = presión sobre vivienda'}
+  }
+};
+</script>
+</body>
+</html>

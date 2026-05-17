@@ -1,0 +1,33 @@
+estado,vabInf_pct,empleoInf_pct,remInf_pct,riesgoInmobiliario_idx,categoriaRiesgo,aseqibilidadRelativa_idx,implicacionVivienda,is_real,periodo
+Aguascalientes,0.8,2.1,10.3,-2.0,Favorable,2.4,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Baja California,0.3,0.4,3.1,0.9,Estable,-1.7,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Baja California Sur,7.8,7.1,16.1,-8.0,Favorable,8.4,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Campeche,-16.6,-7.0,-5.7,12.5,Alto Riesgo,-12.7,"Caida de demanda, presion sobre renta, deterioro de cartera",1,Q3-2025
+Coahuila,-3.5,-0.5,4.7,2.2,Riesgo Medio,-2.3,Estabilidad fragil; sensible a shocks externos,1,Q3-2025
+Colima,7.0,9.4,19.4,-9.4,Favorable,10.2,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Chiapas,2.8,1.8,12.2,-3.2,Favorable,3.8,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Chihuahua,-1.1,1.8,4.9,0.5,Estable,-1.0,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Ciudad de México,1.0,1.0,7.9,-1.0,Estable,1.0,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Durango,-2.3,1.3,4.1,1.4,Estable,-1.8,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Guanajuato,3.8,4.4,7.8,-3.1,Favorable,2.5,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Guerrero,1.9,2.6,6.2,-1.3,Favorable,0.7,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Hidalgo,-2.0,5.1,10.0,-1.7,Favorable,2.0,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Jalisco,4.2,2.3,9.1,-3.0,Favorable,2.8,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+México,0.2,1.7,2.5,0.7,Estable,-1.8,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Michoacán,-1.3,8.3,7.1,-2.0,Favorable,1.4,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Morelos,-1.5,0.5,8.6,-0.1,Estable,0.5,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Nayarit,-4.1,-3.7,0.6,4.6,Riesgo Medio,-5.1,Estabilidad fragil; sensible a shocks externos,1,Q3-2025
+Nuevo León,1.6,2.5,9.7,-2.2,Favorable,2.4,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Oaxaca,-5.3,-3.1,6.1,3.3,Riesgo Medio,-2.6,Estabilidad fragil; sensible a shocks externos,1,Q3-2025
+Puebla,-1.7,2.0,7.1,0.0,Estable,-0.0,Demanda sostenida; asequibilidad marginal,1,Q3-2025
+Querétaro,1.8,0.8,7.7,-1.2,Favorable,1.1,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Quintana Roo,-8.1,-6.5,-3.3,8.2,Alto Riesgo,-8.8,"Caida de demanda, presion sobre renta, deterioro de cartera",1,Q3-2025
+San Luis Potosí,3.0,2.2,7.2,-2.0,Favorable,1.5,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Sinaloa,-4.3,0.9,3.9,2.4,Riesgo Medio,-2.6,Estabilidad fragil; sensible a shocks externos,1,Q3-2025
+Sonora,3.0,2.8,10.8,-3.2,Favorable,3.4,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Tabasco,1.1,1.5,8.2,-1.3,Favorable,1.3,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Tamaulipas,1.9,5.4,9.7,-3.2,Favorable,3.0,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Tlaxcala,6.0,5.8,12.5,-5.8,Favorable,5.8,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Veracruz,-4.7,-1.7,4.6,3.1,Riesgo Medio,-2.9,Estabilidad fragil; sensible a shocks externos,1,Q3-2025
+Yucatán,0.9,4.6,14.9,-4.1,Favorable,5.2,Demanda informal activa; oportunidad de desarrollo,1,Q3-2025
+Zacatecas,1.2,2.3,4.7,-0.5,Estable,-0.3,Demanda sostenida; asequibilidad marginal,1,Q3-2025

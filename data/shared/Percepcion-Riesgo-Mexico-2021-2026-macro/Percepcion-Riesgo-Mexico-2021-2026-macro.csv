@@ -1,0 +1,12 @@
+period,is_real,crecimiento,incertidumbreInterna,relacionMxEEUU,finanzasPublicas,inflacion,politicaMonetaria,probTMecSinRuptura,confianzaConsolidacionFiscal,probCierreTMec2026,riesgoDesanclajeInflacionario,ejecucionPlanInfra2026,probRecesion2026
+2021-1S,1,1,1,1,1,1,1.5,,,,,,
+2021-2S,1,1,1,1,1,3,3.5,,,,,,
+2022-1S,1,1,1,1,1,3,3.5,,,,,,
+2022-2S,1,2,1,1,1,3,3.5,,,,,,
+2023-1S,1,2,1,2,1,3,3.5,,,,,,
+2023-2S,1,2,3,1,2,3,3.5,,,,,,
+2024-1S,1,3,3,3,3,3,3.5,,,,,,
+2024-2S,1,3,3,3,3,2,3.5,,,,,,
+2025-1S,1,3,3,3,3,2,1.5,,,,,,
+2025-2S,1,2,3,2,2,2,1.5,,,,,,
+2026-1S,0,2,1,2,2,2,1.5,85,62,30,22,48,8

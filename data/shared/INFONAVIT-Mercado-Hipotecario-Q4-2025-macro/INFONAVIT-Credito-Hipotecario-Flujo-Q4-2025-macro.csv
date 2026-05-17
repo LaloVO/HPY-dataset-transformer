@@ -1,0 +1,6 @@
+entidad,creditos_k,monto_mdp,delta_creditos_real_pct,tasa_prom_pct,pct_creditos_sistema,pct_monto_sistema,destino_principal,is_real,periodo,fuente
+Sistema Total,854,527300,2.3,,100.0,100.0,,1,ENE-NOV 2025,INFONAVIT RET 27
+INFONAVIT,601,244600,7.3,8.49,70.4,46.4,,1,ENE-NOV 2025,INFONAVIT RET 27
+Banca Comercial,103,254800,-5.5,10.2,12.1,48.3,,1,ENE-NOV 2025,INFONAVIT RET 27
+FOVISSSTE,27,30400,-15.9,,3.2,5.8,,1,ENE-NOV 2025,INFONAVIT RET 27
+Adquisicion Vivienda,439,462600,,,51.4,86.4,adquisicion,1,ENE-NOV 2025,INFONAVIT RET 27

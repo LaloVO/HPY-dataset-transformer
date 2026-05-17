@@ -1,0 +1,1032 @@
+{
+  "source_file": "Mexico-Umbral-Macroeconomico-2026-Dashboard.html",
+  "persisted_path": "/data/incoming/Mexico-Umbral-Macroeconomico-2026-Dashboard.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "pib_mexico_real_a_a": {
+      "values": [
+        4.7,
+        3.9,
+        3.2,
+        1.4,
+        0.8,
+        1.5,
+        1.9
+      ],
+      "label_source": "Chart chartPIB: 'PIB México (% a/a)' dataset",
+      "provenance": "real"
+    },
+    "pib_global_real_a_a": {
+      "values": [
+        6.1,
+        3.5,
+        3.1,
+        3.2,
+        3.3,
+        3.2,
+        3.1
+      ],
+      "label_source": "Chart chartPIB: 'PIB Global (% a/a)' line",
+      "provenance": "real"
+    },
+    "inflacion_mx_mediana": {
+      "values": [
+        7.8,
+        4.7,
+        4.2,
+        3.7,
+        3.88,
+        3.7
+      ],
+      "label_source": "Chart chartInflTasa: 'Inflación MX (mediana)'",
+      "provenance": "real"
+    },
+    "tasa_banxico_pct": {
+      "values": [
+        5.5,
+        11.25,
+        10.0,
+        8.5,
+        6.5,
+        6.5
+      ],
+      "label_source": "Chart chartInflTasa: 'Tasa Banxico (%)'",
+      "provenance": "real"
+    },
+    "meta_banxico_3_pct": {
+      "values": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "label_source": "Chart chartInflTasa: 'Meta Banxico (3%)'",
+      "provenance": "projected"
+    },
+    "pib_2026_14a_edicion": {
+      "values": [
+        2.0,
+        1.2,
+        1.4,
+        1.1,
+        0.6,
+        1.0,
+        1.4,
+        null
+      ],
+      "label_source": "Chart chartDispersion + Table: PIB Real México 14ª Edición",
+      "provenance": "projected"
+    },
+    "pib_2026_15a_edicion": {
+      "values": [
+        1.5,
+        1.3,
+        1.4,
+        1.5,
+        0.6,
+        1.5,
+        1.4,
+        2.3
+      ],
+      "label_source": "Chart chartDispersion + Table: PIB Real México 15ª Edición",
+      "provenance": "projected"
+    },
+    "pib_2027_15a_edicion": {
+      "values": [
+        2.3,
+        1.7,
+        2.1,
+        1.8,
+        1.0,
+        1.6,
+        2.0,
+        2.0
+      ],
+      "label_source": "Table: PIB Real México 2027 (% a/a) — 15ª Edición. SHCP range 1.5-2.5, midpoint 2.0 used.",
+      "provenance": "projected"
+    },
+    "kpi_pib_2026_mediana": {
+      "values": [
+        1.5
+      ],
+      "label_source": "KPI box: PIB MX '26",
+      "provenance": "projected"
+    },
+    "kpi_inflacion_2026_mediana": {
+      "values": [
+        3.88
+      ],
+      "label_source": "KPI box: Inflación",
+      "provenance": "projected"
+    },
+    "kpi_tasa_banxico_2026_mediana": {
+      "values": [
+        6.5
+      ],
+      "label_source": "KPI box: Tasa Banxico",
+      "provenance": "projected"
+    },
+    "kpi_mxn_usd_2026_mediana": {
+      "values": [
+        18.5
+      ],
+      "label_source": "KPI box: MXN/USD",
+      "provenance": "projected"
+    },
+    "fx_mxn_usd_14a_edicion": {
+      "values": [
+        19.0,
+        20.3,
+        20.1,
+        20.5,
+        22.0,
+        null,
+        19.78,
+        19.5
+      ],
+      "label_source": "Chart chartFX + Table: '14ª Ed. (Sep'25)'",
+      "provenance": "projected"
+    },
+    "fx_mxn_usd_15a_edicion": {
+      "values": [
+        17.3,
+        18.01,
+        18.03,
+        18.25,
+        18.75,
+        18.9,
+        18.9,
+        19.0
+      ],
+      "label_source": "Chart chartFX + Table: '15ª Ed. (Feb'26)'",
+      "provenance": "projected"
+    },
+    "inflacion_2026_por_institucion": {
+      "values": [
+        4.1,
+        3.8,
+        3.69,
+        3.7,
+        3.95,
+        4.06,
+        4.2,
+        3.0
+      ],
+      "label_source": "Table: Inflación (% a/a, fin de período) — 2026",
+      "provenance": "projected"
+    },
+    "inflacion_2027_por_institucion": {
+      "values": [
+        3.8,
+        3.56,
+        3.47,
+        3.9,
+        3.97,
+        4.37,
+        3.66,
+        3.0
+      ],
+      "label_source": "Table: Inflación (% a/a, fin de período) — 2027",
+      "provenance": "projected"
+    },
+    "tasa_banxico_2026_por_institucion": {
+      "values": [
+        6.0,
+        6.5,
+        6.5,
+        6.5,
+        6.25,
+        6.5,
+        6.5,
+        6.0
+      ],
+      "label_source": "Table: Tasa Objetivo Banxico (%) — cierre 2026",
+      "provenance": "projected"
+    },
+    "tasa_banxico_2027_por_institucion": {
+      "values": [
+        6.0,
+        6.5,
+        6.5,
+        6.5,
+        6.25,
+        6.75,
+        6.5,
+        5.5
+      ],
+      "label_source": "Table: Tasa Objetivo Banxico (%) — cierre 2027",
+      "provenance": "projected"
+    },
+    "delta_recortes_2026_pb": {
+      "values": [
+        -100,
+        -50,
+        -50,
+        -50,
+        -75,
+        -50,
+        -50,
+        -100
+      ],
+      "label_source": "Table: Δ Recortes '26 (basis points)",
+      "provenance": "projected"
+    },
+    "sentimiento_por_banco": {
+      "values": [
+        2.5,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.5
+      ],
+      "label_source": "Chart chartSentBar: 'Sentimiento (1=opt, 7=pes)'",
+      "provenance": "projected"
+    },
+    "radar_barclays": {
+      "values": [
+        4,
+        4.5,
+        3.5,
+        4,
+        3
+      ],
+      "label_source": "Chart chartRadar: Barclays radar values",
+      "provenance": "projected"
+    },
+    "radar_scotiabank": {
+      "values": [
+        6,
+        5,
+        5,
+        5.5,
+        4.5
+      ],
+      "label_source": "Chart chartRadar: Scotiabank radar values",
+      "provenance": "projected"
+    },
+    "radar_citi": {
+      "values": [
+        3.5,
+        4.5,
+        3,
+        4,
+        3.5
+      ],
+      "label_source": "Chart chartRadar: Citi radar values",
+      "provenance": "projected"
+    },
+    "radar_bbva": {
+      "values": [
+        3.5,
+        4,
+        3,
+        4,
+        3
+      ],
+      "label_source": "Chart chartRadar: BBVA radar values",
+      "provenance": "projected"
+    },
+    "pib_global_a_a": {
+      "values": [
+        2.9,
+        -3.1,
+        6.1,
+        3.5,
+        3.1,
+        3.2,
+        3.3,
+        3.2,
+        3.1
+      ],
+      "label_source": "Chart chartGlobal: 'PIB Global'",
+      "provenance": "real"
+    },
+    "pib_eu_a_a": {
+      "values": [
+        2.5,
+        -2.8,
+        5.7,
+        2.1,
+        2.5,
+        2.8,
+        2.5,
+        2.4,
+        2.1
+      ],
+      "label_source": "Chart chartGlobal: 'PIB EE.UU.'",
+      "provenance": "real"
+    },
+    "rfsp_pct_pib": {
+      "values": [
+        5.1,
+        4.5,
+        4.0,
+        5.0,
+        5.8,
+        4.8,
+        4.5
+      ],
+      "label_source": "Chart chartFiscal: 'RFSP (% PIB)'",
+      "provenance": "real"
+    },
+    "costo_financiero_pct_pib": {
+      "values": [
+        2.5,
+        2.5,
+        2.8,
+        3.1,
+        3.4,
+        3.7,
+        3.7
+      ],
+      "label_source": "Chart chartFiscal: 'Costo Financiero (% PIB)'",
+      "provenance": "real"
+    },
+    "contribuciones_pib_2026_pp": {
+      "values": [
+        0.7,
+        0.5,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "label_source": "Chart chartContrib: 'Contribución al PIB 2026 (pp est.)'",
+      "provenance": "projected"
+    },
+    "analisis_sectorial_2026": {
+      "values": [
+        7.5,
+        5.0,
+        -2.5,
+        -3.5,
+        4.0,
+        -1.5,
+        3.5,
+        -2.0
+      ],
+      "label_source": "Chart chartSector: 'Impulso (+) / Freno (−) 2026'",
+      "provenance": "projected"
+    },
+    "escenario_pib_optimista_2026": {
+      "values": [
+        2.8
+      ],
+      "label_source": "Scenario card: Escenario Optimista PIB 2026 (~15% prob)",
+      "provenance": "projected"
+    },
+    "escenario_pib_base_2026": {
+      "values": [
+        1.5
+      ],
+      "label_source": "Scenario card: Escenario Base PIB 2026 (~65% prob)",
+      "provenance": "projected"
+    },
+    "escenario_pib_adverso_2026": {
+      "values": [
+        0.6
+      ],
+      "label_source": "Scenario card: Escenario Adverso PIB 2026 (~20% prob)",
+      "provenance": "projected"
+    },
+    "timeline_pib_2024": {
+      "values": [
+        1.4
+      ],
+      "label_source": "Timeline: PIB 2024",
+      "provenance": "real"
+    },
+    "timeline_pib_2025": {
+      "values": [
+        0.8
+      ],
+      "label_source": "Timeline: PIB 2025",
+      "provenance": "real"
+    },
+    "timeline_pib_2026E": {
+      "values": [
+        1.5
+      ],
+      "label_source": "Timeline: PIB 2026E",
+      "provenance": "projected"
+    },
+    "timeline_pib_2027E": {
+      "values": [
+        1.9
+      ],
+      "label_source": "Timeline: PIB 2027E",
+      "provenance": "projected"
+    },
+    "timeline_inflacion_2026": {
+      "values": [
+        3.88
+      ],
+      "label_source": "Timeline: INPC 2026",
+      "provenance": "projected"
+    },
+    "timeline_inflacion_2027": {
+      "values": [
+        3.7
+      ],
+      "label_source": "Timeline: INPC 2027",
+      "provenance": "projected"
+    },
+    "timeline_tasa_2026": {
+      "values": [
+        6.5
+      ],
+      "label_source": "Timeline: Banxico '26",
+      "provenance": "projected"
+    },
+    "timeline_mxn_usd_2026": {
+      "values": [
+        18.5
+      ],
+      "label_source": "Timeline: MXN/USD 2026",
+      "provenance": "projected"
+    },
+    "prob_t_mec_sin_ruptura": {
+      "values": [
+        85
+      ],
+      "label_source": "Progress bar: Probabilidad T-MEC sin ruptura",
+      "provenance": "projected"
+    },
+    "confianza_consolidacion_fiscal": {
+      "values": [
+        62
+      ],
+      "label_source": "Progress bar: Confianza en consolidación fiscal",
+      "provenance": "projected"
+    },
+    "prob_cierre_t_mec_2026": {
+      "values": [
+        30
+      ],
+      "label_source": "Progress bar: Probabilidad cierre T-MEC en 2026",
+      "provenance": "projected"
+    },
+    "riesgo_desanclaje_inflacionario": {
+      "values": [
+        22
+      ],
+      "label_source": "Progress bar: Desanclaje inflacionario (riesgo)",
+      "provenance": "projected"
+    },
+    "ejecucion_plan_infra_2026": {
+      "values": [
+        48
+      ],
+      "label_source": "Progress bar: Ejecución Plan Infraestructura 2026",
+      "provenance": "projected"
+    },
+    "prob_recesion_mexico_2026": {
+      "values": [
+        8
+      ],
+      "label_source": "Progress bar: Probabilidad recesión México 2026",
+      "provenance": "projected"
+    },
+    "pib_eu_2026_rango": {
+      "values": [
+        2.1,
+        2.8
+      ],
+      "label_source": "US forecast cards: PIB EE.UU. 2026 range",
+      "provenance": "projected"
+    },
+    "cpi_eu_2026_rango": {
+      "values": [
+        2.5,
+        3.0
+      ],
+      "label_source": "US forecast cards: CPI EE.UU. 2026 range",
+      "provenance": "projected"
+    },
+    "fed_funds_2026_rango": {
+      "values": [
+        3.0,
+        3.25
+      ],
+      "label_source": "US forecast cards: Fed Funds Rate 2026 range",
+      "provenance": "projected"
+    },
+    "delta_pib_14a_15a": {
+      "values": [
+        -0.5,
+        0.1,
+        0.0,
+        0.4,
+        0.0,
+        0.5,
+        0.0,
+        null
+      ],
+      "label_source": "Table: Δ column, PIB Real México 14ª vs 15ª",
+      "provenance": "projected"
+    },
+    "delta_fx_14a_15a": {
+      "values": [
+        -0.5,
+        -0.88,
+        -3.25,
+        -1.7,
+        -2.29,
+        -2.25,
+        -2.07,
+        null
+      ],
+      "label_source": "Table: Δ MXN/USD column",
+      "provenance": "projected"
+    },
+    "inflacion_2026_sobre_meta_pp": {
+      "values": [
+        1.1,
+        0.8,
+        0.69,
+        0.7,
+        0.95,
+        1.06,
+        1.2,
+        0.0
+      ],
+      "label_source": "Table: Meta Banxico column (inflation above 3% target)",
+      "provenance": "projected"
+    },
+    "inflacion_2027_sobre_meta_pp": {
+      "values": [
+        0.8,
+        0.56,
+        0.47,
+        0.9,
+        0.97,
+        1.37,
+        0.66,
+        0.0
+      ],
+      "label_source": "Table: Meta Banxico column (inflation 2027 above 3% target)",
+      "provenance": "projected"
+    },
+    "fx_2026_min": {
+      "values": [
+        17.3
+      ],
+      "label_source": "FX summary cards: Mínimo — JP Morgan",
+      "provenance": "projected"
+    },
+    "fx_2026_mediana": {
+      "values": [
+        18.5
+      ],
+      "label_source": "FX summary cards: Mediana",
+      "provenance": "projected"
+    },
+    "fx_2026_max": {
+      "values": [
+        19.0
+      ],
+      "label_source": "FX summary cards: Máximo — Barclays",
+      "provenance": "projected"
+    },
+    "fx_2026_iqr": {
+      "values": [
+        1.7
+      ],
+      "label_source": "FX summary cards: Rango inter-cuartil",
+      "provenance": "projected"
+    },
+    "pib_2026_mediana_delta_pp": {
+      "values": [
+        0.3
+      ],
+      "label_source": "KPI delta: ▲ 0.3pp vs. edición anterior",
+      "provenance": "projected"
+    },
+    "inflacion_2026_mediana_delta_pp": {
+      "values": [
+        0.18
+      ],
+      "label_source": "KPI delta: ▲ 0.18pp vs. edición anterior",
+      "provenance": "projected"
+    },
+    "fx_mediana_delta": {
+      "values": [
+        -1.6
+      ],
+      "label_source": "Table: Mediana Δ MXN/USD = −1.60",
+      "provenance": "projected"
+    },
+    "rfsp_2024_pct_pib": {
+      "values": [
+        5.8
+      ],
+      "label_source": "Article text: RFSP 5.8% PIB 2024",
+      "provenance": "real"
+    },
+    "rfsp_2025_pct_pib": {
+      "values": [
+        4.8
+      ],
+      "label_source": "Article text: RFSP 4.8% PIB 2025",
+      "provenance": "real"
+    },
+    "costo_financiero_2022_pct_pib": {
+      "values": [
+        2.8
+      ],
+      "label_source": "Article: pensiones y costo financiero (2.8% PIB en 2022)",
+      "provenance": "real"
+    },
+    "costo_financiero_2025_pct_pib": {
+      "values": [
+        3.7
+      ],
+      "label_source": "Article: pensiones y costo financiero (3.7% PIB en 2025)",
+      "provenance": "real"
+    },
+    "plan_infra_mmdp": {
+      "values": [
+        722
+      ],
+      "label_source": "Article: 722 mil millones de pesos adicionales",
+      "provenance": "projected"
+    },
+    "plan_infra_pct_pib": {
+      "values": [
+        2.0
+      ],
+      "label_source": "Article: ≈2% del PIB",
+      "provenance": "projected"
+    },
+    "diferencial_mex_eu_pb": {
+      "values": [
+        300
+      ],
+      "label_source": "Article: compresión del diferencial hacia ~300 puntos base",
+      "provenance": "projected"
+    },
+    "pemex_deuda_bruta_pct_pib": {
+      "values": [
+        4.0
+      ],
+      "label_source": "Article: deuda bruta ≈4% PIB",
+      "provenance": "real"
+    },
+    "deficit_2026_pct_pib_rango": {
+      "values": [
+        4.2,
+        4.8
+      ],
+      "label_source": "Article: déficit 2026 anticipado 4.2%–4.8% PIB",
+      "provenance": "projected"
+    },
+    "tasa_arancel_efectiva_mx_pct": {
+      "values": [
+        4.0
+      ],
+      "label_source": "Article: tasa arancelaria efectiva cercana al 4%",
+      "provenance": "real"
+    },
+    "heatmap_percepcion": {
+      "values": {
+        "Crecimiento": [
+          "opt",
+          "opt",
+          "opt",
+          "neu",
+          "neu",
+          "neu",
+          "pes",
+          "pes",
+          "pes",
+          "neu",
+          "neu"
+        ],
+        "Incert Interna": [
+          "opt",
+          "opt",
+          "opt",
+          "opt",
+          "opt",
+          "pes",
+          "pes",
+          "pes",
+          "pes",
+          "pes",
+          "opt"
+        ],
+        "Relacion MX-EEUU": [
+          "opt",
+          "opt",
+          "opt",
+          "opt",
+          "neu",
+          "opt",
+          "pes",
+          "pes",
+          "pes",
+          "neu",
+          "neu"
+        ],
+        "Fin Publicas": [
+          "opt",
+          "opt",
+          "opt",
+          "opt",
+          "opt",
+          "neu",
+          "pes",
+          "pes",
+          "pes",
+          "neu",
+          "neu"
+        ],
+        "Inflacion": [
+          "opt",
+          "pes",
+          "pes",
+          "pes",
+          "pes",
+          "pes",
+          "pes",
+          "neu",
+          "neu",
+          "neu",
+          "neu"
+        ],
+        "Pol Monetaria": [
+          "acc",
+          "res",
+          "res",
+          "res",
+          "res",
+          "res",
+          "res",
+          "res",
+          "acc",
+          "acc",
+          "acc"
+        ]
+      },
+      "label_source": "Heatmap table: Percepción relativa por período",
+      "provenance": "projected"
+    },
+    "heatmap_percepcion_numerico": {
+      "values": {
+        "Crecimiento": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "Incert Interna": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1
+        ],
+        "Relacion MX-EEUU": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "Fin Publicas": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "Inflacion": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "Pol Monetaria": [
+          1.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          1.5,
+          1.5,
+          1.5
+        ]
+      },
+      "label_source": "Numeric encoding of heatmap: 1=optimista/acomodaticio, 2=neutral, 3=pesimista/restrictivo",
+      "provenance": "projected"
+    },
+    "risk_matrix": {
+      "values": [
+        {
+          "risk": "Restricción fiscal",
+          "level": "Alto",
+          "description": "Pensiones y costo financiero (3.7% PIB) comprimen espacio presupuestario para inversión pública."
+        },
+        {
+          "risk": "Pemex — pasivo contingente",
+          "level": "Alto",
+          "description": "Deuda bruta ≈4% PIB. Sin plan operativo claro para reducir apoyos. Riesgo sistémico soberano."
+        },
+        {
+          "risk": "Negociación T-MEC",
+          "level": "Medio",
+          "description": "Cierre formal diferido a 2027–28. Canal de riesgo es confianza e inversión, no disrupción comercial inmediata."
+        },
+        {
+          "risk": "Servicios inflacionarios",
+          "level": "Medio",
+          "description": "Rigidez salarial y menor competencia mantienen inflación de servicios por encima de 3%."
+        },
+        {
+          "risk": "Volatilidad cambiaria",
+          "level": "Bajo",
+          "description": "FX convexo al T-MEC. Carry atractivo y fundamentos ordenados contienen apreciación/depreciación abrupta."
+        },
+        {
+          "risk": "Recesión 2026",
+          "level": "Bajo",
+          "description": "Consumo resistente y soporte del sector externo alejan el escenario de contracción técnica del PIB."
+        }
+      ],
+      "label_source": "Risk matrix cards in Infografía tab",
+      "provenance": "projected"
+    }
+  },
+  "temporal_index": [],
+  "gaps_and_flags": [],
+  "raw_tables_found": 7,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 0,
+  "temporal_index_pib": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E",
+    "2027E"
+  ],
+  "temporal_index_infl_tasa": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E",
+    "2027E"
+  ],
+  "instituciones_pib_2026": [
+    "Barclays",
+    "BBVA",
+    "UBS",
+    "JP Morgan",
+    "Scotiabank",
+    "Bank of America",
+    "Citi",
+    "SHCP"
+  ],
+  "instituciones_fx_2026": [
+    "JP Morgan",
+    "Scotiabank",
+    "Citi",
+    "Bank of America",
+    "UBS",
+    "SHCP",
+    "BBVA",
+    "Barclays"
+  ],
+  "instituciones_inflacion": [
+    "Barclays",
+    "BBVA",
+    "UBS",
+    "JP Morgan",
+    "Scotiabank",
+    "Bank of America",
+    "Citi",
+    "SHCP"
+  ],
+  "instituciones_tasa": [
+    "Bank of America",
+    "Barclays",
+    "BBVA",
+    "Citi",
+    "JP Morgan",
+    "Scotiabank",
+    "UBS",
+    "SHCP"
+  ],
+  "bancos_sentimiento": [
+    "Barclays",
+    "BBVA",
+    "JP Morgan",
+    "Citi",
+    "BofA",
+    "UBS",
+    "Scotia"
+  ],
+  "radar_dimensions": [
+    "Crecimiento",
+    "Inflación",
+    "Pol. Monetaria",
+    "Fin. Públicas",
+    "MX-EE.UU."
+  ],
+  "temporal_index_global": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E",
+    "2027E"
+  ],
+  "temporal_index_fiscal": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E"
+  ],
+  "contribuciones_labels": [
+    "Consumo Privado",
+    "Exportaciones Netas",
+    "Gasto Público",
+    "Inversión Fija",
+    "Variación Inventarios"
+  ],
+  "sectores_labels": [
+    "Manufactura Export.",
+    "Turismo/Servicios",
+    "Construcción",
+    "Vivienda Social",
+    "Consumo Interno",
+    "Inversión Privada",
+    "Infraestructura",
+    "Sector Energético"
+  ],
+  "heatmap_periods": [
+    "2021-1S",
+    "2021-2S",
+    "2022-1S",
+    "2022-2S",
+    "2023-1S",
+    "2023-2S",
+    "2024-1S",
+    "2024-2S",
+    "2025-1S",
+    "2025-2S",
+    "2026-1S"
+  ],
+  "summary": {
+    "total_series": 74,
+    "real_provenance": 16,
+    "projected_provenance": 58,
+    "unknown_provenance": 0
+  }
+}

@@ -1,0 +1,8 @@
+distance_band,distance_min_m,distance_max_m,distance_midpoint_m,observed_price_mxn_per_m2,hedonic_price_mxn_per_m2,premium_vs_5km_pct,hedonic_coefficient_per_min,metro_access,zoneAppreciation,accessibilityScore,investmentPotential,is_real
+0-200m,0,200,100.0,95000,92000,206,-0.0312,high,0,1.0,1.0,0
+200-500m,200,500,350.0,81000,78000,161,-0.1094,high,0.0147,0.96,0.85,0
+500-1000m,500,1000,750.0,68000,65000,119,-0.2344,medium,0.0284,0.9,0.72,0
+1-2km,1000,2000,1500.0,54000,52000,74,-0.4688,medium,0.0432,0.8,0.57,0
+2-3km,2000,3000,2500.0,45000,43000,45,-0.7812,low,0.0526,0.6,0.47,0
+3-5km,3000,5000,4000.0,38000,36000,23,-1.25,low,0.06,0.4,0.4,0
+5km+,5000,10000,7500.0,31000,30000,0,-2.3438,none,0.0674,0.1,0.33,0

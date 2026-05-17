@@ -1,0 +1,50 @@
+periodo,variable,valor_pct,escenario,ic90_pp,is_real
+Q3-25,VAB Informal,0.1,base,0.8,0
+Q4-25(E),VAB Informal,0.4,base,0.8,0
+Q1-26(E),VAB Informal,0.7,base,0.8,0
+Q2-26(E),VAB Informal,0.9,base,0.8,0
+Q3-26(E),VAB Informal,1.2,base,0.8,0
+2027(E),VAB Informal,1.5,base,0.8,0
+2028(E),VAB Informal,1.9,base,0.8,0
+Q3-25,VAB Sector Informal,-0.9,base,1.0,0
+Q4-25(E),VAB Sector Informal,-0.5,base,1.0,0
+Q1-26(E),VAB Sector Informal,0.1,base,1.0,0
+Q2-26(E),VAB Sector Informal,0.4,base,1.0,0
+Q3-26(E),VAB Sector Informal,0.8,base,1.0,0
+2027(E),VAB Sector Informal,1.1,base,1.0,0
+2028(E),VAB Sector Informal,1.4,base,1.0,0
+Q3-25,VAB Otras Modalidades,1.3,base,0.6,0
+Q4-25(E),VAB Otras Modalidades,1.5,base,0.6,0
+Q1-26(E),VAB Otras Modalidades,1.7,base,0.6,0
+Q2-26(E),VAB Otras Modalidades,1.9,base,0.6,0
+Q3-26(E),VAB Otras Modalidades,2.1,base,0.6,0
+2027(E),VAB Otras Modalidades,2.3,base,0.6,0
+2028(E),VAB Otras Modalidades,2.5,base,0.6,0
+Q3-25,Puestos Remunerados,1.8,base,0.7,0
+Q4-25(E),Puestos Remunerados,2.0,base,0.7,0
+Q1-26(E),Puestos Remunerados,2.1,base,0.7,0
+Q2-26(E),Puestos Remunerados,2.3,base,0.7,0
+Q3-26(E),Puestos Remunerados,2.4,base,0.7,0
+2027(E),Puestos Remunerados,2.6,base,0.7,0
+2028(E),Puestos Remunerados,2.8,base,0.7,0
+Q3-25,Remuneraciones Nominales,6.9,base,1.2,0
+Q4-25(E),Remuneraciones Nominales,6.5,base,1.2,0
+Q1-26(E),Remuneraciones Nominales,6.2,base,1.2,0
+Q2-26(E),Remuneraciones Nominales,5.9,base,1.2,0
+Q3-26(E),Remuneraciones Nominales,5.7,base,1.2,0
+2027(E),Remuneraciones Nominales,5.2,base,1.2,0
+2028(E),Remuneraciones Nominales,4.8,base,1.2,0
+Q3-25,Remuneraciones Reales,-2.8,base,1.5,0
+Q4-25(E),Remuneraciones Reales,-2.2,base,1.5,0
+Q1-26(E),Remuneraciones Reales,-1.5,base,1.5,0
+Q2-26(E),Remuneraciones Reales,-0.8,base,1.5,0
+Q3-26(E),Remuneraciones Reales,0.2,base,1.5,0
+2027(E),Remuneraciones Reales,1.1,base,1.5,0
+2028(E),Remuneraciones Reales,1.8,base,1.5,0
+Q3-25,Demanda Vivienda Proxy,-0.4,base,1.8,0
+Q4-25(E),Demanda Vivienda Proxy,-0.2,base,1.8,0
+Q1-26(E),Demanda Vivienda Proxy,0.1,base,1.8,0
+Q2-26(E),Demanda Vivienda Proxy,0.5,base,1.8,0
+Q3-26(E),Demanda Vivienda Proxy,0.9,base,1.8,0
+2027(E),Demanda Vivienda Proxy,1.3,base,1.8,0
+2028(E),Demanda Vivienda Proxy,1.7,base,1.8,0

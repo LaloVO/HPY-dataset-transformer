@@ -1,0 +1,57 @@
+sector,impacto_score,is_real
+Manufactura Export.,7.5,0
+Turismo/Servicios,5.0,0
+Construccion,-2.5,0
+Vivienda Social,-3.5,0
+Consumo Interno,4.0,0
+Inversion Privada,-1.5,0
+Infraestructura,3.5,0
+Sector Energetico,-2.0,0
+
+--- indicadores riesgo ---,,
+probTMECSinRuptura,85,0
+confianzaConsolidacionFiscal,62,0
+probCierreTMEC2026,30,0
+riesgoDesanclajeInflacionario,22,0
+ejecucionPlanInfra,48,0
+probRecesionMexico,8,0
+
+--- escenarios pib ---,,
+optimista,2.8,0
+base,1.5,0
+adverso,0.6,0
+prob_optimista_pct,15,0
+prob_base_pct,65,0
+prob_adverso_pct,20,0
+
+--- fiscal composicion ---,,
+fiscal_2022_costoFin,2.8,1
+fiscal_2022_pensiones,3.5,1
+fiscal_2022_inversionPub,2.5,1
+fiscal_2023_costoFin,3.0,1
+fiscal_2023_pensiones,3.8,1
+fiscal_2023_inversionPub,2.3,1
+fiscal_2024_costoFin,3.4,1
+fiscal_2024_pensiones,4.2,1
+fiscal_2024_inversionPub,2.0,1
+fiscal_2025_costoFin,3.7,1
+fiscal_2025_pensiones,4.5,1
+fiscal_2025_inversionPub,1.8,1
+fiscal_2026E_costoFin,3.7,0
+fiscal_2026E_pensiones,4.6,0
+fiscal_2026E_inversionPub,1.9,0
+
+--- contribuciones pib pp ---,,
+contrib_Consumo Privado,0.7,1
+contrib_Export. Netas,0.5,1
+contrib_Gasto Publico,0.1,1
+contrib_Inversion Fija,0.1,1
+contrib_Var. Inventarios,0.1,1
+
+--- contexto adicional ---,,
+pemex_deuda_pct_pib,4.0,1
+plan_infra_mdp,722,1
+plan_infra_pct_pib,2.0,1
+pib_us_mediana_2026,2.4,0
+cpi_us_cierre_2026,2.7,0
+prob_recesion_mexico_pct,8,0

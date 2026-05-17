@@ -1,0 +1,10 @@
+region,metric,forecast_4t26,ic95_lower,ic95_upper,rmse,is_real
+norte,itaer,108.9,107.1,110.7,0.82,0
+centroNorte,itaer,110.5,108.2,112.8,0.82,0
+centro,itaer,111.2,109.0,113.4,0.82,0
+sur,itaer,107.1,104.5,109.7,0.82,0
+CDMX,fifa_rentas_pct,18,,,,0
+Monterrey,fifa_rentas_pct,12,,,,0
+Guadalajara,fifa_rentas_pct,9,,,,0
+Cancún,fifa_rentas_pct,22,,,,0
+Otras sedes,fifa_rentas_pct,5,,,,0

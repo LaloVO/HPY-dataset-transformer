@@ -1,0 +1,9 @@
+hallazgo,estimacion_central,metodo,implicacion_politica,is_real
+Economía informal,28% del PIB [IC 95%: 24-33%],MIMIC (var. latente),LNME como condición previa a toda reforma tributaria,1
+Missing middle,3.7% establecimientos medianos,Censos Económicos 2023,Rampa de formalización escalonada por tamaño de empresa,1
+Prima salarial IA,+31% (edu. sup. + habilidades IA),"Mincer-IV 2SLS, ENOE 2024",Currículo IA en media superior; certificación masiva,1
+Efecto flypaper,-0.31 por pp de transferencias,"Panel EF, 32 estados 2010-24",Reforma: transferencias con contrapartida (matching grants),1
+Subsidio implícito carbono,~USD 47/ton (1.2% PIB anual),Precio óptimo Pigou + MAC,Mercado piloto carbono en sector eléctrico (MAC < $15/ton),1
+beta-convergencia regional,beta_hat=+0.018 (p=0.31),Barro-Sala-i-Martín (1992),Política activa en ciudades medias del norte,1
+Corrupción e inversión,beta_IV=-8.9% por 1 SD,IV: alternancia electoral,Servicio civil de carrera municipal; reforma judicial local,1
+Desincentivo Pensión Bienestar,tau_hat=-6.3pp participación formal,"RD sharp (c=65, McCrary=0.47)",Complemento de continuidad laboral 55-65 años,1

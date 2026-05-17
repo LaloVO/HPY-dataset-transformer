@@ -1,0 +1,6 @@
+modelo,mse,dmVsRW,dmVsEnc,central12mPct,ic80,is_real
+"SARIMA(1,1,1)(1,0,1)_12",0.089,**,n.s.,,"[lower,upper]",0
+VAR(2),0.103,*,**,,"[lower,upper]",0
+State-space,0.078,*,n.s.,,"[lower,upper]",0
+Random Walk,0.142,n.s.,*,,"[lower,upper]",0
+Combinación,0.071,*,*,4.13,"[3.52,4.74]",0

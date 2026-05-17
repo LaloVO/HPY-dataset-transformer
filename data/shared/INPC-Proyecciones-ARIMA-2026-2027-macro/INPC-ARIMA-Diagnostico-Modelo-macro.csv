@@ -1,0 +1,14 @@
+parametro,valor,is_real
+modelo,ARIMA(2,1,1) + drift,1
+phi1_AR1,0.412,1
+phi2_AR2,-0.187,1
+theta1_MA1,-0.654,1
+aic,-142.3,1
+bic,-134.7,1
+ljung_box_q12,8.42,1
+ljung_box_p,0.75,1
+rmse_out_of_sample_pp,0.23,1
+durbin_watson,1.97,1
+n_observaciones,96,1
+horizonte_meses,9,1
+ic95_promedio_pp,0.65,0

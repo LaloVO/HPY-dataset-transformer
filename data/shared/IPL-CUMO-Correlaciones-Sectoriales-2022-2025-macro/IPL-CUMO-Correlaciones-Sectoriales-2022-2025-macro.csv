@@ -1,0 +1,34 @@
+variable_x,variable_y,pearson_rho_lag0,pearson_rho_lag1,pearson_rho_lag2,metodo,n_observaciones,is_real
+ipl_ipl_const,ipl_ipl_const,1.0,,,Pearson,16,1
+ipl_ipl_const,ipl_ipl_manuf,0.1732,,,Pearson,16,1
+ipl_ipl_const,ipl_ipl_mayor,0.0022,,,Pearson,16,1
+ipl_ipl_const,ipl_ipl_menor,0.3924,,,Pearson,16,1
+ipl_ipl_const,ipl_ipl_serv,0.3251,,,Pearson,16,1
+ipl_ipl_manuf,ipl_ipl_const,0.1732,,,Pearson,16,1
+ipl_ipl_manuf,ipl_ipl_manuf,1.0,,,Pearson,16,1
+ipl_ipl_manuf,ipl_ipl_mayor,-0.8949,,,Pearson,16,1
+ipl_ipl_manuf,ipl_ipl_menor,0.6894,,,Pearson,16,1
+ipl_ipl_manuf,ipl_ipl_serv,0.932,,,Pearson,16,1
+ipl_ipl_mayor,ipl_ipl_const,0.0022,,,Pearson,16,1
+ipl_ipl_mayor,ipl_ipl_manuf,-0.8949,,,Pearson,16,1
+ipl_ipl_mayor,ipl_ipl_mayor,1.0,,,Pearson,16,1
+ipl_ipl_mayor,ipl_ipl_menor,-0.448,,,Pearson,16,1
+ipl_ipl_mayor,ipl_ipl_serv,-0.8065,,,Pearson,16,1
+ipl_ipl_menor,ipl_ipl_const,0.3924,,,Pearson,16,1
+ipl_ipl_menor,ipl_ipl_manuf,0.6894,,,Pearson,16,1
+ipl_ipl_menor,ipl_ipl_mayor,-0.448,,,Pearson,16,1
+ipl_ipl_menor,ipl_ipl_menor,1.0,,,Pearson,16,1
+ipl_ipl_menor,ipl_ipl_serv,0.8088,,,Pearson,16,1
+ipl_ipl_serv,ipl_ipl_const,0.3251,,,Pearson,16,1
+ipl_ipl_serv,ipl_ipl_manuf,0.932,,,Pearson,16,1
+ipl_ipl_serv,ipl_ipl_mayor,-0.8065,,,Pearson,16,1
+ipl_ipl_serv,ipl_ipl_menor,0.8088,,,Pearson,16,1
+ipl_ipl_serv,ipl_ipl_serv,1.0,,,Pearson,16,1
+ipl_const,ipl_manuf,0.1732,0.2427,0.3906,Pearson lag,16,1
+ipl_const,icumo_const,-0.9189,-0.542,-0.0333,Pearson lag,16,1
+ipl_manuf,icumo_manuf,0.7755,0.8467,0.8974,Pearson lag,16,1
+ipl_mayor,ipl_menor,-0.448,-0.5242,-0.6542,Pearson lag,16,1
+ipl_const,igple,0.3804,0.4344,0.5111,Pearson lag,16,1
+ipl_manuf,igple,0.9099,0.8637,0.9101,Pearson lag,16,1
+icumo_mayor,icumo_menor,0.9663,0.9664,0.9289,Pearson lag,16,1
+ipl_serv,igple,0.8662,0.8983,0.8835,Pearson lag,16,1

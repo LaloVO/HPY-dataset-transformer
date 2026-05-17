@@ -1,0 +1,8 @@
+indicador,real_ene2026,proy_q2_2026_low,proy_q2_2026_high,proy_q3_2026_low,proy_q3_2026_high,proy_q4_2026_low,proy_q4_2026_high,proy_2026_low,proy_2026_high,escenario,is_real,modelo
+entradas_totales_Mviajeros,8.84,8.6,9.2,9.1,9.8,10.2,11.1,105,115,Base,0,"ARIMA(2,1,1)"
+turistas_internacionales_M,4.29,4.1,4.6,4.5,5.1,4.8,5.4,51,56,Base,0,"ARIMA(2,1,1)"
+gasto_total_anual_BnUSD,3.48,3.3,3.7,3.6,4.1,4.1,4.7,42,47,Base,0,"ARIMA(2,1,1)"
+precio_m2_cancun_USD,3800,3950,4100,4100,4300,4200,4500,10,15,Alcista,0,"ARIMA(2,1,1)"
+precio_m2_los_cabos_USD,5100,5300,5600,5500,5900,5700,6200,12,18,Alcista,0,"ARIMA(2,1,1)"
+renta_corta_ocupacion_playa_pct,78.3,70,76,82,89,74,81,77,81,Estable,0,"ARIMA(2,1,1)"
+balanza_turistica_neta_BnUSD,2.16,1.8,2.3,2.1,2.6,2.4,2.9,27,32,Base,0,"ARIMA(2,1,1)"

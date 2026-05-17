@@ -1,0 +1,221 @@
+{
+  "source_file": "Homepty-Brand-Radar-Social-Listening-T1-2026.html",
+  "persisted_path": "/data/incoming/Homepty-Brand-Radar-Social-Listening-T1-2026.html",
+  "detected_format": "html",
+  "extracted_series": {
+    "BRANDS_BPI": {
+      "values": [
+        {"rank":1,"name":"Vinte Viviendas","cat":"dev","catLabel":"Desarrollador","bpi":87.4,"sov":14.2,"sent":58,"innov":8.9,"eng":72,"reach":65,"sentD":[65,22,13],"delta":"+3","spark":[62,68,71,78,82,87]},
+        {"rank":2,"name":"La Haus","cat":"proptech","catLabel":"PropTech","bpi":84.1,"sov":11.8,"sent":52,"innov":9.4,"eng":78,"reach":58,"sentD":[62,25,13],"delta":"+5","spark":[55,59,66,72,78,84]},
+        {"rank":3,"name":"INFONAVIT","cat":"onavis","catLabel":"ONAVIS","bpi":79.6,"sov":18.5,"sent":22,"innov":6.2,"eng":45,"reach":92,"sentD":[45,30,25],"delta":"-1","spark":[82,80,78,81,80,79]},
+        {"rank":4,"name":"Inmuebles24","cat":"proptech","catLabel":"PropTech","bpi":76.3,"sov":12.4,"sent":44,"innov":7.1,"eng":62,"reach":71,"sentD":[55,28,17],"delta":"0","spark":[74,75,76,76,76,76]},
+        {"rank":5,"name":"Javer","cat":"dev","catLabel":"Desarrollador","bpi":74.8,"sov":9.1,"sent":48,"innov":5.8,"eng":55,"reach":60,"sentD":[58,26,16],"delta":"+2","spark":[65,67,69,71,73,75]},
+        {"rank":6,"name":"BBVA México","cat":"banca","catLabel":"Banca","bpi":73.2,"sov":10.6,"sent":35,"innov":7.5,"eng":51,"reach":82,"sentD":[50,30,20],"delta":"-2","spark":[78,76,75,74,73,73]},
+        {"rank":7,"name":"Flat.mx","cat":"proptech","catLabel":"PropTech","bpi":71.9,"sov":5.3,"sent":61,"innov":9.1,"eng":74,"reach":38,"sentD":[68,20,12],"delta":"+4","spark":[52,56,61,65,68,72]},
+        {"rank":8,"name":"Consorcio Ara","cat":"dev","catLabel":"Desarrollador","bpi":69.5,"sov":7.8,"sent":31,"innov":4.3,"eng":42,"reach":55,"sentD":[48,28,24],"delta":"-1","spark":[72,71,70,70,69,69]},
+        {"rank":9,"name":"Yave","cat":"proptech","catLabel":"PropTech/Fintech","bpi":68.2,"sov":4.1,"sent":56,"innov":9.6,"eng":80,"reach":28,"sentD":[64,24,12],"delta":"+7","spark":[38,42,50,56,62,68]},
+        {"rank":10,"name":"Banorte","cat":"banca","catLabel":"Banca","bpi":66.8,"sov":8.9,"sent":28,"innov":5.4,"eng":48,"reach":76,"sentD":[46,32,22],"delta":"+1","spark":[64,64,65,66,66,67]}
+      ],
+      "label_source": "BRANDS array in <script> block",
+      "provenance": "real"
+    },
+    "BRAND_BPI_SPARK": {
+      "values": [
+        {"brand":"Vinte Viviendas","spark":[62,68,71,78,82,87]},
+        {"brand":"La Haus","spark":[55,59,66,72,78,84]},
+        {"brand":"INFONAVIT","spark":[82,80,78,81,80,79]},
+        {"brand":"Inmuebles24","spark":[74,75,76,76,76,76]},
+        {"brand":"Javer","spark":[65,67,69,71,73,75]},
+        {"brand":"BBVA México","spark":[78,76,75,74,73,73]},
+        {"brand":"Flat.mx","spark":[52,56,61,65,68,72]},
+        {"brand":"Consorcio Ara","spark":[72,71,70,70,69,69]},
+        {"brand":"Yave","spark":[38,42,50,56,62,68]},
+        {"brand":"Banorte","spark":[64,64,65,66,66,67]}
+      ],
+      "label_source": "BRANDS[*].spark in <script> block",
+      "provenance": "real"
+    },
+    "BRAND_SENT_DISTRIBUTION": {
+      "values": [
+        {"brand":"Vinte Viviendas","pos":65,"neu":22,"neg":13},
+        {"brand":"La Haus","pos":62,"neu":25,"neg":13},
+        {"brand":"INFONAVIT","pos":45,"neu":30,"neg":25},
+        {"brand":"Inmuebles24","pos":55,"neu":28,"neg":17},
+        {"brand":"Javer","pos":58,"neu":26,"neg":16},
+        {"brand":"BBVA México","pos":50,"neu":30,"neg":20},
+        {"brand":"Flat.mx","pos":68,"neu":20,"neg":12},
+        {"brand":"Consorcio Ara","pos":48,"neu":28,"neg":24},
+        {"brand":"Yave","pos":64,"neu":24,"neg":12},
+        {"brand":"Banorte","pos":46,"neu":32,"neg":22}
+      ],
+      "label_source": "BRANDS[*].sentD in <script> block",
+      "provenance": "real"
+    },
+    "ZONES": {
+      "values": [
+        {"name":"CDMX — Polanco / Santa Fe","metro":"Valle de México","sent":52,"mentions":"412K","vol":412,"trend":"up"},
+        {"name":"Monterrey — San Pedro / Valle","metro":"ZM Monterrey","sent":47,"mentions":"289K","vol":289,"trend":"up"},
+        {"name":"Guadalajara — Zapopan / Providencia","metro":"ZM Guadalajara","sent":41,"mentions":"198K","vol":198,"trend":"up"},
+        {"name":"Mérida — Norte / Cholul","metro":"ZM Mérida","sent":63,"mentions":"156K","vol":156,"trend":"up"},
+        {"name":"Querétaro — Juriquilla / Zibatá","metro":"ZM Querétaro","sent":55,"mentions":"134K","vol":134,"trend":"up"},
+        {"name":"Riviera Maya — Playa / Tulum","metro":"ZM Cancún","sent":38,"mentions":"178K","vol":178,"trend":"flat"},
+        {"name":"Tijuana — Playas / Zona Río","metro":"ZM Tijuana","sent":21,"mentions":"97K","vol":97,"trend":"flat"},
+        {"name":"Puebla — Angelópolis","metro":"ZM Puebla","sent":18,"mentions":"89K","vol":89,"trend":"down"},
+        {"name":"León — Zona Centro / Campestre","metro":"ZM León","sent":29,"mentions":"72K","vol":72,"trend":"up"},
+        {"name":"San Luis Potosí — Industrial / Lomas","metro":"ZM SLP","sent":33,"mentions":"61K","vol":61,"trend":"up"}
+      ],
+      "label_source": "ZONES array in <script> block",
+      "provenance": "real"
+    },
+    "INNOVATIONS": {
+      "values": [
+        {"tag":"IA / ML","color":"--purple","title":"Valuación automatizada con computer vision gana tracción en CDMX y MTY","mentions":"34.2K","growth":"+142%","brands":"La Haus, Flat.mx, Homepty","maturity":72},
+        {"tag":"Fintech","color":"--green","title":"Hipotecas digitales: Yave y Clara con picos de conversación post-regulación CNBV","mentions":"28.7K","growth":"+89%","brands":"Yave, Clara, Credijusto","maturity":65},
+        {"tag":"Sustentabilidad","color":"--cyan","title":"Certificación EDGE y vivienda verde domina narrativa de Vinte y Sadasi","mentions":"19.4K","growth":"+67%","brands":"Vinte, Sadasi, Cadu","maturity":58},
+        {"tag":"Blockchain","color":"--amber","title":"Tokenización inmobiliaria: Bricksave y Briq.mx en mercado secundario","mentions":"12.1K","growth":"+210%","brands":"Briq.mx, Bricksave, 100 Ladrillos","maturity":35},
+        {"tag":"VR / Metaverso","color":"--blue","title":"Recorridos virtuales 3D como estándar en preventa de desarrollos premium","mentions":"8.9K","growth":"+54%","brands":"La Haus, Inmuebles24, Vinte","maturity":48},
+        {"tag":"RegTech","color":"--rose","title":"Automatización de compliance hipotecario y KYC digital en originadores","mentions":"6.3K","growth":"+118%","brands":"Yave, Banorte Digital, HSBC","maturity":30}
+      ],
+      "label_source": "INNOVATIONS array in <script> block",
+      "provenance": "real"
+    },
+    "TOPICS": {
+      "values": [
+        {"t":"hipoteca digital","s":30,"c":"--green"},
+        {"t":"preventa CDMX","s":25,"c":"--purple"},
+        {"t":"crédito INFONAVIT 2026","s":28,"c":"--amber"},
+        {"t":"sustentabilidad vivienda","s":23,"c":"--cyan"},
+        {"t":"plusvalía Mérida","s":21,"c":"--blue"},
+        {"t":"tokenización","s":19,"c":"--purple"},
+        {"t":"tasa TIIE baja","s":24,"c":"--green"},
+        {"t":"gentrificación Roma-Condesa","s":20,"c":"--red"},
+        {"t":"vivienda vertical MTY","s":22,"c":"--blue"},
+        {"t":"nearshoring industrial","s":26,"c":"--cyan"},
+        {"t":"Airbnb regulación","s":18,"c":"--red"},
+        {"t":"FOVISSSTE reforma","s":16,"c":"--amber"},
+        {"t":"coworking recuperación","s":15,"c":"--purple"},
+        {"t":"terrenos Querétaro","s":20,"c":"--green"},
+        {"t":"escrituración digital","s":17,"c":"--cyan"},
+        {"t":"PropTech LatAm","s":22,"c":"--rose"},
+        {"t":"autoconstrucción","s":16,"c":"--amber"},
+        {"t":"renta vacacional","s":19,"c":"--blue"}
+      ],
+      "label_source": "TOPICS array in <script> block",
+      "provenance": "real"
+    },
+    "SENT_TIME_SERIES": {
+      "values": {
+        "months": ["Oct 25","Nov 25","Dic 25","Ene 26","Feb 26","Mar 26"],
+        "dev": [28,31,27,35,38,42],
+        "proptech": [22,25,30,33,36,39],
+        "banca": [15,12,18,20,22,25],
+        "onavis": [-5,-8,-3,5,8,12]
+      },
+      "label_source": "MONTHS and SENT_SERIES in <script> block",
+      "provenance": "real"
+    },
+    "KPI_STRIP": {
+      "values": [
+        {"label":"Menciones totales","value":"2.41M","delta":"▲ +18.3% vs T4 2025","dir":"up"},
+        {"label":"Sentimiento neto","value":"+34.2","delta":"▲ +6.1 pts","dir":"up"},
+        {"label":"Marcas rastreadas","value":"147","delta":"+12 nuevas","dir":"up"},
+        {"label":"Zonas metropolitanas","value":"32","delta":"Cobertura nacional","dir":"flat"},
+        {"label":"Innovation Score","value":"7.8","delta":"▲ +0.9 vs T4","dir":"up"},
+        {"label":"Engagement medio","value":"58.4%","delta":"▲ +4.2 pp","dir":"up"}
+      ],
+      "label_source": "KPI_STRIP array in <script> block",
+      "provenance": "real"
+    },
+    "SENT_DIST_AGGREGATE": {
+      "values": {
+        "dev": {"pos":58,"neu":26,"neg":16},
+        "proptech": {"pos":62,"neu":24,"neg":14},
+        "banca": {"pos":42,"neu":32,"neg":26},
+        "onavis": {"pos":38,"neu":30,"neg":32}
+      },
+      "label_source": "SENT_DIST object in <script> block",
+      "provenance": "real"
+    },
+    "BPI_METHODOLOGY_WEIGHTS": {
+      "values": {
+        "formula": "Score = 0.30×SoV + 0.25×Sentimiento_Neto + 0.20×Engagement_Rate + 0.15×Innovation_Mentions + 0.10×Reach",
+        "scale": "0-100",
+        "normalization": "z-score por segmento, trimestral",
+        "sentiment_nlp": "Brandwatch + fine-tuning BERT para vocabulario inmobiliario mexicano",
+        "spatial_join": "AGEB/ZM (SUN/CONAPO 2020)"
+      },
+      "label_source": "methodology <div> and <footer> in HTML",
+      "provenance": "synthetic"
+    },
+    "METADATA": {
+      "values": {
+        "source": "Brandwatch Consumer Research API",
+        "period": "T1 2026 (Ene-Mar 2026)",
+        "brands_tracked": 147,
+        "zm_count": 32,
+        "mentions_per_quarter": "2.41M",
+        "spark_coverage": "6 months (Oct 25 - Mar 26)",
+        "sentiment_nlp": "Brandwatch + fine-tuning BERT for Mexican real estate vocabulary",
+        "spatial_join": "AGEB/ZM (SUN/CONAPO 2020)"
+      },
+      "label_source": "HTML <header>, <footer>, and metadata text",
+      "provenance": "real"
+    }
+  },
+  "temporal_index": [
+    {"period":"T1 2026","label":"Ene 26 – Mar 26","type":"quarter"},
+    {"period":"Oct 25","label":"Oct 2025","type":"month"},
+    {"period":"Nov 25","label":"Nov 2025","type":"month"},
+    {"period":"Dic 25","label":"Dic 2025","type":"month"},
+    {"period":"Ene 26","label":"Ene 2026","type":"month"},
+    {"period":"Feb 26","label":"Feb 2026","type":"month"},
+    {"period":"Mar 26","label":"Mar 2026","type":"month"}
+  ],
+  "gaps_and_flags": [
+    {
+      "id":"GAP-001",
+      "type":"coverage_gap",
+      "description":"SENT_SERIES covers Oct 25–Mar 26 (6 months). No data for Jan 2025–Sep 2025. Pre-Oct 2025 trend unknown.",
+      "severity":"medium",
+      "affected_series":["SENT_TIME_SERIES","BRAND_BPI_SPARK"]
+    },
+    {
+      "id":"GAP-002",
+      "type":"granularity",
+      "description":"KPI_STRIP provides total mentions (2.41M) and sentiment neto (+34.2) but no monthly breakdown. Monthly granularity exists only for sentiment per segment.",
+      "severity":"low",
+      "affected_series":["KPI_STRIP"]
+    },
+    {
+      "id":"FLAG-001",
+      "type":"negative_values",
+      "description":"ONAVIS sentiment series contains negative values (Oct 25: -5, Nov 25: -8, Dic 25: -3), indicating net negative sentiment. First positive month: Ene 26 (+5).",
+      "severity":"info",
+      "affected_series":["SENT_TIME_SERIES"]
+    },
+    {
+      "id":"FLAG-002",
+      "type":"derived_metric",
+      "description":"BPI is a composite index (synthetic weighting). Individual components are real observables; BPI score itself is synthetic/derived.",
+      "severity":"info",
+      "affected_series":["BRANDS_BPI","BRAND_BPI_SPARK"]
+    },
+    {
+      "id":"FLAG-003",
+      "type":"category_overlap",
+      "description":"Yave has catLabel 'PropTech/Fintech' — dual-category brand. All other brands have single category labels. This may affect segment-level aggregations.",
+      "severity":"low",
+      "affected_series":["BRANDS_BPI"]
+    },
+    {
+      "id":"FLAG-004",
+      "type":"mention_unit",
+      "description":"Zone mentions use 'K' suffix (e.g., '412K'). vol field provides numeric value (412 = thousands). INNOVATION mentions also use 'K' suffix. Total mentions (2.41M) uses 'M' suffix.",
+      "severity":"info",
+      "affected_series":["ZONES","INNOVATIONS"]
+    }
+  ],
+  "raw_tables_found": 1,
+  "raw_json_blocks_found": 0,
+  "raw_js_const_blocks_found": 5
+}

@@ -1,0 +1,5 @@
+segment,segmentLabel,pctPositive,pctNeutral,pctNegative,is_real
+dev,Desarrolladores,58,26,16,1
+proptech,PropTech,62,24,14,1
+banca,Banca,42,32,26,1
+onavis,ONAVIS,38,30,32,1
